@@ -75,6 +75,9 @@ std::ostream& operator<<(std::ostream& out, const AmbientOcclusionOptions::Ssct&
 int parse(jsmntok_t const* tokens, int i, const char* jsonChunk, AmbientOcclusionOptions::Gtao* out);
 std::ostream& operator<<(std::ostream& out, const AmbientOcclusionOptions::Gtao& in);
 
+int parse(jsmntok_t const* tokens, int i, const char* jsonChunk, AmbientOcclusionOptions::Temporal* out);
+std::ostream& operator<<(std::ostream& out, const AmbientOcclusionOptions::Temporal& in);
+
 int parse(jsmntok_t const* tokens, int i, const char* jsonChunk, AmbientOcclusionOptions* out);
 std::ostream& operator<<(std::ostream& out, const AmbientOcclusionOptions& in);
 

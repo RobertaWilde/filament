@@ -1546,6 +1546,8 @@ void FView::commitFrameHistory(FEngine& engine) noexcept {
     disposer.destroy(std::move(last.taa.color.handle));
     disposer.destroy(std::move(last.taa.depth.handle));
     disposer.destroy(std::move(last.ssr.color.handle));
+    disposer.destroy(std::move(last.temporalAO.ao.handle));
+    disposer.destroy(std::move(last.temporalAO.meta.handle));
     // (last.motionVectors holds no resources)
 
     if (isMotionVectorsActive()) {
@@ -1565,6 +1567,8 @@ void FView::clearFrameHistory(FEngine& engine) noexcept {
         disposer.destroy(std::move(last.taa.color.handle));
         disposer.destroy(std::move(last.taa.depth.handle));
         disposer.destroy(std::move(last.ssr.color.handle));
+        disposer.destroy(std::move(last.temporalAO.ao.handle));
+        disposer.destroy(std::move(last.temporalAO.meta.handle));
     }
     resetMotionVectorsHistory();
 }
@@ -1842,6 +1846,11 @@ void FView::setAmbientOcclusionOptions(AmbientOcclusionOptions options) noexcept
     options.ssct.depthSlopeBias = std::max(0.0f, options.ssct.depthSlopeBias);
     options.ssct.sampleCount = clamp(unsigned(options.ssct.sampleCount), 1u, 255u);
     options.ssct.rayCount = clamp(unsigned(options.ssct.rayCount), 1u, 255u);
+    options.temporal.feedback = clamp(options.temporal.feedback, 0.001f, 1.0f);
+    options.temporal.depthThreshold =
+            clamp(options.temporal.depthThreshold, 0.0f, 1.0f);
+    options.temporal.maxReprojectionTexels =
+            std::max(1.0f, options.temporal.maxReprojectionTexels);
     mAmbientOcclusionOptions = options;
 }
 void FView::setVsmShadowOptions(VsmShadowOptions options) noexcept {

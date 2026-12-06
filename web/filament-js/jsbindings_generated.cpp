@@ -104,6 +104,13 @@ value_object<View::AmbientOcclusionOptions::Gtao>("View$AmbientOcclusionOptions$
     .field("linearThickness", &View::AmbientOcclusionOptions::Gtao::linearThickness)
     ;
 
+value_object<View::AmbientOcclusionOptions::Temporal>("View$AmbientOcclusionOptions$Temporal")
+    .field("enabled", &View::AmbientOcclusionOptions::Temporal::enabled)
+    .field("feedback", &View::AmbientOcclusionOptions::Temporal::feedback)
+    .field("depthThreshold", &View::AmbientOcclusionOptions::Temporal::depthThreshold)
+    .field("maxReprojectionTexels", &View::AmbientOcclusionOptions::Temporal::maxReprojectionTexels)
+    ;
+
 value_object<View::AmbientOcclusionOptions>("View$AmbientOcclusionOptions")
     .field("aoType", &View::AmbientOcclusionOptions::aoType)
     .field("radius", &View::AmbientOcclusionOptions::radius)
@@ -120,6 +127,7 @@ value_object<View::AmbientOcclusionOptions>("View$AmbientOcclusionOptions")
     .field("minHorizonAngleRad", &View::AmbientOcclusionOptions::minHorizonAngleRad)
     // JavaScript binding for ssct is not yet supported, must use default value.
     // JavaScript binding for gtao is not yet supported, must use default value.
+    // JavaScript binding for temporal is not yet supported, must use default value.
     ;
 
 value_object<View::MultiSampleAntiAliasingOptions>("View$MultiSampleAntiAliasingOptions")

@@ -33,6 +33,7 @@ static const StaticMaterialInfo sMaterialList[] = {
     { "mipmapDepth",                MATERIAL(SSAO, MIPMAPDEPTH) },
     { "sao",                        MATERIAL(SSAO, SAO) },
     { "saoBentNormals",             MATERIAL(SSAO, SAOBENTNORMALS) },
+    { "temporalAo",                 MATERIAL(SSAO, TEMPORALAO) },
 #ifndef FILAMENT_DISABLE_GTAO
     { "gtao",                       MATERIAL(SSAO, GTAO) },
     { "gtaoBentNormals",            MATERIAL(SSAO, GTAOBENTNORMALS) },

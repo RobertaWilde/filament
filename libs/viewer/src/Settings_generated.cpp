@@ -664,6 +664,41 @@ std::ostream& operator<<(std::ostream& out, const AmbientOcclusionOptions::Gtao&
         << "}";
 }
 
+int parse(jsmntok_t const* tokens, int i, const char* jsonChunk, AmbientOcclusionOptions::Temporal* out) {
+    CHECK_TOKTYPE(tokens[i], JSMN_OBJECT);
+    int size = tokens[i++].size;
+    for (int j = 0; j < size; ++j) {
+        const jsmntok_t tok = tokens[i];
+        CHECK_KEY(tok);
+        if (compare(tok, jsonChunk, "enabled") == 0) {
+            i = parse(tokens, i + 1, jsonChunk, &out->enabled);
+        } else if (compare(tok, jsonChunk, "feedback") == 0) {
+            i = parse(tokens, i + 1, jsonChunk, &out->feedback);
+        } else if (compare(tok, jsonChunk, "depthThreshold") == 0) {
+            i = parse(tokens, i + 1, jsonChunk, &out->depthThreshold);
+        } else if (compare(tok, jsonChunk, "maxReprojectionTexels") == 0) {
+            i = parse(tokens, i + 1, jsonChunk, &out->maxReprojectionTexels);
+        } else {
+            slog.w << "Invalid Temporal key: '" << STR(tok, jsonChunk) << "'" << io::endl;
+            i = parse(tokens, i + 1);
+        }
+        if (i < 0) {
+            slog.e << "Invalid Temporal value: '" << STR(tok, jsonChunk) << "'" << io::endl;
+            return i;
+        }
+    }
+    return i;
+}
+
+std::ostream& operator<<(std::ostream& out, const AmbientOcclusionOptions::Temporal& in) {
+    return out << "{\n"
+        << "\"enabled\": " << to_string(in.enabled) << ",\n"
+        << "\"feedback\": " << (in.feedback) << ",\n"
+        << "\"depthThreshold\": " << (in.depthThreshold) << ",\n"
+        << "\"maxReprojectionTexels\": " << (in.maxReprojectionTexels) << "\n"
+        << "}";
+}
+
 int parse(jsmntok_t const* tokens, int i, const char* jsonChunk, AmbientOcclusionOptions* out) {
     CHECK_TOKTYPE(tokens[i], JSMN_OBJECT);
     int size = tokens[i++].size;
@@ -700,6 +735,8 @@ int parse(jsmntok_t const* tokens, int i, const char* jsonChunk, AmbientOcclusio
             i = parse(tokens, i + 1, jsonChunk, &out->ssct);
         } else if (compare(tok, jsonChunk, "gtao") == 0) {
             i = parse(tokens, i + 1, jsonChunk, &out->gtao);
+        } else if (compare(tok, jsonChunk, "temporal") == 0) {
+            i = parse(tokens, i + 1, jsonChunk, &out->temporal);
         } else {
             slog.w << "Invalid AmbientOcclusionOptions key: '" << STR(tok, jsonChunk) << "'" << io::endl;
             i = parse(tokens, i + 1);
@@ -728,7 +765,8 @@ std::ostream& operator<<(std::ostream& out, const AmbientOcclusionOptions& in) {
         << "\"bentNormals\": " << to_string(in.bentNormals) << ",\n"
         << "\"minHorizonAngleRad\": " << (in.minHorizonAngleRad) << ",\n"
         << "\"ssct\": " << (in.ssct) << ",\n"
-        << "\"gtao\": " << (in.gtao) << "\n"
+        << "\"gtao\": " << (in.gtao) << ",\n"
+        << "\"temporal\": " << (in.temporal) << "\n"
         << "}";
 }
 

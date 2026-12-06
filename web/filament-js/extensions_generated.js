@@ -120,6 +120,16 @@ Filament.loadGeneratedExtensions = function() {
         return Object.assign(options, overrides);
     };
 
+    Filament.View.prototype.setTemporalDefaults = function(overrides) {
+        const options = {
+            enabled: false,
+            feedback: 0.15,
+            depthThreshold: 0.01,
+            maxReprojectionTexels: 64.0,
+        };
+        return Object.assign(options, overrides);
+    };
+
     Filament.View.prototype.setAmbientOcclusionOptionsDefaults = function(overrides) {
         const options = {
             aoType: Filament.View$AmbientOcclusionOptions$AmbientOcclusionType.SAO,
@@ -137,6 +147,7 @@ Filament.loadGeneratedExtensions = function() {
             minHorizonAngleRad: 0.0,
             // JavaScript binding for ssct is not yet supported, must use default value.
             // JavaScript binding for gtao is not yet supported, must use default value.
+            // JavaScript binding for temporal is not yet supported, must use default value.
         };
         return Object.assign(options, overrides);
     };

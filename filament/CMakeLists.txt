@@ -319,6 +319,7 @@ set(MATERIAL_SRCS
         src/materials/ssao/mipmapDepth.mat
         src/materials/ssao/sao.mat
         src/materials/ssao/saoBentNormals.mat
+        src/materials/ssao/temporalAo.mat
 )
 
 if (FILAMENT_SUPPORTS_MOTION_VECTORS)

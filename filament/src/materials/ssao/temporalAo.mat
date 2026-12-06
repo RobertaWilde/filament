@@ -1,0 +1,253 @@
+material {
+    name : temporalAo,
+    parameters : [
+        {
+            // Current-frame SSAO (2D array): layer 0 = {ao, depth.xy}, layer 1 = bent normals.
+            type : sampler2dArray,
+            name : ssao,
+            precision: medium,
+            filterable: false
+        },
+        {
+            // Reversed-Z structure depth at full render resolution.
+            type : sampler2d,
+            name : structureDepth,
+            precision: high,
+            filterable: false
+        },
+        {
+            // Reprojected, accumulated AO from the previous frame (R8).
+            type : sampler2d,
+            name : historyAo,
+            precision: high,
+            filterable: false
+        },
+        {
+            // Per-pixel history metadata: r = accumulation weight, gb = 16-bit packed history
+            // depth (same encoding as the SSAO buffer), a = valid flag.
+            type : sampler2d,
+            name : historyMeta,
+            precision: high,
+            filterable: false
+        },
+        {
+            // Object motion vectors at render resolution; rg = uvCurr - uvPrev, |v| >= 1 = invalid.
+            type : sampler2d,
+            name : motionVectors,
+            precision: high,
+            filterable: false
+        },
+        {
+            // historyProjection * inverse(currentProjection), normalized-clip convention.
+            type : mat4,
+            name : reprojection,
+            precision: high
+        },
+        {
+            // xy = ao resolution, zw = 1 / ao resolution.
+            type : float4,
+            name : aoResolution,
+            precision: high
+        },
+        {
+            // Ratio between the SSAO buffer and the motion-vector/depth buffers, per axis.
+            type : float2,
+            name : aoToRenderScale,
+            precision: high
+        },
+        {
+            // Current-frame blend factor in (0, 1]: lower values keep more history.
+            type : float,
+            name : feedback,
+            precision: high
+        },
+        {
+            // Raw reversed-Z delta beyond which a history sample is treated as disoccluded.
+            type : float,
+            name : depthThreshold,
+            precision: high
+        },
+        {
+            // Reprojected position, in AO-buffer texels, beyond which history is rejected.
+            type : float,
+            name : maxReprojectionTexels,
+            precision: high
+        }
+    ],
+    constants : [
+        {
+            // False when no object motion-vector buffer exists for this View.
+            type : bool,
+            name : hasMotionVectors,
+            default : false
+        },
+        {
+            // Pass bent normals through untouched on layer 1.
+            type : bool,
+            name : hasBentNormals,
+            default : false
+        }
+    ],
+    outputs : [
+        {
+            // Layer 0 of the SSAO array: { accumulated AO, packed current depth.xy }
+            name : aoData,
+            target : color,
+            type : float3
+        },
+        {
+            // Layer 1 of the SSAO array: packed bent normal when hasBentNormals is set,
+            // otherwise an unused placeholder.
+            name : bnData,
+            target : color,
+            type : float3
+        },
+        {
+            // Per-pixel history state: r = accumulation weight, gb = 16-bit packed history
+            // depth, a = history valid flag.
+            name : metaData,
+            target : color,
+            type : float4
+        }
+    ],
+    variables : [
+        vertex
+    ],
+    domain : postprocess,
+    depthWrite : false,
+    depthCulling : false
+}
+
+vertex {
+    void postProcessVertex(inout PostProcessVertexInputs postProcess) {
+        postProcess.vertex.xy = uvToRenderTargetUV(postProcess.normalizedUV);
+    }
+}
+
+fragment {
+    #include "ssaoUtils.fs"
+
+    // Caps the running sample count so the EMA denominator cannot grow without bound; at this
+    // point the filter has fully converged and behaves like a fixed-strength temporal blend.
+    #define kMaxAccumulationWeight 64.0
+    // The weight lives in an 8-bit metadata channel. Scale it to use the full [0,1] range so
+    // increments of one sample are representable instead of being rounded away.
+    #define kWeightScale (255.0 / kMaxAccumulationWeight)
+
+    void dummy() {}
+
+    void postProcess(inout PostProcessInputs postProcess) {
+        highp vec2 uv = variable_vertex.xy;
+
+        vec3 current = textureLod(materialParams_ssao, vec3(uv, 0.0), 0.0).rgb;
+
+        // Sky pixels (depth at infinity) are never accumulated: the SSAO pass clears them to
+        // white and the bilateral blur relies on that sentinel. Keep the current frame as-is.
+        if (current.g * current.b == 1.0) {
+            postProcess.aoData = current;
+            postProcess.bnData = materialConstants_hasBentNormals ?
+                    textureLod(materialParams_ssao, vec3(uv, 1.0), 0.0).rgb :
+                    vec3(0.0);
+            // Mark sky as invalid so a future geometry pixel reprojecting here resets.
+            postProcess.metaData = vec4(0.0);
+            return;
+        }
+
+        highp float currentDepth = unpack(current.gb);
+
+        // Depth buffers live at render resolution; scale the AO-buffer uv to sample them.
+        highp vec2 renderUv = uv * materialParams.aoToRenderScale;
+        highp float depth = textureLod(materialParams_structureDepth, renderUv, 0.0).r;
+
+        // Camera-only reprojection of the current pixel into the previous frame's uv space.
+        // All texture fetches in post-process shaders use render-target uv (flipped on Metal,
+        // Vulkan and WebGPU), so the reprojected normalized uv goes through the wrapper too.
+        highp vec4 q = materialParams.reprojection * vec4(renderUv, depth, 1.0);
+        highp float invQW = 1.0 / q.w;
+        highp vec2 historyRenderUv =
+                uvToRenderTargetUV(q.xy * invQW * 0.5 + 0.5);
+
+        bool historyValid = true;
+
+        // Boundary: missing motion vectors -- only camera reprojection is available, so object
+        // motion is handled solely by the depth disocclusion test below.
+        if (materialConstants_hasMotionVectors) {
+            // Object motion vectors are expressed in render-target uv space at render resolution.
+            highp vec2 v = textureLod(materialParams_motionVectors, renderUv, 0.0).rg;
+            // |v| >= 1 encodes "no valid previous position" for this pixel.
+            if (any(greaterThanEqual(abs(v), vec2(1.0)))) {
+                historyValid = false;
+            } else {
+                historyRenderUv -= v;
+            }
+        }
+
+        // Boundary: camera jump -- the reprojected position falls outside the frame or moves
+        // more than the configured number of AO texels, so the history cannot correspond to it.
+        highp vec2 historyUv = historyRenderUv / materialParams.aoToRenderScale;
+        highp vec2 reprojectionDelta =
+                (historyUv - uv) * materialParams.aoResolution.xy;
+        if (any(lessThan(historyRenderUv, vec2(0.0))) ||
+                any(greaterThan(historyRenderUv, vec2(1.0))) ||
+                length(reprojectionDelta) > materialParams.maxReprojectionTexels) {
+            historyValid = false;
+        }
+
+        // Clamp to texel centers for the history fetches; the off-screen rejection above already
+        // ran on the unclamped coordinate.
+        highp vec2 clampedHistoryUv = clamp(historyUv,
+                materialParams.aoResolution.zw * 0.5,
+                vec2(1.0) - materialParams.aoResolution.zw * 0.5);
+
+        highp vec4 meta = textureLod(materialParams_historyMeta, clampedHistoryUv, 0.0);
+
+        // Boundary: history buffer invalid -- first frame, a reset, or a pixel never accumulated.
+        if (meta.a < 0.5) {
+            historyValid = false;
+        }
+
+        // Boundary: occlusion relationship change -- the reprojected current depth no longer
+        // matches the depth stored when the history sample was produced. The stored depth uses
+        // the SSAO buffer's 16-bit packed encoding, so unpack it before comparing in raw
+        // reversed-Z (avoids far-plane linearization blow-up).
+        if (historyValid) {
+            highp float expectedHistoryDepth = q.z * invQW;
+            highp float storedHistoryDepth = unpack(meta.gb);
+            if (abs(storedHistoryDepth - expectedHistoryDepth) >
+                    materialParams.depthThreshold) {
+                historyValid = false;
+            }
+        }
+
+        float newWeight;
+        float outputAo;
+        if (historyValid) {
+            // Running average: weight counts the samples folded into the history, so the
+            // contribution of each frame stays bounded and converges instead of smearing.
+            float historyWeight = max(1.0, meta.r / kWeightScale);
+            float historyAo =
+                    textureLod(materialParams_historyAo, clampedHistoryUv, 0.0).r;
+            newWeight = min(historyWeight + 1.0, kMaxAccumulationWeight);
+            float historyContribution =
+                    (historyWeight / newWeight) * (1.0 - materialParams.feedback);
+            float currentContribution = 1.0 - historyContribution;
+            outputAo = clamp(historyAo * historyContribution +
+                    current.r * currentContribution, 0.0, 1.0);
+        } else {
+            // Reset: seed with the current frame, single sample of history.
+            newWeight = 1.0;
+            outputAo = current.r;
+        }
+
+        // Keep the current frame's packed depth so the downstream bilateral filter and the
+        // lighting upsampler see depth consistent with this frame's geometry.
+        postProcess.aoData = vec3(outputAo, current.g, current.b);
+        postProcess.bnData = materialConstants_hasBentNormals ?
+                textureLod(materialParams_ssao, vec3(uv, 1.0), 0.0).rgb :
+                vec3(0.0);
+
+        // Updated per-pixel history state for next frame's accumulation pass.
+        postProcess.metaData = vec4(
+                newWeight * kWeightScale / 255.0, pack(currentDepth), 1.0);
+    }
+}

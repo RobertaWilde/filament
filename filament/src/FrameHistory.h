@@ -52,6 +52,17 @@ struct FrameHistoryEntry {
         FrameGraphTexture::Descriptor desc;
         math::mat4 projection;
     } ssr;
+    struct TemporalAO {
+        // Accumulated ambient occlusion (single-channel, AO-buffer resolution).
+        FrameGraphTexture ao;
+        FrameGraphTexture::Descriptor aoDesc;
+        // Per-pixel history state: r = accumulation weight, gb = 16-bit packed reversed-Z
+        // depth, a = history valid flag.
+        FrameGraphTexture meta;
+        FrameGraphTexture::Descriptor metaDesc;
+        math::mat4f projection;    // world space to clip space of the history frame
+        bool valid = false;        // set on frames rendered with temporal AO active
+    } temporalAO;
     struct {
         math::mat4 projection;          // unjittered clip-from-user-world, includes ts
         math::float4 clipTransform{};   // ts as {sx, sy, tx, ty}

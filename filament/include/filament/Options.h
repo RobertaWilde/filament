@@ -530,6 +530,36 @@ struct AmbientOcclusionOptions {
         bool linearThickness = false;
     };
     Gtao gtao;                           // %codegen_skip_javascript% %codegen_java_flatten%
+
+    /**
+     * Temporal ambient occlusion options.
+     *
+     * Accumulates the per-frame SSAO buffer across frames using camera reprojection and, when
+     * available, object motion vectors. A persistent per-pixel history stores the accumulated
+     * occlusion, an accumulation weight, the history depth and a validity flag; pixels whose
+     * history cannot be trusted (disocclusion, camera jump, invalid or missing history) are
+     * reset to the current frame instead of being smeared.
+     */
+    struct Temporal {
+        /** enables or disables temporal accumulation and reprojection of ambient occlusion. */
+        bool enabled = false;
+        /**
+         * Blend factor of the current frame's AO into the history, in (0, 1]. Lower values
+         * accumulate more frames and remove more noise, at the cost of responsiveness.
+         */
+        float feedback = 0.15f;
+        /**
+         * Maximum raw reversed-Z difference between the reprojected depth and the depth stored
+         * with the history, above which the history pixel is treated as disoccluded and reset.
+         */
+        float depthThreshold = 0.01f;
+        /**
+         * Maximum reprojection displacement, in AO-buffer texels, above which the history pixel
+         * is rejected (e.g. on a camera jump).
+         */
+        float maxReprojectionTexels = 64.0f;
+    };
+    Temporal temporal;                    // %codegen_skip_javascript% %codegen_java_flatten%
 };
 
 /**

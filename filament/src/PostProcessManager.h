@@ -155,6 +155,17 @@ public:
             FrameGraphId<FrameGraphTexture> depth,
             AmbientOcclusionOptions const& options) noexcept;
 
+    // Temporal accumulation and reprojection of the SSAO buffer. The input and the returned
+    // texture share the SSAO buffer layout (2D array: AO + packed depth, optionally bent
+    // normals). objectMotionVectors is null when no object motion-vector pass runs this frame.
+    FrameGraphId<FrameGraphTexture> temporalAmbientOcclusion(FrameGraph& fg,
+            FrameGraphId<FrameGraphTexture> ssao,
+            FrameGraphId<FrameGraphTexture> const depth,
+            FrameGraphId<FrameGraphTexture> const objectMotionVectors,
+            const CameraInfo& cameraInfo,
+            FrameHistory& frameHistory,
+            AmbientOcclusionOptions const& options) noexcept;
+
     // Gaussian mipmap
     FrameGraphId<FrameGraphTexture> generateGaussianMipmap(FrameGraph& fg,
             FrameGraphId<FrameGraphTexture> input, size_t levels, bool reinhard,

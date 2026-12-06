@@ -318,7 +318,7 @@ Java_com_google_android_filament_View_nSetColorGrading(JNIEnv *env, jclass clazz
 }
 
 extern "C" JNIEXPORT void JNICALL
-Java_com_google_android_filament_View_nSetAmbientOcclusionOptions(JNIEnv *env, jclass clazz, jlong nativeView, jint aoType, jfloat radius, jfloat power, jfloat bias, jfloat resolution, jfloat intensity, jfloat bilateralThreshold, jint quality, jint lowPassFilter, jint upsampling, jboolean enabled, jboolean bentNormals, jfloat minHorizonAngleRad, jfloat ssctLightConeRad, jfloat ssctShadowDistance, jfloat ssctContactDistanceMax, jfloat ssctIntensity, jfloat ssctLightDirectionX, jfloat ssctLightDirectionY, jfloat ssctLightDirectionZ, jfloat ssctDepthBias, jfloat ssctDepthSlopeBias, jint ssctSampleCount, jint ssctRayCount, jboolean ssctEnabled, jint gtaoSampleSliceCount, jint gtaoSampleStepsPerSlice, jfloat gtaoThicknessHeuristic, jboolean gtaoUseVisibilityBitmasks, jfloat gtaoConstThickness, jboolean gtaoLinearThickness) {
+Java_com_google_android_filament_View_nSetAmbientOcclusionOptions(JNIEnv *env, jclass clazz, jlong nativeView, jint aoType, jfloat radius, jfloat power, jfloat bias, jfloat resolution, jfloat intensity, jfloat bilateralThreshold, jint quality, jint lowPassFilter, jint upsampling, jboolean enabled, jboolean bentNormals, jfloat minHorizonAngleRad, jfloat ssctLightConeRad, jfloat ssctShadowDistance, jfloat ssctContactDistanceMax, jfloat ssctIntensity, jfloat ssctLightDirectionX, jfloat ssctLightDirectionY, jfloat ssctLightDirectionZ, jfloat ssctDepthBias, jfloat ssctDepthSlopeBias, jint ssctSampleCount, jint ssctRayCount, jboolean ssctEnabled, jint gtaoSampleSliceCount, jint gtaoSampleStepsPerSlice, jfloat gtaoThicknessHeuristic, jboolean gtaoUseVisibilityBitmasks, jfloat gtaoConstThickness, jboolean gtaoLinearThickness, jboolean temporalEnabled, jfloat temporalFeedback, jfloat temporalDepthThreshold, jfloat temporalMaxReprojectionTexels) {
     View* const that = (View*) nativeView;
     View::AmbientOcclusionOptions options;
     options.aoType = (View::AmbientOcclusionOptions::AmbientOcclusionType)aoType;
@@ -350,6 +350,10 @@ Java_com_google_android_filament_View_nSetAmbientOcclusionOptions(JNIEnv *env, j
     options.gtao.constThickness = gtaoConstThickness;
     options.gtao.linearThickness = (bool)gtaoLinearThickness;
     options.ssct.lightDirection = math::float3{ ssctLightDirectionX, ssctLightDirectionY, ssctLightDirectionZ };
+    options.temporal.enabled = (bool)temporalEnabled;
+    options.temporal.feedback = temporalFeedback;
+    options.temporal.depthThreshold = temporalDepthThreshold;
+    options.temporal.maxReprojectionTexels = temporalMaxReprojectionTexels;
     that->setAmbientOcclusionOptions(options);
 }
 

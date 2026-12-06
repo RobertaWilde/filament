@@ -815,7 +815,7 @@ public class View {
      */
     public void setAmbientOcclusionOptions(@NonNull AmbientOcclusionOptions options) {
         mAmbientOcclusionOptions = options;
-        nSetAmbientOcclusionOptions(getNativeObject(), options.aoType.toFilamentNative(), options.radius, options.power, options.bias, options.resolution, options.intensity, options.bilateralThreshold, options.quality.toFilamentNative(), options.lowPassFilter.toFilamentNative(), options.upsampling.toFilamentNative(), options.enabled, options.bentNormals, options.minHorizonAngleRad, options.ssctLightConeRad, options.ssctShadowDistance, options.ssctContactDistanceMax, options.ssctIntensity, options.ssctLightDirection[0], options.ssctLightDirection[1], options.ssctLightDirection[2], options.ssctDepthBias, options.ssctDepthSlopeBias, options.ssctSampleCount, options.ssctRayCount, options.ssctEnabled, options.gtaoSampleSliceCount, options.gtaoSampleStepsPerSlice, options.gtaoThicknessHeuristic, options.gtaoUseVisibilityBitmasks, options.gtaoConstThickness, options.gtaoLinearThickness);
+        nSetAmbientOcclusionOptions(getNativeObject(), options.aoType.toFilamentNative(), options.radius, options.power, options.bias, options.resolution, options.intensity, options.bilateralThreshold, options.quality.toFilamentNative(), options.lowPassFilter.toFilamentNative(), options.upsampling.toFilamentNative(), options.enabled, options.bentNormals, options.minHorizonAngleRad, options.ssctLightConeRad, options.ssctShadowDistance, options.ssctContactDistanceMax, options.ssctIntensity, options.ssctLightDirection[0], options.ssctLightDirection[1], options.ssctLightDirection[2], options.ssctDepthBias, options.ssctDepthSlopeBias, options.ssctSampleCount, options.ssctRayCount, options.ssctEnabled, options.gtaoSampleSliceCount, options.gtaoSampleStepsPerSlice, options.gtaoThicknessHeuristic, options.gtaoUseVisibilityBitmasks, options.gtaoConstThickness, options.gtaoLinearThickness, options.temporalEnabled, options.temporalFeedback, options.temporalDepthThreshold, options.temporalMaxReprojectionTexels);
     }
 
     /**
@@ -2077,6 +2077,14 @@ public class View {
          * <p>Caution: Changing this option at runtime is very expensive as it may trigger a shader re-compilation.</p>
          */
         public boolean gtaoLinearThickness = false;
+        /** enables or disables temporal accumulation and reprojection of ambient occlusion. */
+        public boolean temporalEnabled = false;
+        /** blend factor of the current frame's AO into the history, in (0, 1]. */
+        public float temporalFeedback = 0.15f;
+        /** reversed-Z depth difference beyond which a history pixel is reset. */
+        public float temporalDepthThreshold = 0.01f;
+        /** maximum reprojection displacement, in AO-buffer texels. */
+        public float temporalMaxReprojectionTexels = 64.0f;
     }
 
     /**
@@ -2464,7 +2472,7 @@ public class View {
     private static native void nSetMotionVectorsOptions(long nativeView, boolean enabled);
     private static native void nSetMultiSampleAntiAliasingOptions(long nativeView, boolean enabled, int sampleCount, boolean customResolve);
     private static native void nSetColorGrading(long nativeView, long nativeColorGrading);
-    private static native void nSetAmbientOcclusionOptions(long nativeView, int aoType, float radius, float power, float bias, float resolution, float intensity, float bilateralThreshold, int quality, int lowPassFilter, int upsampling, boolean enabled, boolean bentNormals, float minHorizonAngleRad, float ssctLightConeRad, float ssctShadowDistance, float ssctContactDistanceMax, float ssctIntensity, float ssctLightDirectionX, float ssctLightDirectionY, float ssctLightDirectionZ, float ssctDepthBias, float ssctDepthSlopeBias, int ssctSampleCount, int ssctRayCount, boolean ssctEnabled, int gtaoSampleSliceCount, int gtaoSampleStepsPerSlice, float gtaoThicknessHeuristic, boolean gtaoUseVisibilityBitmasks, float gtaoConstThickness, boolean gtaoLinearThickness);
+    private static native void nSetAmbientOcclusionOptions(long nativeView, int aoType, float radius, float power, float bias, float resolution, float intensity, float bilateralThreshold, int quality, int lowPassFilter, int upsampling, boolean enabled, boolean bentNormals, float minHorizonAngleRad, float ssctLightConeRad, float ssctShadowDistance, float ssctContactDistanceMax, float ssctIntensity, float ssctLightDirectionX, float ssctLightDirectionY, float ssctLightDirectionZ, float ssctDepthBias, float ssctDepthSlopeBias, int ssctSampleCount, int ssctRayCount, boolean ssctEnabled, int gtaoSampleSliceCount, int gtaoSampleStepsPerSlice, float gtaoThicknessHeuristic, boolean gtaoUseVisibilityBitmasks, float gtaoConstThickness, boolean gtaoLinearThickness, boolean temporalEnabled, float temporalFeedback, float temporalDepthThreshold, float temporalMaxReprojectionTexels);
     private static native void nSetBloomOptions(long nativeView, long nativeDirt, float dirtStrength, float strength, int resolution, int levels, int blendMode, boolean threshold, boolean enabled, float highlight, int quality, boolean lensFlare, boolean starburst, float chromaticAberration, int ghostCount, float ghostSpacing, float ghostThreshold, float haloThickness, float haloRadius, float haloThreshold);
     private static native void nSetFogOptions(long nativeView, float distance, float cutOffDistance, float maximumOpacity, float height, float heightFalloff, float colorX, float colorY, float colorZ, float density, float inScatteringStart, float inScatteringSize, boolean fogColorFromIbl, long nativeSkyColor, boolean enabled);
     private static native void nSetDepthOfFieldOptions(long nativeView, float cocScale, float cocAspectRatio, float maxApertureDiameter, boolean enabled, int filter, boolean nativeResolution, int foregroundRingCount, int backgroundRingCount, int fastGatherRingCount, int maxForegroundCOC, int maxBackgroundCOC);

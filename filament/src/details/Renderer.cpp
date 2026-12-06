@@ -1583,6 +1583,24 @@ void FRenderer::renderJob(DriverApi& driver, LinearAllocatorArena& arena, FView&
         }
     }
 
+    // --------------------------------------------------------------------------------------------
+    // Temporal ambient occlusion -- reproject and accumulate the SSAO buffer
+
+    // Temporal AO uses the SSAO 2D-array's second layer for bent normals; the multiview path
+    // instead stores one eye per layer, so temporal accumulation is limited to monoscopic views.
+    if (aoOptions.enabled && aoOptions.temporal.enabled && !isRenderingMultiview) {
+        auto const ssao = blackboard.get<FrameGraphTexture>("ssao");
+        // The object motion vectors exist only while the motion-vector pass is active; with no
+        // moving renderable they are backed by the zero texture, which the material reads as
+        // "no object motion". With motion vectors disabled entirely, the id stays null.
+        auto const objectMotionVectors = view.isMotionVectorsActive() ?
+                blackboard.get<FrameGraphTexture>("objectMotionVectors") :
+                FrameGraphId<FrameGraphTexture>{};
+        auto const temporalAO = ppm.temporalAmbientOcclusion(fg, ssao, depth,
+                objectMotionVectors, cameraInfo, view.getFrameHistory(), aoOptions);
+        blackboard["ssao"] = temporalAO;
+    }
+
     // Debug: CSM visualisation
     if (UTILS_UNLIKELY(engine.debug.shadowmap.visualize_cascades &&
                        view.hasShadowing() && view.hasDirectionalLighting())) {

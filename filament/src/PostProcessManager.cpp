@@ -1318,6 +1318,201 @@ FrameGraphId<FrameGraphTexture> PostProcessManager::screenSpaceAmbientOcclusion(
     return ssao;
 }
 
+FrameGraphId<FrameGraphTexture> PostProcessManager::temporalAmbientOcclusion(
+        FrameGraph& fg,
+        FrameGraphId<FrameGraphTexture> ssao,
+        FrameGraphId<FrameGraphTexture> const depth,
+        FrameGraphId<FrameGraphTexture> const objectMotionVectors,
+        CameraInfo const& cameraInfo,
+        FrameHistory& frameHistory,
+        AmbientOcclusionOptions const& options) noexcept {
+    assert_invariant(ssao);
+    assert_invariant(depth);
+
+    auto const& previous = frameHistory.getPrevious().temporalAO;
+    auto& current = frameHistory.getCurrent().temporalAO;
+
+    auto const& aoDesc = fg.getDescriptor(ssao);
+    auto const& depthDesc = fg.getDescriptor(depth);
+    const bool computeBentNormals = options.bentNormals;
+    const bool hasMotionVectors = bool(objectMotionVectors);
+
+    // Without a history yet (first frame, feature re-enabled, resolution change), the material
+    // compares the current frame against itself through the fallback textures below and the
+    // validity flag stays 0, so every pixel correctly takes the reset path.
+    FrameGraphId<FrameGraphTexture> historyAo = ssao;
+    if (UTILS_LIKELY(previous.valid && previous.ao.handle)) {
+        historyAo = fg.import("Temporal AO history", previous.aoDesc,
+                FrameGraphTexture::Usage::SAMPLEABLE, previous.ao);
+    }
+
+    struct TemporalAOPassData {
+        FrameGraphId<FrameGraphTexture> ssao;
+        FrameGraphId<FrameGraphTexture> depth;
+        FrameGraphId<FrameGraphTexture> objectMotionVectors;
+        FrameGraphId<FrameGraphTexture> historyAo;
+        FrameGraphId<FrameGraphTexture> historyMeta;
+        FrameGraphId<FrameGraphTexture> output;
+        FrameGraphId<FrameGraphTexture> outputLayer0;
+        FrameGraphId<FrameGraphTexture> outputLayer1;
+        FrameGraphId<FrameGraphTexture> meta;
+    };
+
+    // The history metadata is RGBA8: r = weight (quantized), gb = 16-bit packed reversed-Z
+    // depth (the SSAO buffer's pack() encoding), a = valid. With no previous frame it is
+    // backed by the zero texture, whose a == 0 makes the material reject every history sample.
+    FrameGraphTexture::Descriptor const metaHistoryDesc{
+            .width = aoDesc.width,
+            .height = aoDesc.height,
+            .format = TextureFormat::RGBA8
+    };
+    FrameGraphId<FrameGraphTexture> historyMeta;
+    if (UTILS_LIKELY(previous.valid && previous.meta.handle)) {
+        historyMeta = fg.import("Temporal AO meta history", previous.metaDesc,
+                FrameGraphTexture::Usage::SAMPLEABLE, previous.meta);
+    }
+
+    auto const& temporalAOPass = fg.addPass<TemporalAOPassData>("Temporal AO Pass",
+            [&](FrameGraph::Builder& builder, auto& data) {
+                data.ssao = builder.sample(ssao);
+                data.depth = builder.sample(depth);
+                if (hasMotionVectors) {
+                    data.objectMotionVectors = builder.sample(objectMotionVectors);
+                }
+                data.historyAo = builder.sample(historyAo);
+                data.historyMeta = historyMeta ? builder.sample(historyMeta) :
+                        FrameGraphId<FrameGraphTexture>{};
+
+                // Accumulated AO keeps the SSAO 2D-array layout so the bilateral blur and the
+                // lighting upsampler are unchanged. The material always declares three MRT
+                // outputs, so the array always has two layers; layer 1 is a placeholder when
+                // bent normals are disabled.
+                data.output = builder.createTexture("Temporal AO Buffer", {
+                        .width = aoDesc.width,
+                        .height = aoDesc.height,
+                        .depth = 2u,
+                        .type = Texture::Sampler::SAMPLER_2D_ARRAY,
+                        .format = aoDesc.format
+                });
+
+                // Per-pixel persistent state: accumulation weight, packed depth, valid flag.
+                data.meta = builder.createTexture("Temporal AO Meta", metaHistoryDesc);
+
+                data.outputLayer0 = builder.createSubresource(data.output,
+                        "Temporal AO attachment", { .layer = 0 });
+                data.outputLayer1 = builder.createSubresource(data.output,
+                        "Bent Normals attachment", { .layer = 1 });
+                data.outputLayer0 = builder.write(data.outputLayer0,
+                        FrameGraphTexture::Usage::COLOR_ATTACHMENT);
+                data.outputLayer1 = builder.write(data.outputLayer1,
+                        FrameGraphTexture::Usage::COLOR_ATTACHMENT);
+                data.meta = builder.write(data.meta,
+                        FrameGraphTexture::Usage::COLOR_ATTACHMENT);
+
+                // Fixed contiguous slots: COLOR0 = AO layer 0, COLOR1 = bent normals layer 1,
+                // COLOR2 = history metadata.
+                FrameGraphRenderPass::Descriptor rpDesc{};
+                rpDesc.attachments.color[0] = data.outputLayer0;
+                rpDesc.attachments.color[1] = data.outputLayer1;
+                rpDesc.attachments.color[2] = data.meta;
+                // Black clear: the metadata attachment reads back as invalid (alpha = 0) for
+                // any texel the full-screen quad does not cover; the AO attachments are fully
+                // overwritten by the quad.
+                rpDesc.clearColor = ClearColorValue{ 0.0f, 0.0f, 0.0f, 0.0f };
+                rpDesc.clearFlags = TargetBufferFlags::COLOR0 |
+                        TargetBufferFlags::COLOR1 | TargetBufferFlags::COLOR2;
+                builder.declareRenderPass("Temporal AO Target", rpDesc);
+            },
+            [=, this, &current, &cameraInfo](FrameGraphResources const& resources,
+                    auto const& data, DriverApi& driver) {
+                bindPostProcessDescriptorSet(driver);
+                bindPerRenderableDescriptorSet(driver);
+
+                auto& material = getPostProcessMaterial("temporalAo");
+                FMaterial* const ma = material.getMaterial(mEngine);
+                ma->getPrograms().setConstants({
+                        { "hasMotionVectors", hasMotionVectors },
+                        { "hasBentNormals", computeBentNormals },
+                });
+
+                FMaterialInstance* const mi = getMaterialInstance(driver, ma);
+
+                auto const ssaoTexture = resources.getTexture(data.ssao);
+                auto const depthTexture = resources.getTexture(data.depth);
+                auto const historyAoTexture = resources.getTexture(data.historyAo);
+                auto const historyMetaTexture = data.historyMeta ?
+                        resources.getTexture(data.historyMeta) : getZeroTexture();
+                auto const motionVectorsTexture = data.objectMotionVectors ?
+                        resources.getTexture(data.objectMotionVectors) : getZeroTexture();
+
+                mi->setParameter("ssao", ssaoTexture, SamplerParams{});
+                mi->setParameter("structureDepth", depthTexture, SamplerParams{});
+                mi->setParameter("historyAo", historyAoTexture, SamplerParams{});
+                mi->setParameter("historyMeta", historyMetaTexture, SamplerParams{});
+                mi->setParameter("motionVectors", motionVectorsTexture, SamplerParams{});
+
+                constexpr mat4f normalizedToClip{ mat4f::row_major_init{
+                        2, 0, 0, -1,
+                        0, 2, 0, -1,
+                        0, 0, 1,  0,
+                        0, 0, 0,  1
+                }};
+
+                mat4f const historyProjection = previous.valid ?
+                        previous.projection : cameraInfo.projection;
+                mi->setParameter("reprojection",
+                        mat4f{ historyProjection * inverse(cameraInfo.projection) } *
+                        normalizedToClip);
+
+                mi->setParameter("aoResolution", float4{
+                        float(aoDesc.width), float(aoDesc.height),
+                        1.0f / float(aoDesc.width), 1.0f / float(aoDesc.height) });
+                mi->setParameter("aoToRenderScale", float2{
+                        float(aoDesc.width) / float(depthDesc.width),
+                        float(aoDesc.height) / float(depthDesc.height) });
+
+                mi->setParameter("feedback", options.temporal.feedback);
+                mi->setParameter("depthThreshold", options.temporal.depthThreshold);
+                mi->setParameter("maxReprojectionTexels",
+                        options.temporal.maxReprojectionTexels);
+
+                mi->commit(driver, getUboManager());
+                mi->use(driver);
+
+                auto out = resources.getRenderPassInfo();
+                auto const pipeline = getPipelineState(mi);
+                driver.beginRenderPass(out.target, out.params);
+                driver.draw(pipeline, mFullScreenQuadRph, 0, 3, 1);
+                driver.endRenderPass();
+                unbindAllDescriptorSets(driver);
+            });
+
+    FrameGraphId<FrameGraphTexture> const output = temporalAOPass->output;
+    FrameGraphId<FrameGraphTexture> const meta = temporalAOPass->meta;
+
+    // Detach the two history textures so they survive the frame graph and can be imported back
+    // next frame. sideEffect() keeps this export pass from being culled.
+    struct ExportTemporalAOHistoryData {
+        FrameGraphId<FrameGraphTexture> ao;
+        FrameGraphId<FrameGraphTexture> meta;
+    };
+    fg.addPass<ExportTemporalAOHistoryData>("Export Temporal AO history",
+            [&](FrameGraph::Builder& builder, auto& data) {
+                builder.sideEffect();
+                data.ao = builder.sample(output);
+                data.meta = builder.sample(meta);
+            },
+            [&current](FrameGraphResources const& resources, auto const& data) {
+                resources.detach(data.ao, &current.ao, &current.aoDesc);
+                resources.detach(data.meta, &current.meta, &current.metaDesc);
+            });
+
+    current.projection = cameraInfo.projection;
+    current.valid = true;
+
+    return output;
+}
+
 FrameGraphId<FrameGraphTexture> PostProcessManager::bilateralBlurPass(FrameGraph& fg,
         FrameGraphId<FrameGraphTexture> const input,
         FrameGraphId<FrameGraphTexture> depth,
