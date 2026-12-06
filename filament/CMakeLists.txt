@@ -109,6 +109,7 @@ set(SRCS
         src/RendererUtils.cpp
         src/ResourceList.cpp
         src/Scene.cpp
+        src/ShadowFrameScheduler.cpp
         src/ShadowMap.cpp
         src/ShadowMapManager.cpp
         src/SkinningBuffer.cpp
@@ -207,6 +208,7 @@ set(PRIVATE_HDRS
         src/RenderPrimitive.h
         src/RendererUtils.h
         src/ResourceList.h
+        src/ShadowFrameScheduler.h
         src/ShadowMap.h
         src/ShadowMapManager.h
         src/SharedHandle.h

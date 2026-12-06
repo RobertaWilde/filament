@@ -1,0 +1,17 @@
+{
+  "root": "/home/dev/feedback/uid72127",
+  "B": "/home/dev/feedback/uid72127",
+  "sha": "86c2a4429ec1a1483c2e2eadd17417102e149130",
+  "wslDistro": "Ubuntu-26.04",
+  "source": {
+    "owner": "google",
+    "repo": "filament",
+    "sha": "86c2a4429ec1a1483c2e2eadd17417102e149130"
+  },
+  "fork": {
+    "owner": "RobertaWilde",
+    "repo": "filament",
+    "cloneUrl": "https://github.com/RobertaWilde/filament.git"
+  },
+  "at": "2026-12-06T21:03:49.112Z"
+}

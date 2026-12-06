@@ -283,6 +283,10 @@ ShadowMapManager::ShadowTechnique ShadowMapManager::update(
                 entry.options);
     }
 
+    // Maintain the light/importance/frame/resolution/staleness table and allocate the frame
+    // shadow-update budget before any shadow work is scheduled.
+    scheduleShadowFrame(builder, engine, cameraInfo, lightData);
+
     ShadowTechnique shadowTechnique = {};
 
     calculateTextureRequirements(engine, view, lightData);
@@ -350,6 +354,74 @@ ShadowMapManager::Builder& ShadowMapManager::Builder::shadowMap(Entity const lig
     return *this;
 }
 
+void ShadowMapManager::scheduleShadowFrame(Builder const& builder,
+        FEngine& engine, CameraInfo const& cameraInfo,
+        FScene::LightSoa const& lightData) noexcept {
+    ++mShadowFrameCount;
+
+    std::vector<ShadowLightDescriptor> descriptors;
+    descriptors.reserve(builder.mShadowMaps.size());
+
+    auto const& lightManager = engine.getLightManager();
+    math::float3 const cameraPosition = cameraInfo.getPosition();
+
+    // The builder holds one entry per ShadowMap (one per cascade or cubemap face), so group
+    // entries by light entity and count them as the light's update cost.
+    for (Builder::ShadowMap const& entry : builder.mShadowMaps) {
+        size_t descriptorIndex = descriptors.size();
+        for (size_t i = 0; i < descriptors.size(); ++i) {
+            if (descriptors[i].light == entry.lightEntity) {
+                descriptorIndex = i;
+                break;
+            }
+        }
+
+        if (descriptorIndex == descriptors.size()) {
+            float importance = 1.0f;
+            switch (entry.shadowType) {
+                case ShadowMap::ShadowLightType::DIRECTIONAL:
+                    // The dominant directional (sun) light is always the primary shadow source.
+                    importance = 1024.0f;
+                    break;
+                case ShadowMap::ShadowLightType::SPOT:
+                case ShadowMap::ShadowLightType::POINT: {
+                    math::float3 const lightPosition =
+                            lightData.elementAt<FScene::POSITION_RADIUS>(entry.lightSoAIndex).xyz;
+                    float const distance = length(lightPosition - cameraPosition);
+                    float const proximity = 1.0f / (1.0f + distance * 0.05f);
+                    FLightManager::Instance const instance =
+                            lightManager.getInstance(entry.lightEntity);
+                    float const intensity = instance ? lightManager.getIntensity(instance) : 0.0f;
+                    float const brightness = intensity / (intensity + 1000.0f);
+                    // A point light renders six faces, so weight it below a spot light.
+                    float const typeWeight =
+                            entry.shadowType == ShadowMap::ShadowLightType::SPOT ? 2.0f : 1.0f;
+                    importance = typeWeight * (0.5f + 0.5f * brightness) * proximity;
+                    break;
+                }
+            }
+
+            ShadowLightDescriptor descriptor;
+            descriptor.light = entry.lightEntity;
+            descriptor.importance = importance;
+            descriptor.requestedResolution = entry.options->mapSize;
+            descriptor.mapCount = 1;
+            descriptors.push_back(descriptor);
+        } else {
+            descriptors[descriptorIndex].mapCount += 1;
+            descriptors[descriptorIndex].requestedResolution =
+                    std::max(descriptors[descriptorIndex].requestedResolution,
+                            entry.options->mapSize);
+        }
+    }
+
+    // Reconcile the table (register new lights, prune deleted ones), allocate the budget and
+    // commit the lights selected for this frame's shadow update.
+    mShadowFrameScheduler.sync(descriptors);
+    mShadowFrameScheduler.allocate(mShadowFrameCount);
+    mShadowFrameScheduler.commitFrame(mShadowFrameCount);
+}
+
 FrameGraphId<FrameGraphTexture> ShadowMapManager::render(FEngine& engine, FrameGraph& fg,
         RenderPassBuilder const& passBuilder,
         FView& view, CameraInfo const& mainCameraInfo,
@@ -403,7 +475,8 @@ FrameGraphId<FrameGraphTexture> ShadowMapManager::render(FEngine& engine, FrameG
                         // if hasVisibleShadows() is false, we're guaranteed the shader won't
                         // sample this shadow map (see PerViewUib::cascades and
                         // ShadowMapManager::updateCascadeShadowMaps)
-                        if (shadowMap.hasVisibleShadows()) {
+                        if (shadowMap.hasVisibleShadows() &&
+                                mShadowFrameScheduler.isScheduled(shadowMap.getLightEntity())) {
                             passList.push_back({
                                     {}, &shadowMap, directionalShadowCastersRange,
                                     VISIBLE_DIR_SHADOW_RENDERABLE });
@@ -419,25 +492,31 @@ FrameGraphId<FrameGraphTexture> ShadowMapManager::render(FEngine& engine, FrameG
                     for (auto& shadowMap : getSpotShadowMaps()) {
                         assert_invariant(!shadowMap.isDirectionalShadow());
 
-                        switch (shadowMap.getShadowLightType()) {
-                            case ShadowLightType::DIRECTIONAL:
-                                // we should never be here
-                                break;
-                            case ShadowLightType::SPOT:
-                                prepareSpotShadowMap(shadowMap, engine, view, mainCameraInfo,
-                                        view.getLightData(), mSceneInfo);
-                                break;
-                            case ShadowLightType::POINT:
-                                preparePointShadowMap(shadowMap, engine, view, mainCameraInfo,
-                                        view.getLightData(), mSceneInfo);
-                                break;
-                        }
+                        // Frame-sliced update: lights deferred by the budget allocation keep their
+                        // previous shadow map (and staleness is tracked in the scheduler table),
+                        // so skip their camera refresh and shadow pass for this frame.
+                        if (mShadowFrameScheduler.isScheduled(shadowMap.getLightEntity())) {
+                            switch (shadowMap.getShadowLightType()) {
+                                case ShadowLightType::DIRECTIONAL:
+                                    // we should never be here
+                                    break;
+                                case ShadowLightType::SPOT:
+                                    prepareSpotShadowMap(shadowMap, engine, view, mainCameraInfo,
+                                            view.getLightData(), mSceneInfo);
+                                    break;
+                                case ShadowLightType::POINT:
+                                    preparePointShadowMap(shadowMap, engine, view, mainCameraInfo,
+                                            view.getLightData(), mSceneInfo);
+                                    break;
+                            }
 
-                        // For spot/point lights, shadowMap.hasVisibleShadows() doesn't guarantee
-                        // the shader won't access the shadow map, so we must generate it.
-                        passList.push_back({
-                                {}, &shadowMap, spotShadowCastersRange,
-                                VISIBLE_DYN_SHADOW_RENDERABLE });
+                            // For spot/point lights, shadowMap.hasVisibleShadows() doesn't
+                            // guarantee the shader won't access the shadow map, so we must
+                            // generate it whenever it is scheduled.
+                            passList.push_back({
+                                    {}, &shadowMap, spotShadowCastersRange,
+                                    VISIBLE_DYN_SHADOW_RENDERABLE });
+                        }
                     }
                 }
 

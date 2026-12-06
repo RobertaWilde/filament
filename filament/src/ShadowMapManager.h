@@ -18,6 +18,7 @@
 #define TNT_FILAMENT_DETAILS_SHADOWMAPMANAGER_H
 
 #include "Culler.h"
+#include "ShadowFrameScheduler.h"
 #include "ShadowMap.h"
 
 #include "components/RenderableManager.h"
@@ -170,6 +171,19 @@ public:
 
     bool hasSpotShadows() const { return mSpotShadowMapCount > 0; }
 
+    // Frame-sliced multi-light shadow scheduling: the "light / importance / last-updated
+    // frame / resolution / staleness" table and the per-frame budget allocation plan.
+    // The default configuration is unlimited, preserving the historical every-frame update
+    // behavior; configure a budget to enable importance-ordered rotation and resolution
+    // selection under load.
+    ShadowFrameScheduler& getShadowFrameScheduler() noexcept { return mShadowFrameScheduler; }
+    ShadowFrameScheduler const& getShadowFrameScheduler() const noexcept {
+        return mShadowFrameScheduler;
+    }
+    void setShadowBudgetConfig(ShadowBudgetConfig const& config) noexcept {
+        mShadowFrameScheduler.setConfig(config);
+    }
+
     // for debugging only
     utils::FixedCapacityVector<Camera const*> getDirectionalShadowCameras() const noexcept;
 
@@ -231,6 +245,11 @@ private:
 
     void calculateTextureRequirements(FEngine&, FView& view,
             FScene::LightSoa const&) noexcept;
+
+    // Synchronizes the ShadowFrameScheduler table with this frame's builder lights and runs
+    // the per-frame budget allocation, committing the lights selected for update.
+    void scheduleShadowFrame(Builder const& builder, FEngine& engine,
+            CameraInfo const& cameraInfo, FScene::LightSoa const& lightData) noexcept;
 
     void prepareSpotShadowMap(ShadowMap& shadowMap,
             FEngine& engine, FView& view, CameraInfo const& mainCameraInfo,
@@ -298,6 +317,11 @@ private:
     backend::Handle<backend::HwBufferObject> mShadowUbh;
 
     ShadowMappingUniforms mShadowMappingUniforms{};
+
+    // Multi-light frame-slicing / budget allocation table and monotonically increasing frame
+    // counter used as the scheduler's frame clock.
+    ShadowFrameScheduler mShadowFrameScheduler;
+    uint64_t mShadowFrameCount = 0;
 
     ShadowMap::SceneInfo mSceneInfo{};
 
