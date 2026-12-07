@@ -13,6 +13,7 @@ set(PUBLIC_HDRS
     ${PUBLIC_HDR_DIR}/ibl/CubemapSH.h
     ${PUBLIC_HDR_DIR}/ibl/CubemapUtils.h
     ${PUBLIC_HDR_DIR}/ibl/Image.h
+    ${PUBLIC_HDR_DIR}/ibl/SHCompression.h
     ${PUBLIC_HDR_DIR}/ibl/utilities.h
 )
 
@@ -26,6 +27,7 @@ set(SRCS
     src/CubemapSH.cpp
     src/CubemapUtils.cpp
     src/Image.cpp
+    src/SHCompression.cpp
 )
 
 # ==================================================================================================
@@ -62,3 +64,14 @@ endif()
 install(TARGETS ${TARGET} ARCHIVE DESTINATION lib/${DIST_DIR})
 install(TARGETS ${TARGET}-lite ARCHIVE DESTINATION lib/${DIST_DIR})
 install(DIRECTORY ${PUBLIC_HDR_DIR}/ibl DESTINATION include)
+
+# ==================================================================================================
+# Tests
+# ==================================================================================================
+if (FILAMENT_BUILD_TESTING AND NOT WASM)
+    add_executable(test_${TARGET}
+            test/test_SHCompression.cpp
+    )
+    target_link_libraries(test_${TARGET} PRIVATE ${TARGET} gtest)
+    set_target_properties(test_${TARGET} PROPERTIES FOLDER Tests)
+endif()

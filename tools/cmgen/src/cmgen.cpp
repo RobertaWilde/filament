@@ -21,6 +21,7 @@
 #include <ibl/CubemapSH.h>
 #include <ibl/CubemapUtils.h>
 #include <ibl/Image.h>
+#include <ibl/SHCompression.h>
 #include <ibl/utilities.h>
 
 #include <imageio/ImageDecoder.h>
@@ -36,6 +37,7 @@
 #include <math/scalar.h>
 #include <math/vec4.h>
 
+#include <algorithm>
 #include <cmath>
 #include <fstream>
 #include <iomanip>
@@ -83,6 +85,7 @@ static bool g_sh_output = false;
 static bool g_sh_shader = false;
 static bool g_sh_irradiance = false;
 static float g_sh_window = 0.0f; // <0 none, 0=auto, or cutoff
+static bool g_sh_compress_eval = false;
 static bool g_noclamp = true;
 static ShFile g_sh_file = ShFile::SH_NONE;
 static utils::Path g_sh_filename;
@@ -222,6 +225,9 @@ static void printUsage(char* name) {
             "       Irradiance SH coefficients\n\n"
             "   --sh-window=cutoff|no|auto (default), -w cutoff|no|auto (default)\n"
             "       SH windowing to reduce ringing\n\n"
+            "   --sh-compress-eval\n"
+            "       Evaluate SH probe compression (band truncation + quantization) and print\n"
+            "       the probe/bands/quantization/reconstruction-error table after baking\n\n"
             "   --debug, -d\n"
             "       Generate extra data for debugging\n\n"
     );
@@ -244,7 +250,7 @@ static void license() {
 }
 
 static int handleCommandLineArgments(int argc, char* argv[]) {
-    static constexpr const char* OPTSTR = "hqidt:f:c:s:x:w:S:";
+    static constexpr const char* OPTSTR = "hqidt:f:c:s:x:w:S:E";
     static const utils::getopt::option OPTIONS[] = {
             { "help",                       utils::getopt::no_argument, nullptr, 'h' },
             { "license",                    utils::getopt::no_argument, nullptr, 'l' },
@@ -260,6 +266,7 @@ static int handleCommandLineArgments(int argc, char* argv[]) {
             { "sh-irradiance",              utils::getopt::no_argument, nullptr, 'i' },
             { "sh-shader",                  utils::getopt::no_argument, nullptr, 'b' },
             { "sh-window",            utils::getopt::required_argument, nullptr, 'w' },
+            { "sh-compress-eval",           utils::getopt::no_argument, nullptr, 'E' },
             { "clamp",                      utils::getopt::no_argument, nullptr, 'K' },
             { "ibl-is-mipmap",        utils::getopt::required_argument, nullptr, 'y' },
             { "ibl-ld",               utils::getopt::required_argument, nullptr, 'p' },
@@ -392,6 +399,12 @@ static int handleCommandLineArgments(int argc, char* argv[]) {
                 break;
             case 'K':
                 g_noclamp = false;
+                break;
+            case 'E':
+                g_sh_compress_eval = true;
+                if (g_sh_compute == 0) {
+                    g_sh_compute = 3;
+                }
                 break;
             case 'i':
                 g_sh_compute = 1;
@@ -809,6 +822,33 @@ void sphericalHarmonics(utils::JobSystem& js, const utils::Path& iname, const Cu
             }
         }
     }
+    // Bake-time compression evaluation: exercise band truncation and several quantization
+    // widths on the freshly baked probe and emit the required
+    // "probe / bands / quantization / reconstruction error" table.
+    if (g_sh_compress_eval) {
+        const size_t sourceBands = g_sh_compute;
+        std::vector<SHCompression::Params> configs = {
+                { 0, SHCompression::QuantizationMode::SNORM,  8 },
+                { 1, SHCompression::QuantizationMode::SNORM,  8 },
+                { 2, SHCompression::QuantizationMode::SNORM,  8 },
+                { 2, SHCompression::QuantizationMode::SNORM, 10 },
+                { 3, SHCompression::QuantizationMode::SNORM,  8 },
+                { 3, SHCompression::QuantizationMode::SNORM, 10 },
+                { 3, SHCompression::QuantizationMode::SNORM, 16 },
+                { 3, SHCompression::QuantizationMode::FLOAT32, 0 },
+        };
+        // Only keep configurations that fit the baked band count.
+        configs.erase(std::remove_if(configs.begin(), configs.end(),
+                [sourceBands](const SHCompression::Params& config) {
+                    return config.bands > sourceBands;
+                }), configs.end());
+        const SHCompression::Report report = SHCompression::buildEvaluationReport(
+                sh.get(), 1, sourceBands, configs);
+        if (!g_quiet) {
+            std::cout << SHCompression::reportToString(report);
+        }
+    }
+
     // Stash the computed coefficients in case we need to use them at a later stage (e.g. KTX gen)
     g_sh_coefficients = std::move(sh);
 }
