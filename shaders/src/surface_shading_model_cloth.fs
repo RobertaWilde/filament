@@ -10,9 +10,21 @@
  * details to a material.
  */
 vec3 surfaceShading(const PixelParams pixel, const Light light, float occlusion) {
+#if defined(MATERIAL_HAS_DOUBLE_SIDED_CAPABILITY)
+    // The decision table (material / double-sided flag / normal direction /
+    // transmission coefficient) is evaluated before shading. The framework
+    // already flips the tangent frame on back faces; this call additionally
+    // guards against degenerate normals and computes the transmission.
+    DoubleSidedClothParams clothParams =
+            evaluateDoubleSidedCloth(pixel.clothThickness);
+    vec3 n = clothParams.shadingNormal;
+#else
+    vec3 n = shading_normal;
+#endif
+
     vec3 h = normalize(shading_view + light.l);
     float NoL = light.NoL;
-    float NoH = saturate(dot(shading_normal, h));
+    float NoH = saturate(dot(n, h));
     float LoH = saturate(dot(light.l, h));
 
     // specular BRDF
@@ -33,6 +45,20 @@ vec3 surfaceShading(const PixelParams pixel, const Light light, float occlusion)
     // Neubelt and Pettineo 2013, "Crafting a Next-gen Material Pipeline for The Order: 1886"
     // The effect is fairly subtle and not deemed worth the cost for mobile
     vec3 Fd = diffuse * pixel.diffuseColor;
+
+#if defined(MATERIAL_HAS_DOUBLE_SIDED_CAPABILITY)
+    // Thickness-based transmission: light coming from behind the fabric wraps
+    // around the outward (back-facing) normal and is attenuated by the
+    // thickness coefficient from the material / double-sided decision table.
+    // Kept separate from Fd because the reflected path below is multiplied by
+    // NoL, which vanishes for a light shining through the back of the cloth.
+    vec3 transmitted = vec3(0.0);
+    if (clothParams.transmission > 0.0) {
+        float backNoL = saturate(dot(-n, light.l));
+        float wrap = Fd_Wrap(backNoL, 0.5) * clothParams.transmission;
+        transmitted = pixel.diffuseColor * Fd_Lambert() * wrap;
+    }
+#endif
 
 #if defined(MATERIAL_HAS_SUBSURFACE_COLOR)
     // Cheap subsurface scatter
@@ -55,6 +81,12 @@ vec3 surfaceShading(const PixelParams pixel, const Light light, float occlusion)
 
     vec3 color = Fd + Fr;
     color *= light.colorIntensity.rgb * (light.colorIntensity.w * light.attenuation * NoL * occlusion);
+#endif
+
+#if defined(MATERIAL_HAS_DOUBLE_SIDED_CAPABILITY)
+    // Transmitted light does not depend on NoL: the back-face NoL is negative.
+    color += transmitted * light.colorIntensity.rgb *
+            (light.colorIntensity.w * light.attenuation * occlusion);
 #endif
 
     return color;

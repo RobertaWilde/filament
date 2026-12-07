@@ -1,0 +1,13 @@
+material {
+    name : DoubleSidedClothNoThicknessTest,
+    shadingModel : cloth,
+    doubleSided : true
+}
+
+fragment {
+    void material(inout MaterialInputs material) {
+        prepareMaterial(material);
+        material.roughness = 0.7;
+        material.sheenColor = material.baseColor.rgb;
+    }
+}

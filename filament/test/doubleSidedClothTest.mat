@@ -1,0 +1,25 @@
+material {
+    name : DoubleSidedClothTest,
+    shadingModel : cloth,
+    doubleSided : true,
+    parameters : [
+        {
+            type : float3,
+            name : baseColor
+        },
+        {
+            type : float,
+            name : thickness
+        }
+    ]
+}
+
+fragment {
+    void material(inout MaterialInputs material) {
+        prepareMaterial(material);
+        material.baseColor.rgb = materialParams.baseColor;
+        material.roughness = 0.8;
+        material.sheenColor = materialParams.baseColor;
+        material.thickness = materialParams.thickness;
+    }
+}

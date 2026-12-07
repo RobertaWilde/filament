@@ -24,6 +24,24 @@ void computeShadingParams() {
     }
 #endif
 
+#if defined(SHADING_MODEL_CLOTH) && defined(MATERIAL_HAS_DOUBLE_SIDED_CAPABILITY)
+    // Boundary 2: guard against a degenerate interpolated geometric normal
+    // before normalize() would produce NaNs. The tangent frame is rebuilt from
+    // the sanitized normal to keep the basis orthogonal.
+    n = sanitizeClothNormalAxis(n);
+#if defined(MATERIAL_NEEDS_TBN)
+    if (dot(t, t) <= DOUBLE_SIDED_CLOTH_NORMAL_EPS) {
+        vec3 fallbackAxis = abs(n.y) < 0.99 ?
+                vec3(0.0, 1.0, 0.0) : vec3(1.0, 0.0, 0.0);
+        t = normalize(cross(fallbackAxis, n));
+    } else {
+        // Re-orthogonalize the tangent against the sanitized normal.
+        t = normalize(t - n * dot(n, t));
+    }
+    b = normalize(cross(n, t));
+#endif
+#endif
+
     shading_geometricNormal = normalize(n);
 
 #if defined(MATERIAL_NEEDS_TBN)

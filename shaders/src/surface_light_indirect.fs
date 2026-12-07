@@ -839,6 +839,21 @@ void evaluateIBL(const MaterialInputs material, const PixelParams pixel, inout v
 #endif
     vec3 Fd = pixel.diffuseColor * diffuseIrradiance;
 
+#if defined(SHADING_MODEL_CLOTH) && defined(MATERIAL_HAS_DOUBLE_SIDED_CAPABILITY)
+    // Back-face transmission under ambient lighting. The irradiance sampled
+    // with the flipped normal already faces the viewer, so we approximate the
+    // light arriving through the fabric with the same irradiance attenuated by
+    // the thickness-based transmission coefficient from the decision table.
+    DoubleSidedClothParams clothParams =
+            evaluateDoubleSidedCloth(pixel.clothThickness);
+    if (clothParams.isBackFace && clothParams.transmission > 0.0) {
+        // Fd_Lambert() is already baked into the SH irradiance above, so the
+        // transmitted ambient term only adds the transmission coefficient.
+        Fd += pixel.diffuseColor * diffuseIrradiance *
+                clothParams.transmission;
+    }
+#endif
+
     // diffuse transmission layer
     evaluateDiffuseTransmissionIBL(pixel, diffuseNormal, Fd);
 

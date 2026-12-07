@@ -956,6 +956,22 @@ or set the sheen color to the luminance of the base color.
     The `subsurfaceColor` parameter should be used with care. High values can interfere with shadows
     in some areas. It is best suited for subtle transmission effects through the material.
 
+### Double-sided cloth and transmission
+
+When a cloth material is declared with `doubleSided : true`, Filament evaluates a per-fragment
+decision table _before shading_ that combines the material, the double-sided flag, the face
+orientation and the thickness to select the normal direction and the transmission coefficient.
+
+On back faces the geometric normal and tangent frame are flipped toward the viewer, so the fabric
+shades consistently on both sides instead of rendering black. A degenerate (zero-length)
+interpolated normal is rebuilt rather than propagated as a NaN.
+
+The optional `thickness` property, available on double-sided cloth materials, drives a
+Beer-Lambert style transmission attenuation. A `thickness` of `0` models a sheer fabric that
+transmits light fully, while larger values attenuate the light traveling through the fabric. The
+resulting coefficient is always clamped to the physical `[0, 1]` range, and a single-sided
+material cannot be forced into double-sided mode at runtime.
+
 ### Sheen color
 
 The `sheenColor` property can be used to directly modify the specular reflectance. It offers

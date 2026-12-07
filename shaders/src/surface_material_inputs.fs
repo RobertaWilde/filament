@@ -1,6 +1,6 @@
 // Decide if we can skip lighting when dot(n, l) <= 0.0
 #if defined(SHADING_MODEL_CLOTH)
-#if !defined(MATERIAL_HAS_SUBSURFACE_COLOR)
+#if !defined(MATERIAL_HAS_SUBSURFACE_COLOR) && !defined(MATERIAL_HAS_DOUBLE_SIDED_CAPABILITY)
     #define MATERIAL_CAN_SKIP_LIGHTING
 #endif
 #elif defined(SHADING_MODEL_SUBSURFACE) || defined(MATERIAL_HAS_CUSTOM_SURFACE_SHADING)
@@ -62,6 +62,8 @@ struct MaterialInputs {
     vec3  anisotropyDirection;
 
 #if defined(SHADING_MODEL_SUBSURFACE) || defined(MATERIAL_HAS_REFRACTION) || \
+    (defined(SHADING_MODEL_CLOTH) && defined(MATERIAL_HAS_DOUBLE_SIDED_CAPABILITY) && \
+     defined(MATERIAL_HAS_THICKNESS)) || \
     (!defined(SHADING_MODEL_CLOTH) && !defined(SHADING_MODEL_UNLIT) && \
      !defined(SHADING_MODEL_SPECULAR_GLOSSINESS) && defined(MATERIAL_HAS_THICKNESS))
     float thickness;
@@ -200,6 +202,8 @@ void initMaterial(out MaterialInputs material) {
 #endif
 
 #if defined(SHADING_MODEL_SUBSURFACE) || defined(MATERIAL_HAS_REFRACTION) || \
+    (defined(SHADING_MODEL_CLOTH) && defined(MATERIAL_HAS_DOUBLE_SIDED_CAPABILITY) && \
+     defined(MATERIAL_HAS_THICKNESS)) || \
     (!defined(SHADING_MODEL_CLOTH) && !defined(SHADING_MODEL_UNLIT) && \
      !defined(SHADING_MODEL_SPECULAR_GLOSSINESS) && defined(MATERIAL_HAS_THICKNESS))
     material.thickness = 0.5;

@@ -201,6 +201,20 @@ void getSubsurfacePixelParams(const MaterialInputs material, inout PixelParams p
 #endif
 }
 
+void getDoubleSidedClothPixelParams(const MaterialInputs material, inout PixelParams pixel) {
+#if defined(SHADING_MODEL_CLOTH) && defined(MATERIAL_HAS_DOUBLE_SIDED_CAPABILITY)
+#if defined(MATERIAL_HAS_THICKNESS)
+    // Boundary 1 (thickness == 0) and negative values are handled inside the
+    // double-sided cloth module; here we only guard against NaN inputs.
+    pixel.clothThickness = max(0.0, material.thickness);
+#else
+    // Double-sided cloth without an explicit thickness defaults to a medium
+    // weave so transmission is still present on back faces.
+    pixel.clothThickness = 0.5;
+#endif
+#endif
+}
+
 void getEnergyCompensationPixelParams(inout PixelParams pixel) {
     // Pre-filtered DFG term used for image-based lighting
     pixel.dfg = prefilteredDFG(pixel.perceptualRoughness, shading_NoV);
@@ -247,6 +261,7 @@ void getPixelParams(const MaterialInputs material, out PixelParams pixel) {
     getClearCoatPixelParams(material, pixel, kernelRoughness);
     getRoughnessPixelParams(material, pixel, kernelRoughness);
     getSubsurfacePixelParams(material, pixel);
+    getDoubleSidedClothPixelParams(material, pixel);
     getAnisotropyPixelParams(material, pixel);
     getRetroreflectionPixelParams(material, pixel);
     getDiffuseTransmissionPixelParams(material, pixel);

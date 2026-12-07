@@ -79,6 +79,12 @@ struct PixelParams {
     vec3 subsurfaceColor;
 #endif
 
+#if defined(SHADING_MODEL_CLOTH) && defined(MATERIAL_HAS_DOUBLE_SIDED_CAPABILITY)
+    // Thickness used by the double-sided cloth transmission model, normalized
+    // to [0, 1]. A value of 0 represents a sheer fabric.
+    float clothThickness;
+#endif
+
 #if defined(MATERIAL_HAS_REFRACTION)
     float etaRI;
     float etaIR;

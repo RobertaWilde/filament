@@ -19,6 +19,7 @@
 #include "MaterialParser.h"
 #include "RenderPass.h"
 
+#include "details/DoubleSidedCloth.h"
 #include "details/Engine.h"
 #include "details/Material.h"
 #include "details/Stream.h"
@@ -418,7 +419,10 @@ float FMaterialInstance::getSpecularAntiAliasingThreshold() const noexcept {
 }
 
 void FMaterialInstance::setDoubleSided(bool const doubleSided) noexcept {
-    if (UTILS_UNLIKELY(!mMaterial->hasDoubleSidedCapability())) {
+    // Boundary 3: the material / double-sided table only honors the runtime
+    // flag when the material was compiled with the double-sided capability.
+    if (UTILS_UNLIKELY(!DoubleSidedCloth::validateDoubleSidedRequest(
+            mMaterial->hasDoubleSidedCapability(), doubleSided))) {
         LOG(WARNING) << "Parent material does not have double-sided capability.";
         return;
     }

@@ -61,6 +61,7 @@ if (FILAMENT_BUILD_TESTING)
         add_executable(test_${TARGET}
                 MockDriver.h
                 filament_AtlasAllocator_test.cpp
+                filament_double_sided_cloth_test.cpp
                 test_BufferAllocator.cpp
                 test_BufferAllocatorStress.cpp
                 test_BufferBounds.cpp

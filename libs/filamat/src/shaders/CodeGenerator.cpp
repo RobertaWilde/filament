@@ -1118,6 +1118,9 @@ io::sstream& CodeGenerator::generateSurfaceGetters(io::sstream& out, ShaderStage
 
 io::sstream& CodeGenerator::generateSurfaceParameters(io::sstream& out, ShaderStage const stage) {
     if (stage == ShaderStage::FRAGMENT) {
+        // Double-sided cloth helpers must be available to computeShadingParams()
+        // below, which sanitizes degenerate normals at shading parameter time.
+        out << SHADERS_SURFACE_DOUBLE_SIDED_CLOTH_FS_DATA;
         out << SHADERS_SURFACE_SHADING_PARAMETERS_FS_DATA;
     }
     return out;

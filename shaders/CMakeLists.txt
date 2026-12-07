@@ -24,6 +24,7 @@ set(SHADERS
         src/surface_shadowing.glsl
         src/surface_types.glsl
         src/surface_depth_main.fs
+        src/surface_double_sided_cloth.fs
         src/surface_fog.fs
         src/surface_getters.cs
         src/surface_getters.fs
