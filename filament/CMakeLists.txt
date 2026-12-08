@@ -139,6 +139,7 @@ set(SRCS
         src/details/InstanceBuffer.cpp
         src/details/Material.cpp
         src/details/MaterialInstance.cpp
+        src/details/MaterialParameterEquivalence.cpp
         src/details/MorphTargetBuffer.cpp
         src/details/RenderTarget.cpp
         src/details/Renderer.cpp
@@ -231,6 +232,7 @@ set(PRIVATE_HDRS
         src/details/InstanceBuffer.h
         src/details/Material.h
         src/details/MaterialInstance.h
+        src/details/MaterialParameterEquivalence.h
         src/details/MorphTargetBuffer.h
         src/details/RenderTarget.h
         src/details/Renderer.h

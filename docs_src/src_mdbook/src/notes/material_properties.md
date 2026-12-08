@@ -214,6 +214,11 @@ Rust is not a conductor.
 </table>
 </div>
 
+### CONSTANTS AND SCALAR TEXTURES
+A `float` material parameter and a grayscale texture must represent the same linear scalar. Metallic, roughness and ambient occlusion maps are data textures, not color images: use a linear format such as `R8` or `RGBA8` and upload normalized bytes as `value * 255`. Do not use an sRGB format for these maps unless the shader explicitly decodes the transfer function; an sRGB-encoded `0.8` byte is decoded to roughly `0.60` in linear space and will make the textured asset look less metallic than the constant version.
+
+For the common glTF metallic/roughness pack, roughness is stored in the green channel and metallic in the blue channel. A one-byte data map differs from its constant source by at most half an 8-bit code after quantization; the regression suite in `filament/test/filament_material_parameter_equivalence_test.cpp` checks 1000 paired materials, channel selection, malformed inputs, sRGB declaration and a real Vulkan render comparison.
+
 ## ROUGHNESS/GRAYSCALE
 Defines the perceived **smoothness** (0.0) or **roughness** (1.0).
 It is sometimes called **glossiness**.

@@ -39,7 +39,8 @@ void getCommonPixelParams(const MaterialInputs material, inout PixelParams pixel
     pixel.diffuseColor = computeDiffuseColor(baseColor, metallic);
     pixel.f0 = specularColor;
 #elif !defined(SHADING_MODEL_CLOTH)
-    pixel.diffuseColor = computeDiffuseColor(baseColor, material.metallic);
+    float metallic = canonicalizeUnitScalar(material.metallic);
+    pixel.diffuseColor = computeDiffuseColor(baseColor, metallic);
 #if !defined(SHADING_MODEL_SUBSURFACE) && (!defined(MATERIAL_HAS_REFLECTANCE) && defined(MATERIAL_HAS_IOR))
     float reflectance = iorToF0(max(1.0, material.ior), 1.0);
 #else
@@ -47,7 +48,7 @@ void getCommonPixelParams(const MaterialInputs material, inout PixelParams pixel
     float reflectance = computeDielectricF0(material.reflectance);
 #endif
 #if !defined(MATERIAL_HAS_SPECULAR_FACTOR) && !defined(MATERIAL_HAS_SPECULAR_COLOR_FACTOR)
-    pixel.f0 = computeF0(baseColor, material.metallic, reflectance);
+    pixel.f0 = computeF0(baseColor, metallic, reflectance);
 #else
     vec3 dielectricSpecularF0 = vec3(0.0);
     float dielectricSpecularF90 = 0.0;
@@ -58,8 +59,8 @@ void getCommonPixelParams(const MaterialInputs material, inout PixelParams pixel
     dielectricSpecularF0 *= material.specularFactor;
     dielectricSpecularF90 = material.specularFactor;
 #endif
-    pixel.f0 = baseColor.rgb * material.metallic + dielectricSpecularF0 * (1.0 - material.metallic);
-    pixel.f90 = material.metallic + dielectricSpecularF90 * (1.0 - material.metallic);
+    pixel.f0 = baseColor.rgb * metallic + dielectricSpecularF0 * (1.0 - metallic);
+    pixel.f90 = metallic + dielectricSpecularF90 * (1.0 - metallic);
 #endif
 #else
     pixel.diffuseColor = baseColor.rgb;

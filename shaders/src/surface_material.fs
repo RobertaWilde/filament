@@ -22,6 +22,17 @@ vec3 computeF0(const vec4 baseColor, float metallic, float reflectance) {
     return baseColor.rgb * metallic + (reflectance * (1.0 - metallic));
 }
 
+// Shared canonical boundary for scalar PBR parameters. Constant uniforms and
+// sampled data maps reach the same shading equations through this helper, so
+// an out-of-range or non-finite source cannot produce different BRDF paths.
+float canonicalizeUnitScalar(float value) {
+    // NaN is unequal to itself; this works in both ESSL 1.0 and newer GLSL.
+    if (value != value) {
+        return 0.0;
+    }
+    return clamp(value, 0.0, 1.0);
+}
+
 float computeDielectricF0(float reflectance) {
     return 0.16 * reflectance * reflectance;
 }

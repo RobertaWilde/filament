@@ -85,6 +85,7 @@ if (FILAMENT_BUILD_TESTING)
                 filament_framegraph_test.cpp
                 filament_test.cpp
                 filament_test_material.cpp
+                filament_material_parameter_equivalence_test.cpp
                 ${RESGEN_SOURCE})
 
         if (FILAMENT_SUPPORTS_MOTION_VECTORS)
