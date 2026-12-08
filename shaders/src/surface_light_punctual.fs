@@ -180,7 +180,7 @@ Light getLight(const uint lightIndex) {
  * parameter, as linear HDR RGB.
  */
 void evaluatePunctualLights(const MaterialInputs material,
-        const PixelParams pixel, inout vec3 color) {
+        const PixelParams pixel, inout highp vec3 color) {
 
     // Fetch the light information stored in the froxel that contains the
     // current fragment

@@ -32,7 +32,7 @@ Light getDirectionalLight() {
 }
 
 void evaluateDirectionalLight(const MaterialInputs material,
-        const PixelParams pixel, inout vec3 color) {
+        const PixelParams pixel, inout highp vec3 color) {
 
     Light light = getDirectionalLight();
 
@@ -104,7 +104,7 @@ void evaluateDirectionalLight(const MaterialInputs material,
 //------------------------------------------------------------------------------
 
 void evaluateExtraDirectionalLights(const MaterialInputs material,
-        const PixelParams pixel, inout vec3 color) {
+        const PixelParams pixel, inout highp vec3 color) {
     int channels = object_uniforms_flagsChannels & 0xFF;
     // RUNTIME_CONFIG_HAS_EXTRA_DIRECTIONAL_LIGHTS is a dynamic specialization constant,
     // set automatically when the scene contains more than one directional light. It is

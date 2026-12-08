@@ -735,7 +735,7 @@ vec3 evaluateRefraction(const PixelParams pixel, const vec3 n0, vec3 E) {
 }
 #endif
 
-void evaluateIBL(const MaterialInputs material, const PixelParams pixel, inout vec3 color) {
+void evaluateIBL(const MaterialInputs material, const PixelParams pixel, inout highp vec3 color) {
     // specular layer
     vec3 Fr = vec3(0.0);
 

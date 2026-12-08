@@ -22,6 +22,8 @@
 
 #include "ColorSpaceUtils.h"
 
+#include "details/HighlightRange.h"
+
 #include <private/utils/Tracing.h>
 
 #include <filament/ColorGrading.h>
@@ -822,6 +824,7 @@ FColorGrading::FColorGrading(FEngine& engine, const Builder& builder) {
     };
 
     float const expScale = hasAdjustments ? std::exp2(builder->exposure) : 1.0f;
+    assert_invariant(std::abs(LogC_to_linear(float3{ 1.0f }).x - details::kMaxHdrLuminance) < 1e-3f);
     for (size_t i = 0; i < config.lutDimension; i++) {
         float val = float(i) * (1.0f / float(config.lutDimension - 1u));
         val = LogC_to_linear(float3{val}).x;

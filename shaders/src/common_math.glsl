@@ -10,6 +10,11 @@
 #define MEDIUMP_FLT_MAX             65504.0
 #define MEDIUMP_FLT_MIN             0.00006103515625
 
+// Highest linear luminance representable by the color grading LUT, i.e.
+// LogC_to_linear(1.0). Values above this range are clamped by the LUT, so the
+// lighting pass compresses them softly instead of letting them flatten to white.
+#define HDR_MAX_LUMINANCE           58.8566
+
 #ifdef TARGET_MOBILE
 #define FLT_EPS                     MEDIUMP_FLT_MIN
 #else
@@ -55,6 +60,35 @@ float pow4(float x) {
  */
 float sq(float x) {
     return x * x;
+}
+
+/**
+ * Compresses pre-exposed HDR radiance into the range accepted by the color
+ * grading LUT without clipping.
+ *
+ * The mapping is monotonic and C1 continuous:
+ *
+ *     f(x) = x                                      if x <= K/2
+ *     f(x) = K - (K/2)^2 / x                        if x >  K/2
+ *
+ * It is identity below K/2 and approaches K for very bright, overlapping
+ * highlights. Unlike min(), it never flattens distinct radiance values to the
+ * same color, so specular highlights keep their gradation when many lights
+ * accumulate on the same pixel. Most pixels take the early-out branch and
+ * avoid the division entirely.
+ *
+ * @public-api
+ */
+vec3 softClipHDR(highp vec3 color) {
+    const highp float k = HDR_MAX_LUMINANCE;
+    const highp float knee = 0.5 * k;
+    highp vec3 c = min(color, vec3(1.0e30));
+    highp float peak = max(c.r, max(c.g, c.b));
+    if (peak <= knee) {
+        return c;
+    }
+    highp float compressedPeak = k - (knee * knee) / peak;
+    return c * (compressedPeak / peak);
 }
 
 //------------------------------------------------------------------------------
