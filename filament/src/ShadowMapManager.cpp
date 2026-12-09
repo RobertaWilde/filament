@@ -290,6 +290,7 @@ ShadowMapManager::ShadowTechnique ShadowMapManager::update(
     // Compute scene-dependent values shared across all shadow maps
     ShadowMap::SceneInfo const info{ view.getRenderableData(), view.getVisibleLayers() };
 
+    ++mCoverageFrame;
     shadowTechnique |= updateCascadeShadowMaps(
             engine, view, cameraInfo, renderableData, lightData, info);
 
@@ -1245,6 +1246,7 @@ ShadowMapManager::ShadowTechnique ShadowMapManager::updateCascadeShadowMaps(FEng
     FLightManager::Instance const directionalLight = lcm.getInstance(entity);
     FLightManager::ShadowOptions const& options = lcm.getShadowOptions(directionalLight);
     FLightManager::ShadowParams const& params = lcm.getShadowParams(directionalLight);
+    auto const direction = lightData.elementAt<FScene::SHADOW_DIRECTION>(0);
 
     // Adjust the camera's projection for the light's shadowFar
     if (UTILS_UNLIKELY(params.options.shadowFar > 0.0f)) {
@@ -1254,8 +1256,8 @@ ShadowMapManager::ShadowTechnique ShadowMapManager::updateCascadeShadowMaps(FEng
 
     ShadowMap::ShadowMapInfo const shadowMapInfo{
             .atlasDimension      = mTextureAtlasRequirements.size,
-            .textureDimension    = uint16_t(options.mapSize),
-            .shadowDimension     = uint16_t(options.mapSize - 2u),
+            .textureDimension    = uint16_t(ShadowMap::getSafeMapSize(options.mapSize)),
+            .shadowDimension     = uint16_t(ShadowMap::getSafeMapSize(options.mapSize) - 2u),
             .textureSpaceFlipped = engine.getBackend() == Backend::METAL ||
                                    engine.getBackend() == Backend::VULKAN ||
                                    engine.getBackend() == Backend::WEBGPU,
@@ -1269,7 +1271,24 @@ ShadowMapManager::ShadowTechnique ShadowMapManager::updateCascadeShadowMaps(FEng
         // entire camera frustum, as if we only had a single cascade.
         ShadowMap& shadowMap = cascadedShadowMaps[0];
 
-        const auto direction = lightData.elementAt<FScene::SHADOW_DIRECTION>(0);
+        ShadowCoverageInput fullViewCoverageInput;
+        fullViewCoverageInput.view = cameraInfo.view;
+        fullViewCoverageInput.projection = cameraInfo.cullingProjection;
+        fullViewCoverageInput.lightDirection = direction;
+        fullViewCoverageInput.lightUp = cameraInfo.worldTransform[0].xyz;
+        fullViewCoverageInput.cameraPosition = cameraInfo.getPosition();
+        fullViewCoverageInput.receivers = sceneInfo.wsShadowReceiversVolume;
+        fullViewCoverageInput.casters = sceneInfo.wsShadowCastersVolume;
+        fullViewCoverageInput.nearPlane = cameraInfo.zn;
+        fullViewCoverageInput.farPlane = cameraInfo.zf;
+        fullViewCoverageInput.shadowMapDimension = uint16_t(std::min(options.mapSize, 65535u));
+        fullViewCoverageInput.historySlot = CONFIG_MAX_SHADOW_CASCADES;
+        fullViewCoverageInput.frame = mCoverageFrame;
+        mCascadeCoverage[CONFIG_MAX_SHADOW_CASCADES] =
+                mShadowCoverage.compute(fullViewCoverageInput);
+        ShadowCoverageResult const* const fullViewCoverage =
+                mCascadeCoverage[CONFIG_MAX_SHADOW_CASCADES].valid ?
+                &mCascadeCoverage[CONFIG_MAX_SHADOW_CASCADES] : nullptr;
 
         // We compute the directional light's model matrix using the origin's as the light position.
         // The choice of the light's origin initially doesn't matter for a directional light.
@@ -1283,7 +1302,7 @@ ShadowMapManager::ShadowTechnique ShadowMapManager::updateCascadeShadowMaps(FEng
         // we always do culling without depth clamp, because objects behind the camera
         // must be rendered regardless
         auto shaderParameters = shadowMap.updateDirectional(engine,
-                lightData, 0, cameraInfo, shadowMapInfo, sceneInfo, false);
+                lightData, 0, cameraInfo, shadowMapInfo, sceneInfo, false, fullViewCoverage);
 
         hasVisibleShadows = shadowMap.hasVisibleShadows();
 
@@ -1339,11 +1358,26 @@ ShadowMapManager::ShadowTechnique ShadowMapManager::updateCascadeShadowMaps(FEng
             cameraInfo.zf = -nearFarPlanes[i + 1];
             updateNearFarPlanes(&cameraInfo.cullingProjection, cameraInfo.zn, cameraInfo.zf);
 
+            ShadowCoverageInput coverageInput;
+            coverageInput.view = cameraInfo.view;
+            coverageInput.projection = cameraInfo.cullingProjection;
+            coverageInput.lightDirection = direction;
+            coverageInput.lightUp = cameraInfo.worldTransform[0].xyz;
+            coverageInput.cameraPosition = cameraInfo.getPosition();
+            coverageInput.receivers = sceneInfo.wsShadowReceiversVolume;
+            coverageInput.casters = sceneInfo.wsShadowCastersVolume;
+            coverageInput.nearPlane = cameraInfo.zn;
+            coverageInput.farPlane = cameraInfo.zf;
+            coverageInput.shadowMapDimension = uint16_t(std::min(options.mapSize, 65535u));
+            coverageInput.historySlot = uint32_t(i);
+            coverageInput.frame = mCoverageFrame;
+            mCascadeCoverage[i] = mShadowCoverage.compute(coverageInput);
+
             bool const useDepthClamp = isDepthClampEnabled(
                     engine, view, shadowMap, mIsDepthClampSupported);
             auto shaderParameters = shadowMap.updateDirectional(engine,
                     lightData, 0, cameraInfo, shadowMapInfo, sceneInfo,
-                    useDepthClamp);
+                    useDepthClamp, mCascadeCoverage[i].valid ? &mCascadeCoverage[i] : nullptr);
 
             // this must be done before calling updateShadowUbo() below
             mCascadesShaderParameters[i] = shaderParameters;
@@ -1418,8 +1452,8 @@ void ShadowMapManager::prepareSpotShadowMap(ShadowMap& shadowMap, FEngine& engin
     // update the shadow map frustum/camera
     ShadowMap::ShadowMapInfo const shadowMapInfo{
             .atlasDimension      = mTextureAtlasRequirements.size,
-            .textureDimension    = uint16_t(options.mapSize),
-            .shadowDimension     = uint16_t(options.mapSize - 2u),
+            .textureDimension    = uint16_t(ShadowMap::getSafeMapSize(options.mapSize)),
+            .shadowDimension     = uint16_t(ShadowMap::getSafeMapSize(options.mapSize) - 2u),
             .textureSpaceFlipped = engine.getBackend() == Backend::METAL ||
                                    engine.getBackend() == Backend::VULKAN ||
                                    engine.getBackend() == Backend::WEBGPU,
@@ -1497,8 +1531,9 @@ void ShadowMapManager::preparePointShadowMap(ShadowMap& shadowMap,
     // update the shadow map frustum/camera
     ShadowMap::ShadowMapInfo const shadowMapInfo{
             .atlasDimension      = mTextureAtlasRequirements.size,
-            .textureDimension    = uint16_t(options.mapSize),
-            .shadowDimension     = uint16_t(options.mapSize), // point-lights don't have a border
+            .textureDimension    = uint16_t(ShadowMap::getSafeMapSize(options.mapSize)),
+            // point-lights don't have a border
+            .shadowDimension     = uint16_t(ShadowMap::getSafeMapSize(options.mapSize)),
             .textureSpaceFlipped = engine.getBackend() == Backend::METAL ||
                                    engine.getBackend() == Backend::VULKAN ||
                                    engine.getBackend() == Backend::WEBGPU,
@@ -1610,13 +1645,13 @@ void ShadowMapManager::calculateTextureRequirements(FEngine& engine, FView& view
     for (ShadowMap const& shadowMap : getCascadedShadowMap()) {
         // Shadow map size should be the same for all cascades.
         auto const& options = shadowMap.getShadowOptions();
-        maxDimension = std::max(maxDimension, options.mapSize);
+        maxDimension = std::max(maxDimension, ShadowMap::getSafeMapSize(options.mapSize));
         elvsm = elvsm || options.vsm.elvsm;
     }
 
     for (ShadowMap const& shadowMap : getSpotShadowMaps()) {
         auto const& options = shadowMap.getShadowOptions();
-        maxDimension = std::max(maxDimension, options.mapSize);
+        maxDimension = std::max(maxDimension, ShadowMap::getSafeMapSize(options.mapSize));
         elvsm = elvsm || options.vsm.elvsm;
     }
 
@@ -1627,7 +1662,7 @@ void ShadowMapManager::calculateTextureRequirements(FEngine& engine, FView& view
         ShadowMap* pShadowMap) mutable {
         // Allocate shadowmap from our Atlas Allocator
         auto const& options = pShadowMap->getShadowOptions();
-        auto const allocation = allocator.allocate(options.mapSize);
+        auto const allocation = allocator.allocate(ShadowMap::getSafeMapSize(options.mapSize));
         assert_invariant(allocation.isValid());
         assert_invariant(!allocation.viewport.empty());
         pShadowMap->setAllocation(allocation.layer, allocation.viewport);

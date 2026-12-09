@@ -130,7 +130,8 @@ ShadowMap::ShaderParameters ShadowMap::updateDirectional(FEngine& engine,
         CameraInfo const& camera,
         ShadowMapInfo const& shadowMapInfo,
         SceneInfo const& sceneInfo,
-        bool useDepthClamp) noexcept {
+        bool useDepthClamp,
+        ShadowCoverageResult const* coverage) noexcept {
 
     // reset the visible shadow status
     mHasVisibleShadows = false;
@@ -143,7 +144,8 @@ ShadowMap::ShaderParameters ShadowMap::updateDirectional(FEngine& engine,
     const auto direction = lightData.elementAt<FScene::SHADOW_DIRECTION>(index);
 
     auto const [Mv, znear, zfar, lsClippedShadowVolume, vertexCount, visibleShadows] =
-            computeDirectionalShadowBounds(engine, direction, params, camera, sceneInfo, useDepthClamp);
+            computeDirectionalShadowBounds(engine, direction, params, camera, sceneInfo,
+                    useDepthClamp, coverage);
 
     if (UTILS_UNLIKELY(!visibleShadows)) {
         return {};
@@ -271,7 +273,7 @@ ShadowMap::ShaderParameters ShadowMap::updatePunctual(
     const mat4f Mp = mat4f::perspective(
             outerConeAngle * f::RAD_TO_DEG * 2.0f, 1.0f, nearPlane, farPlane);
 
-    assert_invariant(shadowMapInfo.textureDimension == mOptions->mapSize);
+    assert_invariant(shadowMapInfo.textureDimension == getSafeMapSize(mOptions->mapSize));
 
     // Final shadow transform
     const mat4f S = highPrecisionMultiply(Mp, Mv);
@@ -390,7 +392,8 @@ ShadowMap::DirectionalShadowBounds ShadowMap::computeDirectionalShadowBounds(
         FLightManager::ShadowParams params,
         CameraInfo const& camera,
         SceneInfo const& sceneInfo,
-        bool useDepthClamp) noexcept {
+        bool useDepthClamp,
+        ShadowCoverageResult const* coverage) noexcept {
 
     // we use aligned_storage<> here to avoid the default initialization of std::array<>
     using Storage = std::aligned_storage<sizeof(FrustumBoxIntersection)>::type;
@@ -432,13 +435,24 @@ ShadowMap::DirectionalShadowBounds ShadowMap::computeDirectionalShadowBounds(
 
     // We compute the directional light's model matrix using the origin's as the light position.
     // The choice of the light's origin initially doesn't matter for a directional light.
-    mat4f const MvAtOrigin = getDirectionalLightViewMatrix(direction, normalize(camera.worldTransform[0].xyz));
+    mat4f const MvAtOrigin = coverage && coverage->valid ? coverage->lightView :
+            getDirectionalLightViewMatrix(direction, normalize(camera.worldTransform[0].xyz));
 
     Aabb lsLightFrustumBounds = computeLightFrustumBounds(
             MvAtOrigin, wsShadowReceiversVolume, wsShadowCastersVolume,
             sceneInfo,
             params.options.stable,
             engine.debug.shadowmap.focus_shadowcasters);
+
+    if (coverage && coverage->valid) {
+        // The coverage component widens the frustum for portrait screens and grazing views.
+        // Union its focus rectangle so a camera jump can only grow the light frustum, never clip
+        // shadows at the screen edge.
+        lsLightFrustumBounds.min.xy = min(lsLightFrustumBounds.min.xy,
+                coverage->lightSpaceBounds.min.xy);
+        lsLightFrustumBounds.max.xy = max(lsLightFrustumBounds.max.xy,
+                coverage->lightSpaceBounds.max.xy);
+    }
 
     // handles NaNs
     if (UTILS_UNLIKELY(!((lsLightFrustumBounds.min.x < lsLightFrustumBounds.max.x) &&
@@ -448,7 +462,10 @@ ShadowMap::DirectionalShadowBounds ShadowMap::computeDirectionalShadowBounds(
 
     // Compute the intersection of the view volume with the intersection of receivers and casters
     // in light space. This returns a set of points on the convex-hull of the intersection.
-    mat4f const projection = camera.cullingProjection * (camera.view * FCamera::rigidTransformInverse(MvAtOrigin));
+    mat4f const cullingProjection = coverage && coverage->valid ?
+            coverage->coverageProjection : camera.cullingProjection;
+    mat4f const projection = cullingProjection *
+            (camera.view * FCamera::rigidTransformInverse(MvAtOrigin));
     size_t const vertexCount = intersectFrustumWithBox(lsClippedShadowVolume, projection, lsLightFrustumBounds);
     if (UTILS_UNLIKELY(vertexCount < 4)) {
         return {};
@@ -497,7 +514,7 @@ ShadowMap::DirectionalShadowBounds ShadowMap::computeDirectionalShadowBounds(
         return {};
     }
 
-    const mat4f Mv = getDirectionalLightViewMatrix(direction, normalize(camera.worldTransform[0].xyz));
+    const mat4f Mv = MvAtOrigin;
 
     return { Mv, znear, zfar, lsClippedShadowVolume, vertexCount, true };
 }
@@ -1259,7 +1276,7 @@ backend::Viewport ShadowMap::getViewport() const noexcept {
     //
     // Spot-light a treated like point lights (the border will be filled with "fully-lit" anyways)
 
-    const uint32_t dim = mOptions->mapSize;
+    const uint32_t dim = getSafeMapSize(mOptions->mapSize);
     const uint16_t border = 1u;
     return { mOffset.x + border, mOffset.y + border, dim - 2u * border, dim - 2u * border };
 }
@@ -1267,7 +1284,7 @@ backend::Viewport ShadowMap::getViewport() const noexcept {
 backend::Viewport ShadowMap::getScissor() const noexcept {
     // This is used while rendering the shadowmap.
 
-    const uint32_t dim = mOptions->mapSize;
+    const uint32_t dim = getSafeMapSize(mOptions->mapSize);
     const uint16_t border = 1u;
     switch (mShadowLightType) { // NOLINT(*-multiway-paths-covered)
         case ShadowLightType::DIRECTIONAL: {
@@ -1302,7 +1319,7 @@ float4 ShadowMap::getClampToEdgeCoords(ShadowMapInfo const& shadowMapInfo) const
     }
 
     float const texel = 1.0f / float(shadowMapInfo.atlasDimension);
-    float const dim = float(mOptions->mapSize);
+    float const dim = float(getSafeMapSize(mOptions->mapSize));
     float const l = float(mOffset.x) + border;
     float const b = float(mOffset.y) + border;
     float const w = dim - 2.0f * border;

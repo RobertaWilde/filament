@@ -1,0 +1,36 @@
+Note: Google Test filter = ShadowCoverageTest.*
+[==========] Running 13 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 13 tests from ShadowCoverageTest
+[ RUN      ] ShadowCoverageTest.AspectAndOrientationShareCoverage
+[       OK ] ShadowCoverageTest.AspectAndOrientationShareCoverage (0 ms)
+[ RUN      ] ShadowCoverageTest.MobileAndDesktopMapSizesShareCoverage
+[       OK ] ShadowCoverageTest.MobileAndDesktopMapSizesShareCoverage (0 ms)
+[ RUN      ] ShadowCoverageTest.GrazingViewKeepsAUsableRectangle
+[       OK ] ShadowCoverageTest.GrazingViewKeepsAUsableRectangle (0 ms)
+[ RUN      ] ShadowCoverageTest.ExtremeFrustumIsClampedAndFinite
+[       OK ] ShadowCoverageTest.ExtremeFrustumIsClampedAndFinite (0 ms)
+[ RUN      ] ShadowCoverageTest.ZeroSizedShadowMapDoesNotDivideByZero
+[       OK ] ShadowCoverageTest.ZeroSizedShadowMapDoesNotDivideByZero (0 ms)
+[ RUN      ] ShadowCoverageTest.ExtremeClipDistancesAreSanitized
+[       OK ] ShadowCoverageTest.ExtremeClipDistancesAreSanitized (0 ms)
+[ RUN      ] ShadowCoverageTest.NaNMatricesDegradeObservablyAndStayFinite
+[       OK ] ShadowCoverageTest.NaNMatricesDegradeObservablyAndStayFinite (0 ms)
+[ RUN      ] ShadowCoverageTest.EmptySceneFallsBackWithoutCrash
+[       OK ] ShadowCoverageTest.EmptySceneFallsBackWithoutCrash (0 ms)
+[ RUN      ] ShadowCoverageTest.HistoryPreventsPoppingWhenCameraMoves
+[       OK ] ShadowCoverageTest.HistoryPreventsPoppingWhenCameraMoves (0 ms)
+[ RUN      ] ShadowCoverageTest.HistoryConvergesAfterShrink
+[       OK ] ShadowCoverageTest.HistoryConvergesAfterShrink (0 ms)
+[ RUN      ] ShadowCoverageTest.ConcurrentComputeAndSnapshotHaveNoRaces
+[       OK ] ShadowCoverageTest.ConcurrentComputeAndSnapshotHaveNoRaces (39 ms)
+[ RUN      ] ShadowCoverageTest.FixedStorageBudgetIsEnforced
+[       OK ] ShadowCoverageTest.FixedStorageBudgetIsEnforced (0 ms)
+[ RUN      ] ShadowCoverageTest.PerFrameCostStaysBelowShadowPassBudget
+[ShadowCoverage] per-cascade compute: best=6.321 us avg=6.798 us (absolute gate 200 us, component is called once per cascade)
+[       OK ] ShadowCoverageTest.PerFrameCostStaysBelowShadowPassBudget (15 ms)
+[----------] 13 tests from ShadowCoverageTest (56 ms total)
+
+[----------] Global test environment tear-down
+[==========] 13 tests from 1 test suite ran. (56 ms total)
+[  PASSED  ] 13 tests.

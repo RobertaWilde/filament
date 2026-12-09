@@ -1,0 +1,962 @@
+[==========] Running 371 tests from 37 test suites.
+[----------] Global test environment set-up.
+[----------] 8 tests from AlgorithmTest
+[ RUN      ] AlgorithmTest.details_clz
+[       OK ] AlgorithmTest.details_clz (0 ms)
+[ RUN      ] AlgorithmTest.clz
+[       OK ] AlgorithmTest.clz (0 ms)
+[ RUN      ] AlgorithmTest.details_ctz
+[       OK ] AlgorithmTest.details_ctz (0 ms)
+[ RUN      ] AlgorithmTest.ctz
+[       OK ] AlgorithmTest.ctz (0 ms)
+[ RUN      ] AlgorithmTest.details_popcount
+[       OK ] AlgorithmTest.details_popcount (0 ms)
+[ RUN      ] AlgorithmTest.popcount
+[       OK ] AlgorithmTest.popcount (0 ms)
+[ RUN      ] AlgorithmTest.Partition
+[       OK ] AlgorithmTest.Partition (0 ms)
+[ RUN      ] AlgorithmTest.SmallArraySort
+[       OK ] AlgorithmTest.SmallArraySort (0 ms)
+[----------] 8 tests from AlgorithmTest (0 ms total)
+
+[----------] 22 tests from AllocatorTest
+[ RUN      ] AllocatorTest.LinearAllocator
+[       OK ] AllocatorTest.LinearAllocator (0 ms)
+[ RUN      ] AllocatorTest.PoolAllocator
+[       OK ] AllocatorTest.PoolAllocator (0 ms)
+[ RUN      ] AllocatorTest.CppAllocator
+[       OK ] AllocatorTest.CppAllocator (0 ms)
+[ RUN      ] AllocatorTest.ArenaScope
+[       OK ] AllocatorTest.ArenaScope (0 ms)
+[ RUN      ] AllocatorTest.STLAllocator
+[       OK ] AllocatorTest.STLAllocator (0 ms)
+[ RUN      ] AllocatorTest.LeakDetectorNoLeaks
+[       OK ] AllocatorTest.LeakDetectorNoLeaks (0 ms)
+[ RUN      ] AllocatorTest.LeakDetectorWithLeaksOnRewind
+LeakArenaWithLeaks arena: Leaked 64 bytes at 0x5df7ddc594d0 during rewind with allocation callstack:
+#0	test_utils                          0x5df7c1c45729 <unknown> + 0
+#1	test_utils                          0x5df7c1eac548 <unknown> + 0
+#2	test_utils                          0x5df7c1ea46e3 <unknown> + 0
+#3	test_utils                          0x5df7c1e7e20f <unknown> + 0
+#4	test_utils                          0x5df7c1e7ecb4 <unknown> + 0
+#5	test_utils                          0x5df7c1e7f614 <unknown> + 0
+#6	test_utils                          0x5df7c1e8f9d7 <unknown> + 0
+#7	test_utils                          0x5df7c1ead7f4 <unknown> + 0
+#8	test_utils                          0x5df7c1ea59e5 <unknown> + 0
+#9	test_utils                          0x5df7c1e8da53 <unknown> + 0
+#10	test_utils                          0x5df7c1e20982 <unknown> + 0
+#11	test_utils                          0x5df7c1e2096a <unknown> + 0
+#12	libc.so.6                           0x7326dd02a601 <unknown> + 0
+
+
+LeakArenaWithLeaks arena: Leaked 128 bytes at 0x5df7ddc59510 during rewind with allocation callstack:
+#0	test_utils                          0x5df7c1c45749 <unknown> + 0
+#1	test_utils                          0x5df7c1eac548 <unknown> + 0
+#2	test_utils                          0x5df7c1ea46e3 <unknown> + 0
+#3	test_utils                          0x5df7c1e7e20f <unknown> + 0
+#4	test_utils                          0x5df7c1e7ecb4 <unknown> + 0
+#5	test_utils                          0x5df7c1e7f614 <unknown> + 0
+#6	test_utils                          0x5df7c1e8f9d7 <unknown> + 0
+#7	test_utils                          0x5df7c1ead7f4 <unknown> + 0
+#8	test_utils                          0x5df7c1ea59e5 <unknown> + 0
+#9	test_utils                          0x5df7c1e8da53 <unknown> + 0
+#10	test_utils                          0x5df7c1e20982 <unknown> + 0
+#11	test_utils                          0x5df7c1e2096a <unknown> + 0
+#12	libc.so.6                           0x7326dd02a601 <unknown> + 0
+
+
+[       OK ] AllocatorTest.LeakDetectorWithLeaksOnRewind (0 ms)
+[ RUN      ] AllocatorTest.LeakDetectorNestedScopes
+LeakArenaNested arena: Leaked 128 bytes at 0x5df7ddc59510 during rewind with allocation callstack:
+#0	test_utils                          0x5df7c1c46878 <unknown> + 0
+#1	test_utils                          0x5df7c1eac548 <unknown> + 0
+#2	test_utils                          0x5df7c1ea46e3 <unknown> + 0
+#3	test_utils                          0x5df7c1e7e20f <unknown> + 0
+#4	test_utils                          0x5df7c1e7ecb4 <unknown> + 0
+#5	test_utils                          0x5df7c1e7f614 <unknown> + 0
+#6	test_utils                          0x5df7c1e8f9d7 <unknown> + 0
+#7	test_utils                          0x5df7c1ead7f4 <unknown> + 0
+#8	test_utils                          0x5df7c1ea59e5 <unknown> + 0
+#9	test_utils                          0x5df7c1e8da53 <unknown> + 0
+#10	test_utils                          0x5df7c1e20982 <unknown> + 0
+#11	test_utils                          0x5df7c1e2096a <unknown> + 0
+#12	libc.so.6                           0x7326dd02a601 <unknown> + 0
+
+
+[       OK ] AllocatorTest.LeakDetectorNestedScopes (0 ms)
+[ RUN      ] AllocatorTest.DebugAndLeakDetector
+[       OK ] AllocatorTest.DebugAndLeakDetector (0 ms)
+[ RUN      ] AllocatorTest.LeakDetectorReset
+LeakArenaReset arena: Leaked 64 bytes at 0x5df7ddc594d0 during reset with allocation callstack:
+#0	test_utils                          0x5df7c1c47ca2 <unknown> + 0
+#1	test_utils                          0x5df7c1eac548 <unknown> + 0
+#2	test_utils                          0x5df7c1ea46e3 <unknown> + 0
+#3	test_utils                          0x5df7c1e7e20f <unknown> + 0
+#4	test_utils                          0x5df7c1e7ecb4 <unknown> + 0
+#5	test_utils                          0x5df7c1e7f614 <unknown> + 0
+#6	test_utils                          0x5df7c1e8f9d7 <unknown> + 0
+#7	test_utils                          0x5df7c1ead7f4 <unknown> + 0
+#8	test_utils                          0x5df7c1ea59e5 <unknown> + 0
+#9	test_utils                          0x5df7c1e8da53 <unknown> + 0
+#10	test_utils                          0x5df7c1e20982 <unknown> + 0
+#11	test_utils                          0x5df7c1e2096a <unknown> + 0
+#12	libc.so.6                           0x7326dd02a601 <unknown> + 0
+
+
+LeakArenaReset arena: Leaked 128 bytes at 0x5df7ddc59510 during reset with allocation callstack:
+#0	test_utils                          0x5df7c1c47cbb <unknown> + 0
+#1	test_utils                          0x5df7c1eac548 <unknown> + 0
+#2	test_utils                          0x5df7c1ea46e3 <unknown> + 0
+#3	test_utils                          0x5df7c1e7e20f <unknown> + 0
+#4	test_utils                          0x5df7c1e7ecb4 <unknown> + 0
+#5	test_utils                          0x5df7c1e7f614 <unknown> + 0
+#6	test_utils                          0x5df7c1e8f9d7 <unknown> + 0
+#7	test_utils                          0x5df7c1ead7f4 <unknown> + 0
+#8	test_utils                          0x5df7c1ea59e5 <unknown> + 0
+#9	test_utils                          0x5df7c1e8da53 <unknown> + 0
+#10	test_utils                          0x5df7c1e20982 <unknown> + 0
+#11	test_utils                          0x5df7c1e2096a <unknown> + 0
+#12	libc.so.6                           0x7326dd02a601 <unknown> + 0
+
+
+[       OK ] AllocatorTest.LeakDetectorReset (0 ms)
+[ RUN      ] AllocatorTest.LeakDetectorFreeSizeMismatch
+LeakArenaSizeMismatch arena: free() size mismatch for pointer 0x5df7ddc594d0 (freed with 32 bytes, but allocated with 64 bytes)
+Allocation callstack:
+#0	test_utils                          0x5df7c1c4825a <unknown> + 0
+#1	test_utils                          0x5df7c1eac548 <unknown> + 0
+#2	test_utils                          0x5df7c1ea46e3 <unknown> + 0
+#3	test_utils                          0x5df7c1e7e20f <unknown> + 0
+#4	test_utils                          0x5df7c1e7ecb4 <unknown> + 0
+#5	test_utils                          0x5df7c1e7f614 <unknown> + 0
+#6	test_utils                          0x5df7c1e8f9d7 <unknown> + 0
+#7	test_utils                          0x5df7c1ead7f4 <unknown> + 0
+#8	test_utils                          0x5df7c1ea59e5 <unknown> + 0
+#9	test_utils                          0x5df7c1e8da53 <unknown> + 0
+#10	test_utils                          0x5df7c1e20982 <unknown> + 0
+#11	test_utils                          0x5df7c1e2096a <unknown> + 0
+#12	libc.so.6                           0x7326dd02a601 <unknown> + 0
+
+
+[       OK ] AllocatorTest.LeakDetectorFreeSizeMismatch (0 ms)
+[ RUN      ] AllocatorTest.HighWatermarkWastedBytes
+[       OK ] AllocatorTest.HighWatermarkWastedBytes (0 ms)
+[ RUN      ] AllocatorTest.CompositeTrackingPolicy
+[       OK ] AllocatorTest.CompositeTrackingPolicy (0 ms)
+[ RUN      ] AllocatorTest.LinearAllocatorWithFallbackFree
+[       OK ] AllocatorTest.LinearAllocatorWithFallbackFree (0 ms)
+[ RUN      ] AllocatorTest.ArenaAreaMoveSemantics
+[       OK ] AllocatorTest.ArenaAreaMoveSemantics (0 ms)
+[ RUN      ] AllocatorTest.LinearAllocatorStackLIFO
+[       OK ] AllocatorTest.LinearAllocatorStackLIFO (0 ms)
+[ RUN      ] AllocatorTest.LinearAllocatorStackOverflowFree
+[       OK ] AllocatorTest.LinearAllocatorStackOverflowFree (0 ms)
+[ RUN      ] AllocatorTest.LinearAllocatorStackInterleaved
+[       OK ] AllocatorTest.LinearAllocatorStackInterleaved (0 ms)
+[ RUN      ] AllocatorTest.PoolAllocatorHighWaterMark
+[       OK ] AllocatorTest.PoolAllocatorHighWaterMark (0 ms)
+[ RUN      ] AllocatorTest.AtomicPoolAllocatorHighWaterMark
+[       OK ] AllocatorTest.AtomicPoolAllocatorHighWaterMark (0 ms)
+[ RUN      ] AllocatorTest.PoolAllocatorOffsetZeroInitialized
+[       OK ] AllocatorTest.PoolAllocatorOffsetZeroInitialized (0 ms)
+[ RUN      ] AllocatorTest.AtomicPoolAllocatorMultithreadedStress
+[       OK ] AllocatorTest.AtomicPoolAllocatorMultithreadedStress (7 ms)
+[----------] 22 tests from AllocatorTest (8 ms total)
+
+[----------] 21 tests from BitSetTest
+[ RUN      ] BitSetTest.bitset256
+[       OK ] BitSetTest.bitset256 (0 ms)
+[ RUN      ] BitSetTest.LargeBitset
+[       OK ] BitSetTest.LargeBitset (0 ms)
+[ RUN      ] BitSetTest.SetBit
+[       OK ] BitSetTest.SetBit (0 ms)
+[ RUN      ] BitSetTest.TestOperator
+[       OK ] BitSetTest.TestOperator (0 ms)
+[ RUN      ] BitSetTest.Count
+[       OK ] BitSetTest.Count (0 ms)
+[ RUN      ] BitSetTest.Reset
+[       OK ] BitSetTest.Reset (0 ms)
+[ RUN      ] BitSetTest.AnyBit
+[       OK ] BitSetTest.AnyBit (0 ms)
+[ RUN      ] BitSetTest.None
+[       OK ] BitSetTest.None (0 ms)
+[ RUN      ] BitSetTest.All
+[       OK ] BitSetTest.All (0 ms)
+[ RUN      ] BitSetTest.FlipBit
+[       OK ] BitSetTest.FlipBit (0 ms)
+[ RUN      ] BitSetTest.SetUnset
+[       OK ] BitSetTest.SetUnset (0 ms)
+[ RUN      ] BitSetTest.AndOperator
+[       OK ] BitSetTest.AndOperator (0 ms)
+[ RUN      ] BitSetTest.OrOperator
+[       OK ] BitSetTest.OrOperator (0 ms)
+[ RUN      ] BitSetTest.XorOperator
+[       OK ] BitSetTest.XorOperator (0 ms)
+[ RUN      ] BitSetTest.NotOperator
+[       OK ] BitSetTest.NotOperator (0 ms)
+[ RUN      ] BitSetTest.FirstSetBit
+[       OK ] BitSetTest.FirstSetBit (0 ms)
+[ RUN      ] BitSetTest.ShiftOperatorsSingleWord
+[       OK ] BitSetTest.ShiftOperatorsSingleWord (0 ms)
+[ RUN      ] BitSetTest.ShiftOperatorsMultiWord
+[       OK ] BitSetTest.ShiftOperatorsMultiWord (0 ms)
+[ RUN      ] BitSetTest.ShiftOperatorsRuntimeExhaustive
+[       OK ] BitSetTest.ShiftOperatorsRuntimeExhaustive (1 ms)
+[ RUN      ] BitSetTest.ShiftOperatorsLargeRuntime
+[       OK ] BitSetTest.ShiftOperatorsLargeRuntime (0 ms)
+[ RUN      ] BitSetTest.EightByteAligned
+[       OK ] BitSetTest.EightByteAligned (0 ms)
+[----------] 21 tests from BitSetTest (1 ms total)
+
+[----------] 9 tests from EntitySetTest/0, where TypeParam = <type>
+[ RUN      ] EntitySetTest/0.Basic
+[       OK ] EntitySetTest/0.Basic (0 ms)
+[ RUN      ] EntitySetTest/0.Intersection
+[       OK ] EntitySetTest/0.Intersection (0 ms)
+[ RUN      ] EntitySetTest/0.UnsortedRemoval
+[       OK ] EntitySetTest/0.UnsortedRemoval (0 ms)
+[ RUN      ] EntitySetTest/0.IntersectionNonMember
+[       OK ] EntitySetTest/0.IntersectionNonMember (0 ms)
+[ RUN      ] EntitySetTest/0.IntersectMove
+[       OK ] EntitySetTest/0.IntersectMove (0 ms)
+[ RUN      ] EntitySetTest/0.Difference
+[       OK ] EntitySetTest/0.Difference (0 ms)
+[ RUN      ] EntitySetTest/0.DifferenceNonMember
+[       OK ] EntitySetTest/0.DifferenceNonMember (0 ms)
+[ RUN      ] EntitySetTest/0.EarlyBreak
+[       OK ] EntitySetTest/0.EarlyBreak (0 ms)
+[ RUN      ] EntitySetTest/0.Iteration
+[       OK ] EntitySetTest/0.Iteration (0 ms)
+[----------] 9 tests from EntitySetTest/0 (0 ms total)
+
+[----------] 35 tests from PagedArenaBitsetTest
+[ RUN      ] PagedArenaBitsetTest.ExtractTo
+[       OK ] PagedArenaBitsetTest.ExtractTo (0 ms)
+[ RUN      ] PagedArenaBitsetTest.IntersectMulti
+[       OK ] PagedArenaBitsetTest.IntersectMulti (0 ms)
+[ RUN      ] PagedArenaBitsetTest.IntersectMultiEmpty
+[       OK ] PagedArenaBitsetTest.IntersectMultiEmpty (0 ms)
+[ RUN      ] PagedArenaBitsetTest.Defragment
+[       OK ] PagedArenaBitsetTest.Defragment (0 ms)
+[ RUN      ] PagedArenaBitsetTest.LargeIndices
+[       OK ] PagedArenaBitsetTest.LargeIndices (0 ms)
+[ RUN      ] PagedArenaBitsetTest.DifferenceEdgeCases
+[       OK ] PagedArenaBitsetTest.DifferenceEdgeCases (0 ms)
+[ RUN      ] PagedArenaBitsetTest.Clear
+[       OK ] PagedArenaBitsetTest.Clear (0 ms)
+[ RUN      ] PagedArenaBitsetTest.Clone
+[       OK ] PagedArenaBitsetTest.Clone (0 ms)
+[ RUN      ] PagedArenaBitsetTest.IntersectSize
+[       OK ] PagedArenaBitsetTest.IntersectSize (0 ms)
+[ RUN      ] PagedArenaBitsetTest.SelfIntersection
+[       OK ] PagedArenaBitsetTest.SelfIntersection (0 ms)
+[ RUN      ] PagedArenaBitsetTest.MaxIndex
+[       OK ] PagedArenaBitsetTest.MaxIndex (0 ms)
+[ RUN      ] PagedArenaBitsetTest.IsSubset
+[       OK ] PagedArenaBitsetTest.IsSubset (0 ms)
+[ RUN      ] PagedArenaBitsetTest.IsStrictSubset
+[       OK ] PagedArenaBitsetTest.IsStrictSubset (0 ms)
+[ RUN      ] PagedArenaBitsetTest.Merge
+[       OK ] PagedArenaBitsetTest.Merge (0 ms)
+[ RUN      ] PagedArenaBitsetTest.MergeSize
+[       OK ] PagedArenaBitsetTest.MergeSize (0 ms)
+[ RUN      ] PagedArenaBitsetTest.MergeGhostBitBug
+[       OK ] PagedArenaBitsetTest.MergeGhostBitBug (0 ms)
+[ RUN      ] PagedArenaBitsetTest.MergeAfterClearIgnoresStaleDirectory
+[       OK ] PagedArenaBitsetTest.MergeAfterClearIgnoresStaleDirectory (0 ms)
+[ RUN      ] PagedArenaBitsetTest.MergeAfterCopyFromIgnoresStaleDirectory
+[       OK ] PagedArenaBitsetTest.MergeAfterCopyFromIgnoresStaleDirectory (0 ms)
+[ RUN      ] PagedArenaBitsetTest.MergeStaleDirectoryPastEndOfArena
+[       OK ] PagedArenaBitsetTest.MergeStaleDirectoryPastEndOfArena (0 ms)
+[ RUN      ] PagedArenaBitsetTest.MergeAfterStaticOperationIgnoresStaleDirectory
+[       OK ] PagedArenaBitsetTest.MergeAfterStaticOperationIgnoresStaleDirectory (0 ms)
+[ RUN      ] PagedArenaBitsetTest.MergeSizeIgnoresStaleDirectory
+[       OK ] PagedArenaBitsetTest.MergeSizeIgnoresStaleDirectory (0 ms)
+[ RUN      ] PagedArenaBitsetTest.StaticMergeIgnoresStaleDirectory
+[       OK ] PagedArenaBitsetTest.StaticMergeIgnoresStaleDirectory (0 ms)
+[ RUN      ] PagedArenaBitsetTest.CopyFromDoesNotKeepFreePages
+[       OK ] PagedArenaBitsetTest.CopyFromDoesNotKeepFreePages (0 ms)
+[ RUN      ] PagedArenaBitsetTest.Swap
+[       OK ] PagedArenaBitsetTest.Swap (0 ms)
+[ RUN      ] PagedArenaBitsetTest.IsSubsetGhostPageBug
+[       OK ] PagedArenaBitsetTest.IsSubsetGhostPageBug (0 ms)
+[ RUN      ] PagedArenaBitsetTest.FetchAddRemoveReturnValues
+[       OK ] PagedArenaBitsetTest.FetchAddRemoveReturnValues (0 ms)
+[ RUN      ] PagedArenaBitsetTest.MemberQueryOperators
+[       OK ] PagedArenaBitsetTest.MemberQueryOperators (0 ms)
+[ RUN      ] PagedArenaBitsetTest.MoveConstructorAndAssignment
+[       OK ] PagedArenaBitsetTest.MoveConstructorAndAssignment (0 ms)
+[ RUN      ] PagedArenaBitsetTest.DefragmentEdgeCases
+[       OK ] PagedArenaBitsetTest.DefragmentEdgeCases (0 ms)
+[ RUN      ] PagedArenaBitsetTest.ExchangeAndSelfMove
+[       OK ] PagedArenaBitsetTest.ExchangeAndSelfMove (0 ms)
+[ RUN      ] PagedArenaBitsetTest.CopyFrom
+[       OK ] PagedArenaBitsetTest.CopyFrom (0 ms)
+[ RUN      ] PagedArenaBitsetTest.PopSetBits
+[       OK ] PagedArenaBitsetTest.PopSetBits (0 ms)
+[ RUN      ] PagedArenaBitsetTest.BatchAddSliceAndInvariants
+[       OK ] PagedArenaBitsetTest.BatchAddSliceAndInvariants (0 ms)
+[ RUN      ] PagedArenaBitsetTest.BatchAddFilteredSlice
+[       OK ] PagedArenaBitsetTest.BatchAddFilteredSlice (0 ms)
+[ RUN      ] PagedArenaBitsetTest.OperatorSubscriptInvariants
+[       OK ] PagedArenaBitsetTest.OperatorSubscriptInvariants (0 ms)
+[----------] 35 tests from PagedArenaBitsetTest (0 ms total)
+
+[----------] 7 tests from PagedArenaBitsetPoolTest
+[ RUN      ] PagedArenaBitsetPoolTest.BasicCheckoutAndReturn
+[       OK ] PagedArenaBitsetPoolTest.BasicCheckoutAndReturn (0 ms)
+[ RUN      ] PagedArenaBitsetPoolTest.MoveSemantics
+[       OK ] PagedArenaBitsetPoolTest.MoveSemantics (0 ms)
+[ RUN      ] PagedArenaBitsetPoolTest.ConversionOperator
+[       OK ] PagedArenaBitsetPoolTest.ConversionOperator (0 ms)
+[ RUN      ] PagedArenaBitsetPoolTest.HighWaterMarkScaling
+[       OK ] PagedArenaBitsetPoolTest.HighWaterMarkScaling (0 ms)
+[ RUN      ] PagedArenaBitsetPoolTest.ClearPool
+[       OK ] PagedArenaBitsetPoolTest.ClearPool (0 ms)
+[ RUN      ] PagedArenaBitsetPoolTest.PoolSize
+[       OK ] PagedArenaBitsetPoolTest.PoolSize (0 ms)
+[ RUN      ] PagedArenaBitsetPoolTest.DefaultConstructor
+[       OK ] PagedArenaBitsetPoolTest.DefaultConstructor (0 ms)
+[----------] 7 tests from PagedArenaBitsetPoolTest (0 ms total)
+
+[----------] 5 tests from TriboolTest
+[ RUN      ] TriboolTest.ConstructorsAndObservers
+[       OK ] TriboolTest.ConstructorsAndObservers (0 ms)
+[ RUN      ] TriboolTest.LogicalNot
+[       OK ] TriboolTest.LogicalNot (0 ms)
+[ RUN      ] TriboolTest.LogicalAnd
+[       OK ] TriboolTest.LogicalAnd (0 ms)
+[ RUN      ] TriboolTest.LogicalOr
+[       OK ] TriboolTest.LogicalOr (0 ms)
+[ RUN      ] TriboolTest.Equality
+[       OK ] TriboolTest.Equality (0 ms)
+[----------] 5 tests from TriboolTest (0 ms total)
+
+[----------] 1 test from CountDownLatchTest
+[ RUN      ] CountDownLatchTest.Simple
+[       OK ] CountDownLatchTest.Simple (0 ms)
+[----------] 1 test from CountDownLatchTest (0 ms total)
+
+[----------] 18 tests from CString
+[ RUN      ] CString.EmptyString
+[       OK ] CString.EmptyString (0 ms)
+[ RUN      ] CString.Constructors
+[       OK ] CString.Constructors (0 ms)
+[ RUN      ] CString.LiteralConstructor
+[       OK ] CString.LiteralConstructor (0 ms)
+[ RUN      ] CString.Assignment
+[       OK ] CString.Assignment (0 ms)
+[ RUN      ] CString.Swap
+[       OK ] CString.Swap (0 ms)
+[ RUN      ] CString.Concatenation
+[       OK ] CString.Concatenation (0 ms)
+[ RUN      ] CString.ComparisonCString
+[       OK ] CString.ComparisonCString (0 ms)
+[ RUN      ] CString.ComparisonStringView
+[       OK ] CString.ComparisonStringView (0 ms)
+[ RUN      ] CString.ComparisonStringLiteral
+[       OK ] CString.ComparisonStringLiteral (0 ms)
+[ RUN      ] CString.ElementAccess
+[       OK ] CString.ElementAccess (0 ms)
+[ RUN      ] CString.Append
+[       OK ] CString.Append (0 ms)
+[ RUN      ] CString.Insert
+[       OK ] CString.Insert (0 ms)
+[ RUN      ] CString.Replace
+[       OK ] CString.Replace (0 ms)
+[ RUN      ] CString.ReplaceInPlace
+[       OK ] CString.ReplaceInPlace (0 ms)
+[ RUN      ] CString.ReplaceZeroLength
+[       OK ] CString.ReplaceZeroLength (0 ms)
+[ RUN      ] CString.ReplacePastEndOfString
+[       OK ] CString.ReplacePastEndOfString (0 ms)
+[ RUN      ] CString.ToString
+[       OK ] CString.ToString (0 ms)
+[ RUN      ] CString.HeterogeneousLookupForContainer
+[       OK ] CString.HeterogeneousLookupForContainer (0 ms)
+[----------] 18 tests from CString (0 ms total)
+
+[----------] 2 tests from FixedSizeString
+[ RUN      ] FixedSizeString.EmptyString
+[       OK ] FixedSizeString.EmptyString (0 ms)
+[ RUN      ] FixedSizeString.Constructors
+[       OK ] FixedSizeString.Constructors (0 ms)
+[----------] 2 tests from FixedSizeString (0 ms total)
+
+[----------] 8 tests from ImmutableCString
+[ RUN      ] ImmutableCString.EmptyString
+[       OK ] ImmutableCString.EmptyString (0 ms)
+[ RUN      ] ImmutableCString.Constructors
+[       OK ] ImmutableCString.Constructors (0 ms)
+[ RUN      ] ImmutableCString.Assignment
+[       OK ] ImmutableCString.Assignment (0 ms)
+[ RUN      ] ImmutableCString.Swap
+[       OK ] ImmutableCString.Swap (0 ms)
+[ RUN      ] ImmutableCString.Comparison
+[       OK ] ImmutableCString.Comparison (0 ms)
+[ RUN      ] ImmutableCString.ElementAccess
+[       OK ] ImmutableCString.ElementAccess (0 ms)
+[ RUN      ] ImmutableCString.NoHeapAllocation
+[       OK ] ImmutableCString.NoHeapAllocation (0 ms)
+[ RUN      ] ImmutableCString.HeapAllocation
+[       OK ] ImmutableCString.HeapAllocation (0 ms)
+[----------] 8 tests from ImmutableCString (0 ms total)
+
+[----------] 1 test from CyclicBarrierTest
+[ RUN      ] CyclicBarrierTest.Simple
+[       OK ] CyclicBarrierTest.Simple (75 ms)
+[----------] 1 test from CyclicBarrierTest (75 ms total)
+
+[----------] 33 tests from EntityTest
+[ RUN      ] EntityTest.Simple
+[       OK ] EntityTest.Simple (0 ms)
+[ RUN      ] EntityTest.Free
+[       OK ] EntityTest.Free (0 ms)
+[ RUN      ] EntityTest.Lots
+[       OK ] EntityTest.Lots (18 ms)
+[ RUN      ] EntityTest.NameComponent
+[       OK ] EntityTest.NameComponent (0 ms)
+[ RUN      ] EntityTest.Callback
+[       OK ] EntityTest.Callback (0 ms)
+[ RUN      ] EntityTest.EpochBasedReclamation
+[       OK ] EntityTest.EpochBasedReclamation (1 ms)
+[ RUN      ] EntityTest.EntityManager_DoubleDestroyIsSafelyIgnored
+[       OK ] EntityTest.EntityManager_DoubleDestroyIsSafelyIgnored (1 ms)
+[ RUN      ] EntityTest.EntityManager_EBR_DelaysRecyclingUntilSafe
+[       OK ] EntityTest.EntityManager_EBR_DelaysRecyclingUntilSafe (1 ms)
+[ RUN      ] EntityTest.EntityManager_ConcurrentCreateAndDestroy
+[       OK ] EntityTest.EntityManager_ConcurrentCreateAndDestroy (117 ms)
+[ RUN      ] EntityTest.EntityManager_EBR_ConcurrentTimelineStress
+[       OK ] EntityTest.EntityManager_EBR_ConcurrentTimelineStress (51 ms)
+[ RUN      ] EntityTest.ComponentManager_ZombieSafelyMovedDuringDefragmentation
+[       OK ] EntityTest.ComponentManager_ZombieSafelyMovedDuringDefragmentation (0 ms)
+[ RUN      ] EntityTest.ComponentManager_CatchupGarbageRemovesDeadEntities
+[       OK ] EntityTest.ComponentManager_CatchupGarbageRemovesDeadEntities (0 ms)
+[ RUN      ] EntityTest.ComponentManager_MoveSemanticsRebindWatermark
+[       OK ] EntityTest.ComponentManager_MoveSemanticsRebindWatermark (1 ms)
+[ RUN      ] EntityTest.AliveEntitiesStores17BitIndicesAndReinflatesViaGetEntity
+[       OK ] EntityTest.AliveEntitiesStores17BitIndicesAndReinflatesViaGetEntity (1 ms)
+[ RUN      ] EntityTest.LegacyManager_LogicalDeathIsImmediateDespiteEBR
+[       OK ] EntityTest.LegacyManager_LogicalDeathIsImmediateDespiteEBR (0 ms)
+[ RUN      ] EntityTest.LegacyManager_ImmuneToRecycledIndexCollisions
+[       OK ] EntityTest.LegacyManager_ImmuneToRecycledIndexCollisions (0 ms)
+[ RUN      ] EntityTest.ComponentManager_DestructorReleasesWatermark
+[       OK ] EntityTest.ComponentManager_DestructorReleasesWatermark (0 ms)
+[ RUN      ] EntityTest.ComponentManager_TOCTOU_WatermarkRaceCondition
+[       OK ] EntityTest.ComponentManager_TOCTOU_WatermarkRaceCondition (0 ms)
+[ RUN      ] EntityTest.ComponentManager_CatchupGarbageExtractsDeadEntities
+[       OK ] EntityTest.ComponentManager_CatchupGarbageExtractsDeadEntities (0 ms)
+[ RUN      ] EntityTest.ComponentManager_CatchupGarbageLeapsOverCleanFrames
+[       OK ] EntityTest.ComponentManager_CatchupGarbageLeapsOverCleanFrames (1 ms)
+[ RUN      ] EntityTest.ComponentManager_CatchupGarbageNeverSkipsActiveEpoch
+[       OK ] EntityTest.ComponentManager_CatchupGarbageNeverSkipsActiveEpoch (0 ms)
+[ RUN      ] EntityTest.ComponentManager_GCLargeScaleEviction
+[       OK ] EntityTest.ComponentManager_GCLargeScaleEviction (1 ms)
+[ RUN      ] EntityTest.PagedArenaBitset_PopSetBits
+[       OK ] EntityTest.PagedArenaBitset_PopSetBits (0 ms)
+[ RUN      ] EntityTest.ComponentManager_AmortizedGC
+[       OK ] EntityTest.ComponentManager_AmortizedGC (0 ms)
+[ RUN      ] EntityTest.ComponentManager_AutomatedLeapForward_LeapsStaticManagers
+[       OK ] EntityTest.ComponentManager_AutomatedLeapForward_LeapsStaticManagers (0 ms)
+[ RUN      ] EntityTest.ComponentManager_AutomatedLeapForward_BlocksOnIntersection
+[       OK ] EntityTest.ComponentManager_AutomatedLeapForward_BlocksOnIntersection (0 ms)
+[ RUN      ] EntityTest.EntityInstanceIncrementDecrement
+[       OK ] EntityTest.EntityInstanceIncrementDecrement (0 ms)
+[ RUN      ] EntityTest.GetAliveEntitiesOutParam
+[       OK ] EntityTest.GetAliveEntitiesOutParam (0 ms)
+[ RUN      ] EntityTest.DestroyBatchesNotificationsAcrossSingleDestroyCalls
+[       OK ] EntityTest.DestroyBatchesNotificationsAcrossSingleDestroyCalls (0 ms)
+[ RUN      ] EntityTest.ComponentManager_PendingDestructionBlocksIndexRecycling
+[       OK ] EntityTest.ComponentManager_PendingDestructionBlocksIndexRecycling (1 ms)
+[ RUN      ] EntityTest.ComponentManager_ExplicitRemoveClearsPendingAndAdvancesWatermark
+[       OK ] EntityTest.ComponentManager_ExplicitRemoveClearsPendingAndAdvancesWatermark (1 ms)
+[ RUN      ] EntityTest.ComponentManager_CascadingDestroyDuringGcDoesNotCorruptPendingBitset
+[       OK ] EntityTest.ComponentManager_CascadingDestroyDuringGcDoesNotCorruptPendingBitset (1 ms)
+[ RUN      ] EntityTest.ComponentManager_CatchupCurrentGarbageHarvestsUnsealedEpoch
+[       OK ] EntityTest.ComponentManager_CatchupCurrentGarbageHarvestsUnsealedEpoch (0 ms)
+[----------] 33 tests from EntityTest (216 ms total)
+
+[----------] 5 tests from FixedCapacityVectorTest
+[ RUN      ] FixedCapacityVectorTest.Simple
+[       OK ] FixedCapacityVectorTest.Simple (0 ms)
+[ RUN      ] FixedCapacityVectorTest.Constructors
+[       OK ] FixedCapacityVectorTest.Constructors (0 ms)
+[ RUN      ] FixedCapacityVectorTest.Assignments
+[       OK ] FixedCapacityVectorTest.Assignments (0 ms)
+[ RUN      ] FixedCapacityVectorTest.Access
+[       OK ] FixedCapacityVectorTest.Access (0 ms)
+[ RUN      ] FixedCapacityVectorTest.Insertions
+[       OK ] FixedCapacityVectorTest.Insertions (0 ms)
+[----------] 5 tests from FixedCapacityVectorTest (0 ms total)
+
+[----------] 4 tests from FixedCircularBufferTest
+[ RUN      ] FixedCircularBufferTest.Simple
+[       OK ] FixedCircularBufferTest.Simple (0 ms)
+[ RUN      ] FixedCircularBufferTest.Displace
+[       OK ] FixedCircularBufferTest.Displace (0 ms)
+[ RUN      ] FixedCircularBufferTest.ZeroCapacity
+[       OK ] FixedCircularBufferTest.ZeroCapacity (0 ms)
+[ RUN      ] FixedCircularBufferTest.Exceptions
+[       OK ] FixedCircularBufferTest.Exceptions (0 ms)
+[----------] 4 tests from FixedCircularBufferTest (0 ms total)
+
+[----------] 2 tests from HashTest
+[ RUN      ] HashTest.murmur
+[       OK ] HashTest.murmur (0 ms)
+[ RUN      ] HashTest.crc32
+[       OK ] HashTest.crc32 (0 ms)
+[----------] 2 tests from HashTest (0 ms total)
+
+[----------] 10 tests from InternPoolTest
+[ RUN      ] InternPoolTest.AcquireWithCopy
+[       OK ] InternPoolTest.AcquireWithCopy (0 ms)
+[ RUN      ] InternPoolTest.AcquireWithMove
+[       OK ] InternPoolTest.AcquireWithMove (0 ms)
+[ RUN      ] InternPoolTest.InternIsUnique
+[       OK ] InternPoolTest.InternIsUnique (0 ms)
+[ RUN      ] InternPoolTest.ReleasesWhenTheLastReferenceGoesAway
+[       OK ] InternPoolTest.ReleasesWhenTheLastReferenceGoesAway (0 ms)
+[ RUN      ] InternPoolTest.AcquireEmpty
+[       OK ] InternPoolTest.AcquireEmpty (0 ms)
+[ RUN      ] InternPoolTest.AcquireAndReleaseManyEqual
+[       OK ] InternPoolTest.AcquireAndReleaseManyEqual (0 ms)
+[ RUN      ] InternPoolTest.AcquireAndReleaseManyDifferent
+[       OK ] InternPoolTest.AcquireAndReleaseManyDifferent (0 ms)
+[ RUN      ] InternPoolTest.MoveTransfersOwnership
+[       OK ] InternPoolTest.MoveTransfersOwnership (0 ms)
+[ RUN      ] InternPoolTest.CloneAddsAReference
+[       OK ] InternPoolTest.CloneAddsAReference (0 ms)
+[ RUN      ] InternPoolTest.CloneOfAnEmptyReferenceIsEmpty
+[       OK ] InternPoolTest.CloneOfAnEmptyReferenceIsEmpty (0 ms)
+[----------] 10 tests from InternPoolTest (0 ms total)
+
+[----------] 8 tests from InternalDebugRegistryTest
+[ RUN      ] InternalDebugRegistryTest.HasPropertyWithCallback
+[       OK ] InternalDebugRegistryTest.HasPropertyWithCallback (0 ms)
+[ RUN      ] InternalDebugRegistryTest.ConstGetPropertyAddressWithCallback
+[       OK ] InternalDebugRegistryTest.ConstGetPropertyAddressWithCallback (0 ms)
+[ RUN      ] InternalDebugRegistryTest.ConstGetPropertyWithCallback
+[       OK ] InternalDebugRegistryTest.ConstGetPropertyWithCallback (0 ms)
+[ RUN      ] InternalDebugRegistryTest.GetPropertyAddressWithoutCallbackIsWritable
+[       OK ] InternalDebugRegistryTest.GetPropertyAddressWithoutCallbackIsWritable (0 ms)
+[ RUN      ] InternalDebugRegistryTest.DataSourceCreatorIsInvokedOnce
+[       OK ] InternalDebugRegistryTest.DataSourceCreatorIsInvokedOnce (0 ms)
+[ RUN      ] InternalDebugRegistryTest.CreatedDataSourceIsKeyedByRegisteredName
+[       OK ] InternalDebugRegistryTest.CreatedDataSourceIsKeyedByRegisteredName (0 ms)
+[ RUN      ] InternalDebugRegistryTest.UnregisterWaitsForRunningCreator
+[       OK ] InternalDebugRegistryTest.UnregisterWaitsForRunningCreator (50 ms)
+[ RUN      ] InternalDebugRegistryTest.ConcurrentFirstQueriesInvokeCreatorOnce
+[       OK ] InternalDebugRegistryTest.ConcurrentFirstQueriesInvokeCreatorOnce (1 ms)
+[----------] 8 tests from InternalDebugRegistryTest (51 ms total)
+
+[----------] 13 tests from LruCacheTest
+[ RUN      ] LruCacheTest.BasicPutGet
+[       OK ] LruCacheTest.BasicPutGet (0 ms)
+[ RUN      ] LruCacheTest.MissingKey
+[       OK ] LruCacheTest.MissingKey (0 ms)
+[ RUN      ] LruCacheTest.Eviction
+[       OK ] LruCacheTest.Eviction (0 ms)
+[ RUN      ] LruCacheTest.UpdatePromotesToMRU
+[       OK ] LruCacheTest.UpdatePromotesToMRU (0 ms)
+[ RUN      ] LruCacheTest.GetPromotesToMRU
+[       OK ] LruCacheTest.GetPromotesToMRU (0 ms)
+[ RUN      ] LruCacheTest.MoveToFrontFromTail
+[       OK ] LruCacheTest.MoveToFrontFromTail (0 ms)
+[ RUN      ] LruCacheTest.MoveToFrontFromMiddle
+[       OK ] LruCacheTest.MoveToFrontFromMiddle (0 ms)
+[ RUN      ] LruCacheTest.CapacityOne
+[       OK ] LruCacheTest.CapacityOne (0 ms)
+[ RUN      ] LruCacheTest.CapacityZero
+[       OK ] LruCacheTest.CapacityZero (0 ms)
+[ RUN      ] LruCacheTest.Clear
+[       OK ] LruCacheTest.Clear (0 ms)
+[ RUN      ] LruCacheTest.Pop
+[       OK ] LruCacheTest.Pop (0 ms)
+[ RUN      ] LruCacheTest.LargeKey
+[       OK ] LruCacheTest.LargeKey (0 ms)
+[ RUN      ] LruCacheTest.PopReturnsStoredKey
+[       OK ] LruCacheTest.PopReturnsStoredKey (0 ms)
+[----------] 13 tests from LruCacheTest (1 ms total)
+
+[----------] 35 tests from JobSystem
+[ RUN      ] JobSystem.WorkStealingDequeueSingleThreaded
+[       OK ] JobSystem.WorkStealingDequeueSingleThreaded (0 ms)
+[ RUN      ] JobSystem.WorkStealingDequeue_PopSteal
+[       OK ] JobSystem.WorkStealingDequeue_PopSteal (2 ms)
+[ RUN      ] JobSystem.WorkStealingDequeue_PushPopSteal
+[       OK ] JobSystem.WorkStealingDequeue_PushPopSteal (2 ms)
+[ RUN      ] JobSystem.JobSystemParallelChildren
+[       OK ] JobSystem.JobSystemParallelChildren (3 ms)
+[ RUN      ] JobSystem.JobSystemSequentialChildren
+[       OK ] JobSystem.JobSystemSequentialChildren (1 ms)
+[ RUN      ] JobSystem.JobSystemParallelFor
+[       OK ] JobSystem.JobSystemParallelFor (11 ms)
+[ RUN      ] JobSystem.JobSystemParallelForLargeChunkSize
+[       OK ] JobSystem.JobSystemParallelForLargeChunkSize (6 ms)
+[ RUN      ] JobSystem.JobSystemParallelForConstInvocability
+[       OK ] JobSystem.JobSystemParallelForConstInvocability (0 ms)
+[ RUN      ] JobSystem.JobSystemParallelForLargeStartOffset
+[       OK ] JobSystem.JobSystemParallelForLargeStartOffset (0 ms)
+[ RUN      ] JobSystem.JobSystemParallelForRangeOverflowReturnsNullptr
+parallel_for: invalid range [start=0, count=2147483648), start + count exceeds 2^32 or count exceeds 2^31 - 1
+parallel_for: invalid range [start=4294967280, count=32), start + count exceeds 2^32 or count exceeds 2^31 - 1
+parallel_for: invalid range [start=4294967295, count=2), start + count exceeds 2^32 or count exceeds 2^31 - 1
+[       OK ] JobSystem.JobSystemParallelForRangeOverflowReturnsNullptr (0 ms)
+[ RUN      ] JobSystem.JobSystemParallelForEmptyCount
+[       OK ] JobSystem.JobSystemParallelForEmptyCount (0 ms)
+[ RUN      ] JobSystem.JobSystemParallelForCancel
+[       OK ] JobSystem.JobSystemParallelForCancel (0 ms)
+[ RUN      ] JobSystem.JobSystemParallelForAdoptedThreads
+[       OK ] JobSystem.JobSystemParallelForAdoptedThreads (0 ms)
+[ RUN      ] JobSystem.JobSystemCustomSplitters
+[       OK ] JobSystem.JobSystemCustomSplitters (0 ms)
+[ RUN      ] JobSystem.JobSystemDelegates
+[       OK ] JobSystem.JobSystemDelegates (0 ms)
+[ RUN      ] JobSystem.JobSystemConcurrentStress
+[       OK ] JobSystem.JobSystemConcurrentStress (5 ms)
+[ RUN      ] JobSystem.JobSystemBurstyWake
+[       OK ] JobSystem.JobSystemBurstyWake (69 ms)
+[ RUN      ] JobSystem.JobSystemDeepTreeMultiWait
+[       OK ] JobSystem.JobSystemDeepTreeMultiWait (10 ms)
+[ RUN      ] JobSystem.JobSystemPoolExhaustionAndChurn
+[       OK ] JobSystem.JobSystemPoolExhaustionAndChurn (22 ms)
+[ RUN      ] JobSystem.JobSystemSingleThreaded
+[       OK ] JobSystem.JobSystemSingleThreaded (0 ms)
+[ RUN      ] JobSystem.JobSystemMultipleInstances
+[       OK ] JobSystem.JobSystemMultipleInstances (2 ms)
+[ RUN      ] JobSystem.JobSystemRapidAdoptEmancipate
+[       OK ] JobSystem.JobSystemRapidAdoptEmancipate (2 ms)
+[ RUN      ] JobSystem.JobSystemWorkerWakeOnSubsequentPut
+[       OK ] JobSystem.JobSystemWorkerWakeOnSubsequentPut (121 ms)
+[ RUN      ] JobSystem.JobSystemStealFromEmancipatedQueue
+[       OK ] JobSystem.JobSystemStealFromEmancipatedQueue (20 ms)
+[ RUN      ] JobSystem.JobSystemWaitAndReleaseDoesNotBusySpin
+[       OK ] JobSystem.JobSystemWaitAndReleaseDoesNotBusySpin (101 ms)
+[ RUN      ] JobSystem.JobSystemStealingWithManyAdoptableSlots
+[       OK ] JobSystem.JobSystemStealingWithManyAdoptableSlots (20 ms)
+[ RUN      ] JobSystem.JobSystemLostWakeupRace
+[       OK ] JobSystem.JobSystemLostWakeupRace (2269 ms)
+[ RUN      ] JobSystem.JobSystemThreadBudgetClamping
+JobSystem: adoptableThreadsCount (32) exceeds MAX_THREADS - 1 (31), clamping.
+JobSystem: threadPoolCount (32) + adoptableThreadsCount (16) exceeds MAX_THREADS (32), clamping pool count to 16
+[       OK ] JobSystem.JobSystemThreadBudgetClamping (2 ms)
+[ RUN      ] JobSystem.StealMissLostWakeupHang
+[       OK ] JobSystem.StealMissLostWakeupHang (80 ms)
+[ RUN      ] JobSystem.StealEarlyExitLostWakeupRace
+[       OK ] JobSystem.StealEarlyExitLostWakeupRace (312 ms)
+[ RUN      ] JobSystem.NestedWaiterLostWakeupRace
+[       OK ] JobSystem.NestedWaiterLostWakeupRace (302 ms)
+[ RUN      ] JobSystem.EmancipatePoolWorkerThrowsPreconditionPanic
+[       OK ] JobSystem.EmancipatePoolWorkerThrowsPreconditionPanic (0 ms)
+[ RUN      ] JobSystem.NullJobOperations
+[       OK ] JobSystem.NullJobOperations (0 ms)
+[ RUN      ] JobSystem.JobPoolExhaustionNullJobRun
+[       OK ] JobSystem.JobPoolExhaustionNullJobRun (1 ms)
+[ RUN      ] JobSystem.JobPoolFullOfChildren
+[       OK ] JobSystem.JobPoolFullOfChildren (2 ms)
+[----------] 35 tests from JobSystem (3381 ms total)
+
+[----------] 6 tests from MonotonicRingMap
+[ RUN      ] MonotonicRingMap.Empty
+[       OK ] MonotonicRingMap.Empty (0 ms)
+[ RUN      ] MonotonicRingMap.Insert
+[       OK ] MonotonicRingMap.Insert (0 ms)
+[ RUN      ] MonotonicRingMap.Find
+[       OK ] MonotonicRingMap.Find (0 ms)
+[ RUN      ] MonotonicRingMap.Full
+[       OK ] MonotonicRingMap.Full (0 ms)
+[ RUN      ] MonotonicRingMap.FindAfterWrapAround
+[       OK ] MonotonicRingMap.FindAfterWrapAround (0 ms)
+[ RUN      ] MonotonicRingMap.MonotonicityDeathTest
+[       OK ] MonotonicRingMap.MonotonicityDeathTest (1 ms)
+[----------] 6 tests from MonotonicRingMap (1 ms total)
+
+[----------] 1 test from QuadTreeArrayTest
+[ RUN      ] QuadTreeArrayTest.TraversalDFS
+[       OK ] QuadTreeArrayTest.TraversalDFS (0 ms)
+[----------] 1 test from QuadTreeArrayTest (0 ms total)
+
+[----------] 2 tests from RangeMapTest
+[ RUN      ] RangeMapTest.Simple
+[       OK ] RangeMapTest.Simple (0 ms)
+[ RUN      ] RangeMapTest.BugRepro1
+[       OK ] RangeMapTest.BugRepro1 (0 ms)
+[----------] 2 tests from RangeMapTest (0 ms total)
+
+[----------] 23 tests from RefCountedMapTest
+[ RUN      ] RefCountedMapTest.ValueType_AcquireAndRelease
+[       OK ] RefCountedMapTest.ValueType_AcquireAndRelease (0 ms)
+[ RUN      ] RefCountedMapTest.ValueType_AcquireAndReleaseMany
+[       OK ] RefCountedMapTest.ValueType_AcquireAndReleaseMany (0 ms)
+[ RUN      ] RefCountedMapTest.ValueType_GetsValue
+[       OK ] RefCountedMapTest.ValueType_GetsValue (0 ms)
+[ RUN      ] RefCountedMapTest.ValueType_CanReleaseNullValue
+[       OK ] RefCountedMapTest.ValueType_CanReleaseNullValue (0 ms)
+[ RUN      ] RefCountedMapTest.ValueType_PanicsIfReleaseMissing
+[       OK ] RefCountedMapTest.ValueType_PanicsIfReleaseMissing (0 ms)
+[ RUN      ] RefCountedMapTest.ValueType_PanicsIfGetsMissing
+[       OK ] RefCountedMapTest.ValueType_PanicsIfGetsMissing (0 ms)
+[ RUN      ] RefCountedMapTest.ValueType_PanicsIfGetsNullValue
+[       OK ] RefCountedMapTest.ValueType_PanicsIfGetsNullValue (0 ms)
+[ RUN      ] RefCountedMapTest.PlainPointerType_AcquireAndRelease
+[       OK ] RefCountedMapTest.PlainPointerType_AcquireAndRelease (0 ms)
+[ RUN      ] RefCountedMapTest.PlainPointerType_AcquireAndReleaseMany
+[       OK ] RefCountedMapTest.PlainPointerType_AcquireAndReleaseMany (0 ms)
+[ RUN      ] RefCountedMapTest.PlainPointerType_GetsValue
+[       OK ] RefCountedMapTest.PlainPointerType_GetsValue (0 ms)
+[ RUN      ] RefCountedMapTest.PlainPointerType_CanReleaseNullValue
+[       OK ] RefCountedMapTest.PlainPointerType_CanReleaseNullValue (0 ms)
+[ RUN      ] RefCountedMapTest.PlainPointerType_PanicsIfReleaseMissing
+[       OK ] RefCountedMapTest.PlainPointerType_PanicsIfReleaseMissing (0 ms)
+[ RUN      ] RefCountedMapTest.PlainPointerType_PanicsIfGetsMissing
+[       OK ] RefCountedMapTest.PlainPointerType_PanicsIfGetsMissing (0 ms)
+[ RUN      ] RefCountedMapTest.PlainPointerType_PanicsIfGetsNullValue
+[       OK ] RefCountedMapTest.PlainPointerType_PanicsIfGetsNullValue (0 ms)
+[ RUN      ] RefCountedMapTest.SmartPointerType_AcquireAndRelease
+[       OK ] RefCountedMapTest.SmartPointerType_AcquireAndRelease (0 ms)
+[ RUN      ] RefCountedMapTest.SmartPointerType_AcquireAndReleaseMany
+[       OK ] RefCountedMapTest.SmartPointerType_AcquireAndReleaseMany (0 ms)
+[ RUN      ] RefCountedMapTest.SmartPointerType_GetsValue
+[       OK ] RefCountedMapTest.SmartPointerType_GetsValue (0 ms)
+[ RUN      ] RefCountedMapTest.SmartPointerType_CanReleaseNullValue
+[       OK ] RefCountedMapTest.SmartPointerType_CanReleaseNullValue (0 ms)
+[ RUN      ] RefCountedMapTest.SmartPointerType_PanicsIfReleaseMissing
+[       OK ] RefCountedMapTest.SmartPointerType_PanicsIfReleaseMissing (0 ms)
+[ RUN      ] RefCountedMapTest.SmartPointerType_PanicsIfGetsMissing
+[       OK ] RefCountedMapTest.SmartPointerType_PanicsIfGetsMissing (0 ms)
+[ RUN      ] RefCountedMapTest.SmartPointerType_PanicsIfGetsNullValue
+[       OK ] RefCountedMapTest.SmartPointerType_PanicsIfGetsNullValue (0 ms)
+[ RUN      ] RefCountedMapTest.LruRecycling
+[       OK ] RefCountedMapTest.LruRecycling (0 ms)
+[ RUN      ] RefCountedMapTest.ClearLruCache
+[       OK ] RefCountedMapTest.ClearLruCache (0 ms)
+[----------] 23 tests from RefCountedMapTest (7 ms total)
+
+[----------] 7 tests from SingleInstanceComponentManagerTest
+[ RUN      ] SingleInstanceComponentManagerTest.BatchCallbackTest
+[       OK ] SingleInstanceComponentManagerTest.BatchCallbackTest (0 ms)
+[ RUN      ] SingleInstanceComponentManagerTest.MultiCallbackTest
+[       OK ] SingleInstanceComponentManagerTest.MultiCallbackTest (0 ms)
+[ RUN      ] SingleInstanceComponentManagerTest.DuplicateCallbackTest
+[       OK ] SingleInstanceComponentManagerTest.DuplicateCallbackTest (0 ms)
+[ RUN      ] SingleInstanceComponentManagerTest.TryAddAndRemoveWithCallback
+[       OK ] SingleInstanceComponentManagerTest.TryAddAndRemoveWithCallback (0 ms)
+[ RUN      ] SingleInstanceComponentManagerTest.SparsePagedArrayBasicAndMove
+[       OK ] SingleInstanceComponentManagerTest.SparsePagedArrayBasicAndMove (0 ms)
+[ RUN      ] SingleInstanceComponentManagerTest.SparsePagedArrayCustomPoolAllocator
+TestPagePool2 arena: High watermark 12288 bytes (100%)
+TestPagePool arena: High watermark 12288 bytes (150%)
+[       OK ] SingleInstanceComponentManagerTest.SparsePagedArrayCustomPoolAllocator (1 ms)
+[ RUN      ] SingleInstanceComponentManagerTest.StaleGenerationEntityIsRejected
+[       OK ] SingleInstanceComponentManagerTest.StaleGenerationEntityIsRejected (1 ms)
+[----------] 7 tests from SingleInstanceComponentManagerTest (2 ms total)
+
+[----------] 16 tests from SliceTest
+[ RUN      ] SliceTest.HashIsEqual
+[       OK ] SliceTest.HashIsEqual (0 ms)
+[ RUN      ] SliceTest.HashIsNotEqual
+[       OK ] SliceTest.HashIsNotEqual (0 ms)
+[ RUN      ] SliceTest.ValueEqual
+[       OK ] SliceTest.ValueEqual (0 ms)
+[ RUN      ] SliceTest.ValueNotEqual
+[       OK ] SliceTest.ValueNotEqual (0 ms)
+[ RUN      ] SliceTest.CanCoerceMutableToConst
+[       OK ] SliceTest.CanCoerceMutableToConst (0 ms)
+[ RUN      ] SliceTest.CanCompareMutableWithConst
+[       OK ] SliceTest.CanCompareMutableWithConst (0 ms)
+[ RUN      ] SliceTest.CanCompareConstWithMutable
+[       OK ] SliceTest.CanCompareConstWithMutable (0 ms)
+[ RUN      ] SliceTest.ConstructFromCArray
+[       OK ] SliceTest.ConstructFromCArray (0 ms)
+[ RUN      ] SliceTest.ConstructFromStdArray
+[       OK ] SliceTest.ConstructFromStdArray (0 ms)
+[ RUN      ] SliceTest.ConstructFromContainer
+[       OK ] SliceTest.ConstructFromContainer (0 ms)
+[ RUN      ] SliceTest.Subviews
+[       OK ] SliceTest.Subviews (0 ms)
+[ RUN      ] SliceTest.ReverseIterators
+[       OK ] SliceTest.ReverseIterators (0 ms)
+[ RUN      ] SliceTest.AsBytes
+[       OK ] SliceTest.AsBytes (0 ms)
+[ RUN      ] SliceTest.DeductionGuides
+[       OK ] SliceTest.DeductionGuides (0 ms)
+[ RUN      ] SliceTest.NullEmptySlice
+[       OK ] SliceTest.NullEmptySlice (0 ms)
+[ RUN      ] SliceTest.NullNonEmptySliceAssert
+[       OK ] SliceTest.NullNonEmptySliceAssert (0 ms)
+[----------] 16 tests from SliceTest (0 ms total)
+
+[----------] 7 tests from StructureOfArraysTest
+[ RUN      ] StructureOfArraysTest.Iterator
+[       OK ] StructureOfArraysTest.Iterator (0 ms)
+[ RUN      ] StructureOfArraysTest.Simple
+[       OK ] StructureOfArraysTest.Simple (0 ms)
+[ RUN      ] StructureOfArraysTest.MoveOnly
+[       OK ] StructureOfArraysTest.MoveOnly (0 ms)
+[ RUN      ] StructureOfArraysTest.CopyRange
+[       OK ] StructureOfArraysTest.CopyRange (0 ms)
+[ RUN      ] StructureOfArraysTest.CopyRangeSelective
+[       OK ] StructureOfArraysTest.CopyRangeSelective (0 ms)
+[ RUN      ] StructureOfArraysTest.CopyRangeZeroCount
+[       OK ] StructureOfArraysTest.CopyRangeZeroCount (0 ms)
+[ RUN      ] StructureOfArraysTest.AssignTuple
+[       OK ] StructureOfArraysTest.AssignTuple (0 ms)
+[----------] 7 tests from StructureOfArraysTest (0 ms total)
+
+[----------] 1 test from ostream
+[ RUN      ] ostream.setConsumer
+hello world[       OK ] ostream.setConsumer (0 ms)
+[----------] 1 test from ostream (0 ms total)
+
+[----------] 6 tests from sstream
+[ RUN      ] sstream.EmptyString
+[       OK ] sstream.EmptyString (0 ms)
+[ RUN      ] sstream.Formatting
+[       OK ] sstream.Formatting (0 ms)
+[ RUN      ] sstream.LargeBuffer
+[       OK ] sstream.LargeBuffer (55 ms)
+[ RUN      ] sstream.LargeString
+[       OK ] sstream.LargeString (908 ms)
+[ RUN      ] sstream.SeveralStrings
+[       OK ] sstream.SeveralStrings (0 ms)
+[ RUN      ] sstream.length
+[       OK ] sstream.length (0 ms)
+[----------] 6 tests from sstream (963 ms total)
+
+[----------] 2 tests from strtof_c
+[ RUN      ] strtof_c.EmptyString
+[       OK ] strtof_c.EmptyString (0 ms)
+[ RUN      ] strtof_c.ValidString
+[       OK ] strtof_c.ValidString (0 ms)
+[----------] 2 tests from strtof_c (0 ms total)
+
+[----------] 2 tests from Zip2IteratorTest
+[ RUN      ] Zip2IteratorTest.sort
+[       OK ] Zip2IteratorTest.sort (0 ms)
+[ RUN      ] Zip2IteratorTest.soa
+[       OK ] Zip2IteratorTest.soa (0 ms)
+[----------] 2 tests from Zip2IteratorTest (0 ms total)
+
+[----------] 1 test from BinaryTreeArray
+[ RUN      ] BinaryTreeArray.basic
+[       OK ] BinaryTreeArray.basic (0 ms)
+[----------] 1 test from BinaryTreeArray (0 ms total)
+
+[----------] 16 tests from StatusTest
+[ RUN      ] StatusTest.DefaultConstructorOkStatus
+[       OK ] StatusTest.DefaultConstructorOkStatus (0 ms)
+[ RUN      ] StatusTest.Constructor
+[       OK ] StatusTest.Constructor (0 ms)
+[ RUN      ] StatusTest.CopyOperator
+[       OK ] StatusTest.CopyOperator (0 ms)
+[ RUN      ] StatusTest.CopyConstructor
+[       OK ] StatusTest.CopyConstructor (0 ms)
+[ RUN      ] StatusTest.MoveOperator
+[       OK ] StatusTest.MoveOperator (0 ms)
+[ RUN      ] StatusTest.MoveConstructor
+[       OK ] StatusTest.MoveConstructor (0 ms)
+[ RUN      ] StatusTest.Equality
+[       OK ] StatusTest.Equality (0 ms)
+[ RUN      ] StatusTest.InEqualityWithDifferentStatusCode
+[       OK ] StatusTest.InEqualityWithDifferentStatusCode (0 ms)
+[ RUN      ] StatusTest.InEqualityWithDifferentMessage
+[       OK ] StatusTest.InEqualityWithDifferentMessage (0 ms)
+[ RUN      ] StatusTest.StaticOk
+[       OK ] StatusTest.StaticOk (0 ms)
+[ RUN      ] StatusTest.StaticOkWithMessage
+[       OK ] StatusTest.StaticOkWithMessage (0 ms)
+[ RUN      ] StatusTest.StaticInvalidArgumentError
+[       OK ] StatusTest.StaticInvalidArgumentError (0 ms)
+[ RUN      ] StatusTest.StaticInternalError
+[       OK ] StatusTest.StaticInternalError (0 ms)
+[ RUN      ] StatusTest.StaticUnsupportedError
+[       OK ] StatusTest.StaticUnsupportedError (0 ms)
+[ RUN      ] StatusTest.IsOk
+[       OK ] StatusTest.IsOk (0 ms)
+[ RUN      ] StatusTest.SelfAssignment
+[       OK ] StatusTest.SelfAssignment (0 ms)
+[----------] 16 tests from StatusTest (0 ms total)
+
+[----------] 1 test from MutexTest
+[ RUN      ] MutexTest.BasicLockUnlock
+[       OK ] MutexTest.BasicLockUnlock (0 ms)
+[----------] 1 test from MutexTest (0 ms total)
+
+[----------] 7 tests from DebugMutexTest
+[ RUN      ] DebugMutexTest.SelfDeadlock
+[       OK ] DebugMutexTest.SelfDeadlock (1 ms)
+[ RUN      ] DebugMutexTest.ValidOrderNoCycle
+[       OK ] DebugMutexTest.ValidOrderNoCycle (0 ms)
+[ RUN      ] DebugMutexTest.DirectOrderInversion
+[       OK ] DebugMutexTest.DirectOrderInversion (1 ms)
+[ RUN      ] DebugMutexTest.TransitiveOrderInversion
+[       OK ] DebugMutexTest.TransitiveOrderInversion (1 ms)
+[ RUN      ] DebugMutexTest.DestructionPointerReuse
+[       OK ] DebugMutexTest.DestructionPointerReuse (0 ms)
+[ RUN      ] DebugMutexTest.OutOfOrderUnlock
+[       OK ] DebugMutexTest.OutOfOrderUnlock (0 ms)
+[ RUN      ] DebugMutexTest.TryLockOrderInversion
+[       OK ] DebugMutexTest.TryLockOrderInversion (1 ms)
+[----------] 7 tests from DebugMutexTest (4 ms total)
+
+[----------] 10 tests from ThreadMapTest
+[ RUN      ] ThreadMapTest.BasicOperations
+[       OK ] ThreadMapTest.BasicOperations (0 ms)
+[ RUN      ] ThreadMapTest.MultiThreadedStaticSlots
+[       OK ] ThreadMapTest.MultiThreadedStaticSlots (2 ms)
+[ RUN      ] ThreadMapTest.SlotReassignment
+[       OK ] ThreadMapTest.SlotReassignment (0 ms)
+[ RUN      ] ThreadMapTest.ConcurrentReaderWhileOtherThreadActive
+[       OK ] ThreadMapTest.ConcurrentReaderWhileOtherThreadActive (16 ms)
+[ RUN      ] ThreadMapTest.ConcurrentSetAndFindIndexDataRace
+[       OK ] ThreadMapTest.ConcurrentSetAndFindIndexDataRace (4 ms)
+[ RUN      ] ThreadMapTest.ConcurrentSetReaderDataRace
+[       OK ] ThreadMapTest.ConcurrentSetReaderDataRace (30 ms)
+[ RUN      ] ThreadMapTest.JobSystemAdoptEmancipatePattern
+[       OK ] ThreadMapTest.JobSystemAdoptEmancipatePattern (2 ms)
+[ RUN      ] ThreadMapTest.EraseAbaProtection
+[       OK ] ThreadMapTest.EraseAbaProtection (47 ms)
+[ RUN      ] ThreadMapTest.ConcurrentSlotReassignmentReaderConsistency
+[       OK ] ThreadMapTest.ConcurrentSlotReassignmentReaderConsistency (37 ms)
+[ RUN      ] ThreadMapTest.DeterministicSlotReassignmentAbaProtection
+[       OK ] ThreadMapTest.DeterministicSlotReassignmentAbaProtection (0 ms)
+[----------] 10 tests from ThreadMapTest (142 ms total)
+
+[----------] 16 tests from PathTest
+[ RUN      ] PathTest.Constructor
+[       OK ] PathTest.Constructor (0 ms)
+[ RUN      ] PathTest.Conversion
+[       OK ] PathTest.Conversion (0 ms)
+[ RUN      ] PathTest.Assignment
+[       OK ] PathTest.Assignment (0 ms)
+[ RUN      ] PathTest.Concatenate
+[       OK ] PathTest.Concatenate (0 ms)
+[ RUN      ] PathTest.Sanitization
+[       OK ] PathTest.Sanitization (0 ms)
+[ RUN      ] PathTest.GetParent
+[       OK ] PathTest.GetParent (0 ms)
+[ RUN      ] PathTest.GetName
+[       OK ] PathTest.GetName (0 ms)
+[ RUN      ] PathTest.Exists
+[       OK ] PathTest.Exists (0 ms)
+[ RUN      ] PathTest.Split
+[       OK ] PathTest.Split (0 ms)
+[ RUN      ] PathTest.CurrentDirectory
+[       OK ] PathTest.CurrentDirectory (0 ms)
+[ RUN      ] PathTest.CurrentExecutable
+[       OK ] PathTest.CurrentExecutable (0 ms)
+[ RUN      ] PathTest.AbsolutePath
+[       OK ] PathTest.AbsolutePath (0 ms)
+[ RUN      ] PathTest.IsFile
+[       OK ] PathTest.IsFile (0 ms)
+[ RUN      ] PathTest.IsDirectory
+[       OK ] PathTest.IsDirectory (0 ms)
+[ RUN      ] PathTest.GetExtension
+[       OK ] PathTest.GetExtension (0 ms)
+[ RUN      ] PathTest.IsAncestorOf
+[       OK ] PathTest.IsAncestorOf (0 ms)
+[----------] 16 tests from PathTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 371 tests from 37 test suites ran. (4861 ms total)
+[  PASSED  ] 371 tests.

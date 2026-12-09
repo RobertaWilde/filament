@@ -1,0 +1,2680 @@
+[==========] Running 402 tests from 41 test suites.
+[----------] Global test environment set-up.
+[----------] 1 test from ProgramSlotMapDeathTest
+[ RUN      ] ProgramSlotMapDeathTest.RejectsProgramsWithoutSlot
+[       OK ] ProgramSlotMapDeathTest.RejectsProgramsWithoutSlot (3 ms)
+[----------] 1 test from ProgramSlotMapDeathTest (3 ms total)
+
+[----------] 1 test from LocalProgramCacheRegressionDeathTest
+[ RUN      ] LocalProgramCacheRegressionDeathTest.SurfaceVariantOnPostProcessMaterialIsRejected
+FEngine (64 bits) created at 0x5676ec604000 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1596 bytes
+[       OK ] LocalProgramCacheRegressionDeathTest.SurfaceVariantOnPostProcessMaterialIsRejected (1075 ms)
+[----------] 1 test from LocalProgramCacheRegressionDeathTest (1075 ms total)
+
+[----------] 18 tests from AtlasAllocator
+[ RUN      ] AtlasAllocator.AllocateFirstLevel
+[       OK ] AtlasAllocator.AllocateFirstLevel (0 ms)
+[ RUN      ] AtlasAllocator.AllocateSecondLevel
+[       OK ] AtlasAllocator.AllocateSecondLevel (0 ms)
+[ RUN      ] AtlasAllocator.AllocateMixed0
+[       OK ] AtlasAllocator.AllocateMixed0 (0 ms)
+[ RUN      ] AtlasAllocator.AllocateMixed1
+[       OK ] AtlasAllocator.AllocateMixed1 (0 ms)
+[ RUN      ] AtlasAllocator.AllocateMixed2
+[       OK ] AtlasAllocator.AllocateMixed2 (0 ms)
+[ RUN      ] AtlasAllocator.AllocateFourCascades_Test
+[       OK ] AtlasAllocator.AllocateFourCascades_Test (0 ms)
+[ RUN      ] AtlasAllocator.AllocateBySize
+[       OK ] AtlasAllocator.AllocateBySize (0 ms)
+[ RUN      ] AtlasAllocator.AllocateBySizeOneOfEach
+[       OK ] AtlasAllocator.AllocateBySizeOneOfEach (0 ms)
+[ RUN      ] AtlasAllocator.AllocateBySizeFullLayers
+[       OK ] AtlasAllocator.AllocateBySizeFullLayers (0 ms)
+[ RUN      ] AtlasAllocator.FreeSimple
+[       OK ] AtlasAllocator.FreeSimple (0 ms)
+[ RUN      ] AtlasAllocator.FreeAndCoalesce
+[       OK ] AtlasAllocator.FreeAndCoalesce (0 ms)
+[ RUN      ] AtlasAllocator.FreePartialCoalesce
+[       OK ] AtlasAllocator.FreePartialCoalesce (0 ms)
+[ RUN      ] AtlasAllocator.FreeDeepHierarchy
+[       OK ] AtlasAllocator.FreeDeepHierarchy (0 ms)
+[ RUN      ] AtlasAllocator.FreeInvalid
+[       OK ] AtlasAllocator.FreeInvalid (0 ms)
+[ RUN      ] AtlasAllocator.Checkerboard
+[       OK ] AtlasAllocator.Checkerboard (0 ms)
+[ RUN      ] AtlasAllocator.LayerIndependence
+[       OK ] AtlasAllocator.LayerIndependence (0 ms)
+[ RUN      ] AtlasAllocator.ReuseHole
+[       OK ] AtlasAllocator.ReuseHole (0 ms)
+[ RUN      ] AtlasAllocator.NonPowerOfTwo
+[       OK ] AtlasAllocator.NonPowerOfTwo (0 ms)
+[----------] 18 tests from AtlasAllocator (0 ms total)
+
+[----------] 17 tests from BufferAllocatorTest
+[ RUN      ] BufferAllocatorTest.ConstructorFailure
+[       OK ] BufferAllocatorTest.ConstructorFailure (2 ms)
+[ RUN      ] BufferAllocatorTest.InitialState
+[       OK ] BufferAllocatorTest.InitialState (0 ms)
+[ RUN      ] BufferAllocatorTest.SimpleAllocation
+[       OK ] BufferAllocatorTest.SimpleAllocation (0 ms)
+[ RUN      ] BufferAllocatorTest.AllocateZeroSize
+[       OK ] BufferAllocatorTest.AllocateZeroSize (0 ms)
+[ RUN      ] BufferAllocatorTest.GetAllocationSizeForInvalidId
+[       OK ] BufferAllocatorTest.GetAllocationSizeForInvalidId (6 ms)
+[ RUN      ] BufferAllocatorTest.AllocateAll
+[       OK ] BufferAllocatorTest.AllocateAll (2 ms)
+[ RUN      ] BufferAllocatorTest.AllocationFailure
+[       OK ] BufferAllocatorTest.AllocationFailure (0 ms)
+[ RUN      ] BufferAllocatorTest.AllocationLifecycle
+[       OK ] BufferAllocatorTest.AllocationLifecycle (0 ms)
+[ RUN      ] BufferAllocatorTest.MergeFreeSlots
+[       OK ] BufferAllocatorTest.MergeFreeSlots (0 ms)
+[ RUN      ] BufferAllocatorTest.MergeAllSlots
+[       OK ] BufferAllocatorTest.MergeAllSlots (0 ms)
+[ RUN      ] BufferAllocatorTest.NoMergePossible
+[       OK ] BufferAllocatorTest.NoMergePossible (0 ms)
+[ RUN      ] BufferAllocatorTest.Reset
+[       OK ] BufferAllocatorTest.Reset (0 ms)
+[ RUN      ] BufferAllocatorTest.ResetWithInvalidSize
+[       OK ] BufferAllocatorTest.ResetWithInvalidSize (6 ms)
+[ RUN      ] BufferAllocatorTest.InvalidOperations
+[       OK ] BufferAllocatorTest.InvalidOperations (8 ms)
+[ RUN      ] BufferAllocatorTest.ComplexScenario
+[       OK ] BufferAllocatorTest.ComplexScenario (0 ms)
+[ RUN      ] BufferAllocatorTest.AlignUp
+[       OK ] BufferAllocatorTest.AlignUp (0 ms)
+[ RUN      ] BufferAllocatorTest.ValidId
+[       OK ] BufferAllocatorTest.ValidId (0 ms)
+[----------] 17 tests from BufferAllocatorTest (27 ms total)
+
+[----------] 1 test from BufferAllocatorStressTest
+[ RUN      ] BufferAllocatorStressTest.StressTest
+[       OK ] BufferAllocatorStressTest.StressTest (7 ms)
+[----------] 1 test from BufferAllocatorStressTest (7 ms total)
+
+[----------] 25 tests from BufferBoundsTest
+[ RUN      ] BufferBoundsTest.IndexBufferAcceptsExactFit
+FEngine (64 bits) created at 0x5676ec6609b0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1112 bytes
+[       OK ] BufferBoundsTest.IndexBufferAcceptsExactFit (2 ms)
+[ RUN      ] BufferBoundsTest.IndexBufferAcceptsOffsetWriteEndingAtCapacity
+FEngine (64 bits) created at 0x5676ec6609b0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1112 bytes
+[       OK ] BufferBoundsTest.IndexBufferAcceptsOffsetWriteEndingAtCapacity (2 ms)
+[ RUN      ] BufferBoundsTest.IndexBufferRejectsOversizedWrite
+FEngine (64 bits) created at 0x5676ec6609b0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1112 bytes
+[       OK ] BufferBoundsTest.IndexBufferRejectsOversizedWrite (2 ms)
+[ RUN      ] BufferBoundsTest.IndexBufferRejectsWriteRunningPastEnd
+FEngine (64 bits) created at 0x5676ec6609b0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1112 bytes
+[       OK ] BufferBoundsTest.IndexBufferRejectsWriteRunningPastEnd (2 ms)
+[ RUN      ] BufferBoundsTest.IndexBufferRejectsOffsetThatWouldWrap
+FEngine (64 bits) created at 0x5676ec6609b0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1112 bytes
+[       OK ] BufferBoundsTest.IndexBufferRejectsOffsetThatWouldWrap (2 ms)
+[ RUN      ] BufferBoundsTest.IndexBufferRejectsSizeThatWouldWrap
+FEngine (64 bits) created at 0x5676ec6609b0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1112 bytes
+[       OK ] BufferBoundsTest.IndexBufferRejectsSizeThatWouldWrap (2 ms)
+[ RUN      ] BufferBoundsTest.IndexBufferRejectsOversizedAsyncWrite
+FEngine (64 bits) created at 0x5676ec6609b0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1112 bytes
+[       OK ] BufferBoundsTest.IndexBufferRejectsOversizedAsyncWrite (2 ms)
+[ RUN      ] BufferBoundsTest.IndexBufferAcceptsMaxIndexCount
+FEngine (64 bits) created at 0x5676ec6609b0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1112 bytes
+[       OK ] BufferBoundsTest.IndexBufferAcceptsMaxIndexCount (2 ms)
+[ RUN      ] BufferBoundsTest.IndexBufferRejectsIndexCountAboveMax
+FEngine (64 bits) created at 0x5676ec6609b0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1100 bytes
+[       OK ] BufferBoundsTest.IndexBufferRejectsIndexCountAboveMax (2 ms)
+[ RUN      ] BufferBoundsTest.IndexBufferRejectsIndexCountThatWrapsByteSize
+FEngine (64 bits) created at 0x5676ec6609b0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1100 bytes
+[       OK ] BufferBoundsTest.IndexBufferRejectsIndexCountThatWrapsByteSize (2 ms)
+[ RUN      ] BufferBoundsTest.VertexBufferAcceptsExactFit
+FEngine (64 bits) created at 0x5676ec6609b0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1376 bytes
+[       OK ] BufferBoundsTest.VertexBufferAcceptsExactFit (2 ms)
+[ RUN      ] BufferBoundsTest.VertexBufferRejectsOversizedWrite
+FEngine (64 bits) created at 0x5676ec6609b0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1376 bytes
+[       OK ] BufferBoundsTest.VertexBufferRejectsOversizedWrite (2 ms)
+[ RUN      ] BufferBoundsTest.VertexBufferRejectsWriteRunningPastEnd
+FEngine (64 bits) created at 0x5676ec6609b0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1376 bytes
+[       OK ] BufferBoundsTest.VertexBufferRejectsWriteRunningPastEnd (2 ms)
+[ RUN      ] BufferBoundsTest.VertexBufferRejectsOffsetThatWouldWrap
+FEngine (64 bits) created at 0x5676ec6609b0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1376 bytes
+[       OK ] BufferBoundsTest.VertexBufferRejectsOffsetThatWouldWrap (2 ms)
+[ RUN      ] BufferBoundsTest.VertexBufferRejectsSizeThatWouldWrap
+FEngine (64 bits) created at 0x5676ec6609b0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1376 bytes
+[       OK ] BufferBoundsTest.VertexBufferRejectsSizeThatWouldWrap (2 ms)
+[ RUN      ] BufferBoundsTest.BufferObjectAcceptsExactFit
+FEngine (64 bits) created at 0x5676ec6609b0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1112 bytes
+[       OK ] BufferBoundsTest.BufferObjectAcceptsExactFit (2 ms)
+[ RUN      ] BufferBoundsTest.BufferObjectRejectsOversizedWrite
+FEngine (64 bits) created at 0x5676ec6609b0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1112 bytes
+[       OK ] BufferBoundsTest.BufferObjectRejectsOversizedWrite (2 ms)
+[ RUN      ] BufferBoundsTest.BufferObjectRejectsWriteRunningPastEnd
+FEngine (64 bits) created at 0x5676ec6609b0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1112 bytes
+[       OK ] BufferBoundsTest.BufferObjectRejectsWriteRunningPastEnd (2 ms)
+[ RUN      ] BufferBoundsTest.BufferObjectRejectsOffsetThatWouldWrap
+FEngine (64 bits) created at 0x5676ec6609b0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1112 bytes
+[       OK ] BufferBoundsTest.BufferObjectRejectsOffsetThatWouldWrap (2 ms)
+[ RUN      ] BufferBoundsTest.BufferObjectRejectsSizeThatWouldWrap
+FEngine (64 bits) created at 0x5676ec6609b0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1112 bytes
+[       OK ] BufferBoundsTest.BufferObjectRejectsSizeThatWouldWrap (2 ms)
+[ RUN      ] BufferBoundsTest.RenderableBuilderRejectsIndexedOffsetCountUint32Wrap
+FEngine (64 bits) created at 0x5676ec6609b0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1388 bytes
+[       OK ] BufferBoundsTest.RenderableBuilderRejectsIndexedOffsetCountUint32Wrap (2 ms)
+[ RUN      ] BufferBoundsTest.RenderableBuilderRejectsIndexedOffsetCountSizeTWrap
+FEngine (64 bits) created at 0x5676ec6609b0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1388 bytes
+[       OK ] BufferBoundsTest.RenderableBuilderRejectsIndexedOffsetCountSizeTWrap (2 ms)
+[ RUN      ] BufferBoundsTest.RenderableBuilderRejectsNonIndexedOffsetCountUint32Wrap
+FEngine (64 bits) created at 0x5676ec6609b0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1376 bytes
+[       OK ] BufferBoundsTest.RenderableBuilderRejectsNonIndexedOffsetCountUint32Wrap (2 ms)
+[ RUN      ] BufferBoundsTest.RenderableSetGeometryAtRejectsOffsetCountWrap
+FEngine (64 bits) created at 0x5676ec6609b0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1388 bytes
+[       OK ] BufferBoundsTest.RenderableSetGeometryAtRejectsOffsetCountWrap (2 ms)
+[ RUN      ] BufferBoundsTest.TextureRejectsRgbSizeThatWouldWrapWhenExpanded
+FEngine (64 bits) created at 0x5676ec6609b0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1164 bytes
+[       OK ] BufferBoundsTest.TextureRejectsRgbSizeThatWouldWrapWhenExpanded (2 ms)
+[----------] 25 tests from BufferBoundsTest (62 ms total)
+
+[----------] 5 tests from BufferStuffingDetectorTest
+[ RUN      ] BufferStuffingDetectorTest.PendingTelemetryRejection
+[       OK ] BufferStuffingDetectorTest.PendingTelemetryRejection (0 ms)
+[ RUN      ] BufferStuffingDetectorTest.HealthyPacingNoStuffing
+[       OK ] BufferStuffingDetectorTest.HealthyPacingNoStuffing (0 ms)
+[ RUN      ] BufferStuffingDetectorTest.SlightlyDelayedNoStuffing
+[       OK ] BufferStuffingDetectorTest.SlightlyDelayedNoStuffing (0 ms)
+[ RUN      ] BufferStuffingDetectorTest.TriggersSkipOnHighLatency
+[       OK ] BufferStuffingDetectorTest.TriggersSkipOnHighLatency (0 ms)
+[ RUN      ] BufferStuffingDetectorTest.IgnoresPriorFrames
+[       OK ] BufferStuffingDetectorTest.IgnoresPriorFrames (0 ms)
+[----------] 5 tests from BufferStuffingDetectorTest (0 ms total)
+
+[----------] 8 tests from CircularQueue
+[ RUN      ] CircularQueue.Empty
+[       OK ] CircularQueue.Empty (0 ms)
+[ RUN      ] CircularQueue.PushFront
+[       OK ] CircularQueue.PushFront (0 ms)
+[ RUN      ] CircularQueue.EmplaceFront
+[       OK ] CircularQueue.EmplaceFront (0 ms)
+[ RUN      ] CircularQueue.PopBack
+[       OK ] CircularQueue.PopBack (0 ms)
+[ RUN      ] CircularQueue.PushPop
+[       OK ] CircularQueue.PushPop (0 ms)
+[ RUN      ] CircularQueue.ObjectLifecycle
+[       OK ] CircularQueue.ObjectLifecycle (0 ms)
+[ RUN      ] CircularQueue.PopBackDestroysCorrectObject
+[       OK ] CircularQueue.PopBackDestroysCorrectObject (0 ms)
+[ RUN      ] CircularQueue.PointerStability
+[       OK ] CircularQueue.PointerStability (0 ms)
+[----------] 8 tests from CircularQueue (0 ms total)
+
+[----------] 9 tests from CompactTest
+[ RUN      ] CompactTest.EmptyRange
+[       OK ] CompactTest.EmptyRange (0 ms)
+[ RUN      ] CompactTest.NoRuns
+[       OK ] CompactTest.NoRuns (0 ms)
+[ RUN      ] CompactTest.SingleRun
+[       OK ] CompactTest.SingleRun (0 ms)
+[ RUN      ] CompactTest.MultipleRuns
+[       OK ] CompactTest.MultipleRuns (0 ms)
+[ RUN      ] CompactTest.FullRun
+[       OK ] CompactTest.FullRun (0 ms)
+[ RUN      ] CompactTest.Chunking
+[       OK ] CompactTest.Chunking (0 ms)
+[ RUN      ] CompactTest.NonTrivialType
+[       OK ] CompactTest.NonTrivialType (0 ms)
+[ RUN      ] CompactTest.ProcessorModification
+[       OK ] CompactTest.ProcessorModification (0 ms)
+[ RUN      ] CompactTest.IteratorStability
+[       OK ] CompactTest.IteratorStability (0 ms)
+[----------] 9 tests from CompactTest (0 ms total)
+
+[----------] 5 tests from DeformationAndViewMemoryTest
+[ RUN      ] DeformationAndViewMemoryTest.SkinnedOnlyRenderableSkipsMorphUboAndBoneWeightsTexture
+FEngine (64 bits) created at 0x5676ec6609b0 (threading is enabled)
+Backend feature level: 1
+FEngine feature level: 1
+Renderer: Commands High watermark 0 KiB (0%), 3 commands, 64 bytes/command
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 14856 bytes
+[       OK ] DeformationAndViewMemoryTest.SkinnedOnlyRenderableSkipsMorphUboAndBoneWeightsTexture (41 ms)
+[ RUN      ] DeformationAndViewMemoryTest.SkinnedRenderableWithMoreThanFourWeightsAllocatesWeightsTextureOnly
+FEngine (64 bits) created at 0x5676ec6609b0 (threading is enabled)
+Backend feature level: 1
+FEngine feature level: 1
+Renderer: Commands High watermark 0 KiB (0%), 3 commands, 64 bytes/command
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 14856 bytes
+[       OK ] DeformationAndViewMemoryTest.SkinnedRenderableWithMoreThanFourWeightsAllocatesWeightsTextureOnly (39 ms)
+[ RUN      ] DeformationAndViewMemoryTest.MorphOnlyRenderableSkipsBoneUboAndBoneWeightsTexture
+FEngine (64 bits) created at 0x5676ec6609b0 (threading is enabled)
+Backend feature level: 1
+FEngine feature level: 1
+Renderer: Commands High watermark 0 KiB (0%), 5 commands, 64 bytes/command
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 15164 bytes
+[       OK ] DeformationAndViewMemoryTest.MorphOnlyRenderableSkipsBoneUboAndBoneWeightsTexture (39 ms)
+[ RUN      ] DeformationAndViewMemoryTest.SkinningBufferModePreservesDisabledSkinningAndSkipsInternalUbos
+FEngine (64 bits) created at 0x5676ec6609b0 (threading is enabled)
+Backend feature level: 1
+FEngine feature level: 1
+Renderer: Commands High watermark 0 KiB (0%), 3 commands, 64 bytes/command
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 14864 bytes
+[       OK ] DeformationAndViewMemoryTest.SkinningBufferModePreservesDisabledSkinningAndSkipsInternalUbos (39 ms)
+[ RUN      ] DeformationAndViewMemoryTest.ViewLazilyAllocatesDynamicLightingUbos
+FEngine (64 bits) created at 0x5676ec6609b0 (threading is enabled)
+Backend feature level: 1
+FEngine feature level: 1
+Froxel: 64x64 / 8x8
+Froxel: 8x8x16 = 1024 (7168 lost)
+Renderer: Commands High watermark 0 KiB (0%), 3 commands, 64 bytes/command
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 14856 bytes
+[       OK ] DeformationAndViewMemoryTest.ViewLazilyAllocatesDynamicLightingUbos (43 ms)
+[----------] 5 tests from DeformationAndViewMemoryTest (202 ms total)
+
+[----------] 1 test from DeformationAndViewMemoryStandaloneTest
+[ RUN      ] DeformationAndViewMemoryStandaloneTest.FroxelBufferSizeMatchesDescriptorRangeForNon64ByteMultipleMaxUbo
+FEngine (64 bits) created at 0x5676ec6609b0 (threading is enabled)
+Backend feature level: 1
+FEngine feature level: 1
+Froxel: 128x128 / 8x8
+Froxel: 16x16x16 = 4096 (0 lost)
+Renderer: Commands High watermark 0 KiB (0%), 1 commands, 64 bytes/command
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 14568 bytes
+[       OK ] DeformationAndViewMemoryStandaloneTest.FroxelBufferSizeMatchesDescriptorRangeForNon64ByteMultipleMaxUbo (46 ms)
+[----------] 1 test from DeformationAndViewMemoryStandaloneTest (46 ms total)
+
+[----------] 5 tests from EngineAndPostProcessMemoryTest
+[ RUN      ] EngineAndPostProcessMemoryTest.ProgramShaderMoveTransfersBufferWithoutCopy
+[       OK ] EngineAndPostProcessMemoryTest.ProgramShaderMoveTransfersBufferWithoutCopy (0 ms)
+[ RUN      ] EngineAndPostProcessMemoryTest.ColorGradingLutByteSizesAnd1DLutBounds
+FEngine (64 bits) created at 0x5676ec6609b0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1136 bytes
+[       OK ] EngineAndPostProcessMemoryTest.ColorGradingLutByteSizesAnd1DLutBounds (124 ms)
+[ RUN      ] EngineAndPostProcessMemoryTest.DefaultColorGradingIsLazyWhenNoBuilderSupplied
+FEngine (64 bits) created at 0x5676ec6609b0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Renderer: Commands High watermark 0 KiB (0%), 1 commands, 64 bytes/command
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 14568 bytes
+[       OK ] EngineAndPostProcessMemoryTest.DefaultColorGradingIsLazyWhenNoBuilderSupplied (51 ms)
+[ RUN      ] EngineAndPostProcessMemoryTest.UserSuppliedColorGradingBuilderBuildsSynchronouslyDuringInit
+FEngine (64 bits) created at 0x5676ec6609b0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 7448 bytes
+[       OK ] EngineAndPostProcessMemoryTest.UserSuppliedColorGradingBuilderBuildsSynchronouslyDuringInit (13 ms)
+[ RUN      ] EngineAndPostProcessMemoryTest.PostProcessResourcesAreLazyAndLeakFree
+FEngine (64 bits) created at 0x5676ec6609b0 (threading is enabled)
+Backend feature level: 1
+FEngine feature level: 1
+Sampler descriptor 5 of SsrPassDescriptorSet is not set. Please report this issue.
+Sampler descriptor 10 of SsrPassDescriptorSet is not set. Please report this issue.
+Renderer: Commands High watermark 0 KiB (0%), 1 commands, 64 bytes/command
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 22888 bytes
+[       OK ] EngineAndPostProcessMemoryTest.PostProcessResourcesAreLazyAndLeakFree (44 ms)
+[----------] 5 tests from EngineAndPostProcessMemoryTest (234 ms total)
+
+[----------] 2 tests from EngineShutdownTest
+[ RUN      ] EngineShutdownTest.DrainsUserCallbacksScheduledWhileTheQueueIsBeingDispatched
+FEngine (64 bits) created at 0x5676ec675dd0 (threading is enabled)
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1100 bytes
+[       OK ] EngineShutdownTest.DrainsUserCallbacksScheduledWhileTheQueueIsBeingDispatched (2 ms)
+[ RUN      ] EngineShutdownTest.ReturnsNullEngineWhenVulkanPhysicalDeviceSelectionFails
+Failed to select Vulkan physical device.
+FEngine (64 bits) created at 0x5676ec675dd0 (threading is enabled)
+FEngine::mHeapAllocator arena: High watermark 0 bytes
+[       OK ] EngineShutdownTest.ReturnsNullEngineWhenVulkanPhysicalDeviceSelectionFails (169 ms)
+[----------] 2 tests from EngineShutdownTest (172 ms total)
+
+[----------] 7 tests from FenceManagerTest
+[ RUN      ] FenceManagerTest.TrackFrame
+[       OK ] FenceManagerTest.TrackFrame (0 ms)
+[ RUN      ] FenceManagerTest.ReclaimWithNoFences
+[       OK ] FenceManagerTest.ReclaimWithNoFences (0 ms)
+[ RUN      ] FenceManagerTest.ReclaimWhenFenceNotSignaled
+[       OK ] FenceManagerTest.ReclaimWhenFenceNotSignaled (0 ms)
+[ RUN      ] FenceManagerTest.ReclaimWhenFenceSignaled
+[       OK ] FenceManagerTest.ReclaimWhenFenceSignaled (0 ms)
+[ RUN      ] FenceManagerTest.ReclaimMultipleFencesPartial
+[       OK ] FenceManagerTest.ReclaimMultipleFencesPartial (0 ms)
+[ RUN      ] FenceManagerTest.ErrorDoesNotCompleteFrame
+[       OK ] FenceManagerTest.ErrorDoesNotCompleteFrame (0 ms)
+[ RUN      ] FenceManagerTest.Reset
+[       OK ] FenceManagerTest.Reset (0 ms)
+[----------] 7 tests from FenceManagerTest (0 ms total)
+
+[----------] 45 tests from FramePacerTest
+[ RUN      ] FramePacerTest.DefaultConfiguration
+FEngine (64 bits) created at 0x5676ec675dd0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1196 bytes
+[       OK ] FramePacerTest.DefaultConfiguration (2 ms)
+[ RUN      ] FramePacerTest.TargetFrameRatePacing
+FEngine (64 bits) created at 0x5676ec675dd0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1196 bytes
+[       OK ] FramePacerTest.TargetFrameRatePacing (2 ms)
+[ RUN      ] FramePacerTest.TimelineMatching
+FEngine (64 bits) created at 0x5676ec675dd0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Renderer: Commands High watermark 0 KiB (0%), 0 commands, 64 bytes/command
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 3724 bytes
+[       OK ] FramePacerTest.TimelineMatching (2 ms)
+[ RUN      ] FramePacerTest.TimelineMatching_FilterOutPastDeadlines
+FEngine (64 bits) created at 0x5676ec675dd0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1196 bytes
+[       OK ] FramePacerTest.TimelineMatching_FilterOutPastDeadlines (2 ms)
+[ RUN      ] FramePacerTest.DynamicDisplayRefreshRateChange
+FEngine (64 bits) created at 0x5676ec675dd0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1196 bytes
+[       OK ] FramePacerTest.DynamicDisplayRefreshRateChange (2 ms)
+[ RUN      ] FramePacerTest.CustomLatencyFrames
+FEngine (64 bits) created at 0x5676ec675dd0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1196 bytes
+[       OK ] FramePacerTest.CustomLatencyFrames (2 ms)
+[ RUN      ] FramePacerTest.ComplexHardwareCombinations
+FEngine (64 bits) created at 0x5676ec675dd0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1196 bytes
+[       OK ] FramePacerTest.ComplexHardwareCombinations (2 ms)
+[ RUN      ] FramePacerTest.AnomalyRejectionRecovery
+FEngine (64 bits) created at 0x5676ec675dd0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1196 bytes
+[       OK ] FramePacerTest.AnomalyRejectionRecovery (2 ms)
+[ RUN      ] FramePacerTest.RuntimeMidFlightReconfiguration
+FEngine (64 bits) created at 0x5676ec675dd0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1196 bytes
+[       OK ] FramePacerTest.RuntimeMidFlightReconfiguration (2 ms)
+[ RUN      ] FramePacerTest.NonIntegerRatioPacing
+FEngine (64 bits) created at 0x5676ec675dd0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1196 bytes
+[       OK ] FramePacerTest.NonIntegerRatioPacing (2 ms)
+[ RUN      ] FramePacerTest.FuzzyCadenceSynchronization
+FEngine (64 bits) created at 0x5676ec675dd0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1196 bytes
+[       OK ] FramePacerTest.FuzzyCadenceSynchronization (3 ms)
+[ RUN      ] FramePacerTest.HardwareCapabilityCapping
+FEngine (64 bits) created at 0x5676ec675dd0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1196 bytes
+[       OK ] FramePacerTest.HardwareCapabilityCapping (2 ms)
+[ RUN      ] FramePacerTest.AsynchronousDisplayModeSwitch
+FEngine (64 bits) created at 0x5676ec675dd0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1196 bytes
+[       OK ] FramePacerTest.AsynchronousDisplayModeSwitch (2 ms)
+[ RUN      ] FramePacerTest.GenericPlatformNoTimelines
+FEngine (64 bits) created at 0x5676ec675dd0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1196 bytes
+[       OK ] FramePacerTest.GenericPlatformNoTimelines (2 ms)
+[ RUN      ] FramePacerTest.VsyncTelemetryJitterResilience
+FEngine (64 bits) created at 0x5676ec675dd0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1196 bytes
+[       OK ] FramePacerTest.VsyncTelemetryJitterResilience (2 ms)
+[ RUN      ] FramePacerTest.VariableRefreshRateContinuousSweep
+FEngine (64 bits) created at 0x5676ec675dd0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1196 bytes
+[       OK ] FramePacerTest.VariableRefreshRateContinuousSweep (2 ms)
+[ RUN      ] FramePacerTest.NonMonotonicBackwardsTimeJump
+FEngine (64 bits) created at 0x5676ec675dd0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1196 bytes
+[       OK ] FramePacerTest.NonMonotonicBackwardsTimeJump (2 ms)
+[ RUN      ] FramePacerTest.RapidThermalThrottlingStressTest
+FEngine (64 bits) created at 0x5676ec675dd0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1196 bytes
+[       OK ] FramePacerTest.RapidThermalThrottlingStressTest (2 ms)
+[ RUN      ] FramePacerTest.ExtremeCloudGamingPipelineDepth
+FEngine (64 bits) created at 0x5676ec675dd0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1196 bytes
+[       OK ] FramePacerTest.ExtremeCloudGamingPipelineDepth (2 ms)
+[ RUN      ] FramePacerTest.UltraLowFrameRateAnomalyRejection
+FEngine (64 bits) created at 0x5676ec675dd0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1196 bytes
+[       OK ] FramePacerTest.UltraLowFrameRateAnomalyRejection (2 ms)
+[ RUN      ] FramePacerTest.GpuBoundSteadyState120Hz
+FEngine (64 bits) created at 0x5676ec675dd0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1196 bytes
+[       OK ] FramePacerTest.GpuBoundSteadyState120Hz (2 ms)
+[ RUN      ] FramePacerTest.GpuBoundSteadyState60Hz
+FEngine (64 bits) created at 0x5676ec675dd0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1196 bytes
+[       OK ] FramePacerTest.GpuBoundSteadyState60Hz (2 ms)
+[ RUN      ] FramePacerTest.OpenLoopPhaseDriftPrevention
+FEngine (64 bits) created at 0x5676ec675dd0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1196 bytes
+[       OK ] FramePacerTest.OpenLoopPhaseDriftPrevention (2 ms)
+[ RUN      ] FramePacerTest.FramePipelineEstimatorModel
+FEngine (64 bits) created at 0x5676ec675dd0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1100 bytes
+[       OK ] FramePacerTest.FramePipelineEstimatorModel (2 ms)
+[ RUN      ] FramePacerTest.FramePipelineEstimator_EmptyHistory
+FEngine (64 bits) created at 0x5676ec675dd0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1100 bytes
+[       OK ] FramePacerTest.FramePipelineEstimator_EmptyHistory (2 ms)
+[ RUN      ] FramePacerTest.FramePipelineEstimator_GapsInHistory
+FEngine (64 bits) created at 0x5676ec675dd0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1100 bytes
+[       OK ] FramePacerTest.FramePipelineEstimator_GapsInHistory (2 ms)
+[ RUN      ] FramePacerTest.FramePipelineEstimator_NoGpuTimings
+FEngine (64 bits) created at 0x5676ec675dd0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1100 bytes
+[       OK ] FramePacerTest.FramePipelineEstimator_NoGpuTimings (2 ms)
+[ RUN      ] FramePacerTest.FramePipelineEstimator_Percentiles
+FEngine (64 bits) created at 0x5676ec675dd0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1100 bytes
+[       OK ] FramePacerTest.FramePipelineEstimator_Percentiles (2 ms)
+[ RUN      ] FramePacerTest.FramePipelineEstimator_SafeDelay
+FEngine (64 bits) created at 0x5676ec675dd0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1100 bytes
+[       OK ] FramePacerTest.FramePipelineEstimator_SafeDelay (2 ms)
+[ RUN      ] FramePacerTest.FramePipelineEstimator_CompositionDeadline
+FEngine (64 bits) created at 0x5676ec675dd0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1100 bytes
+[       OK ] FramePacerTest.FramePipelineEstimator_CompositionDeadline (2 ms)
+[ RUN      ] FramePacerTest.BufferStuffingDetectorComprehensive
+FEngine (64 bits) created at 0x5676ec675dd0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1100 bytes
+[       OK ] FramePacerTest.BufferStuffingDetectorComprehensive (2 ms)
+[ RUN      ] FramePacerTest.BufferStuffingDetectorStaleHistoryRecovery
+FEngine (64 bits) created at 0x5676ec675dd0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1100 bytes
+[       OK ] FramePacerTest.BufferStuffingDetectorStaleHistoryRecovery (2 ms)
+[ RUN      ] FramePacerTest.BufferStuffingDetector_HealthyNewestStuffedOlder
+FEngine (64 bits) created at 0x5676ec675dd0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1100 bytes
+[       OK ] FramePacerTest.BufferStuffingDetector_HealthyNewestStuffedOlder (2 ms)
+[ RUN      ] FramePacerTest.MonotonicPresentationGuard
+FEngine (64 bits) created at 0x5676ec675dd0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1196 bytes
+[       OK ] FramePacerTest.MonotonicPresentationGuard (2 ms)
+[ RUN      ] FramePacerTest.BufferStuffingAbsorbsSmallDelay
+FEngine (64 bits) created at 0x5676ec675dd0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1196 bytes
+[       OK ] FramePacerTest.BufferStuffingAbsorbsSmallDelay (2 ms)
+[ RUN      ] FramePacerTest.BufferUnderflowForcesLatencyReset
+FEngine (64 bits) created at 0x5676ec675dd0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1196 bytes
+[       OK ] FramePacerTest.BufferUnderflowForcesLatencyReset (2 ms)
+[ RUN      ] FramePacerTest.LatencyConfigChangeForcesReset
+FEngine (64 bits) created at 0x5676ec675dd0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1196 bytes
+[       OK ] FramePacerTest.LatencyConfigChangeForcesReset (2 ms)
+[ RUN      ] FramePacerTest.HardwarePeriodChangeIsAbsorbed
+FEngine (64 bits) created at 0x5676ec675dd0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1196 bytes
+[       OK ] FramePacerTest.HardwarePeriodChangeIsAbsorbed (2 ms)
+[ RUN      ] FramePacerTest.InexactFramerateDisablesBufferStuffing
+FEngine (64 bits) created at 0x5676ec675dd0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1196 bytes
+[       OK ] FramePacerTest.InexactFramerateDisablesBufferStuffing (2 ms)
+[ RUN      ] FramePacerTest.TimeBasedLatencyVsyncRounding
+FEngine (64 bits) created at 0x5676ec675dd0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1196 bytes
+[       OK ] FramePacerTest.TimeBasedLatencyVsyncRounding (2 ms)
+[ RUN      ] FramePacerTest.PhaseDriftWithTimelineMatching
+FEngine (64 bits) created at 0x5676ec675dd0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1196 bytes
+[       OK ] FramePacerTest.PhaseDriftWithTimelineMatching (4 ms)
+[ RUN      ] FramePacerTest.FlowControlPacingStatus
+FEngine (64 bits) created at 0x5676ec675dd0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Renderer: Commands High watermark 0 KiB (0%), 0 commands, 64 bytes/command
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 3724 bytes
+[       OK ] FramePacerTest.FlowControlPacingStatus (2 ms)
+[ RUN      ] FramePacerTest.FlowControlStuffQueue
+FEngine (64 bits) created at 0x5676ec6609b0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Renderer: Commands High watermark 0 KiB (0%), 0 commands, 64 bytes/command
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 3724 bytes
+[       OK ] FramePacerTest.FlowControlStuffQueue (2 ms)
+[ RUN      ] FramePacerTest.FlowControlRefuseOverstuffing
+FEngine (64 bits) created at 0x5676ec6609b0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1196 bytes
+[       OK ] FramePacerTest.FlowControlRefuseOverstuffing (2 ms)
+[ RUN      ] FramePacerTest.SkippedVsyncCallbackInstantRecovery
+FEngine (64 bits) created at 0x5676ec6609b0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1196 bytes
+[       OK ] FramePacerTest.SkippedVsyncCallbackInstantRecovery (2 ms)
+[----------] 45 tests from FramePacerTest (114 ms total)
+
+[----------] 1 test from DescriptorSetLayoutDescriptorTest
+[ RUN      ] DescriptorSetLayoutDescriptorTest.EqualityChecksAllFields
+[       OK ] DescriptorSetLayoutDescriptorTest.EqualityChecksAllFields (0 ms)
+[----------] 1 test from DescriptorSetLayoutDescriptorTest (0 ms total)
+
+[----------] 2 tests from HwDescriptorSetLayoutFactoryTest
+[ RUN      ] HwDescriptorSetLayoutFactoryTest.DistinctBindingsAreNotAliased
+FEngine (64 bits) created at 0x5676ec6609b0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1124 bytes
+[       OK ] HwDescriptorSetLayoutFactoryTest.DistinctBindingsAreNotAliased (2 ms)
+[ RUN      ] HwDescriptorSetLayoutFactoryTest.HashCollisionWithDifferentBindingsDoesNotAlias
+FEngine (64 bits) created at 0x5676ec6609b0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1124 bytes
+[       OK ] HwDescriptorSetLayoutFactoryTest.HashCollisionWithDifferentBindingsDoesNotAlias (2 ms)
+[----------] 2 tests from HwDescriptorSetLayoutFactoryTest (5 ms total)
+
+[----------] 5 tests from ProgramSlotMap
+[ RUN      ] ProgramSlotMap.EveryProgramHasItsOwnSlot
+[       OK ] ProgramSlotMap.EveryProgramHasItsOwnSlot (0 ms)
+[ RUN      ] ProgramSlotMap.EveryRequestableProgramHasASlot
+[       OK ] ProgramSlotMap.EveryRequestableProgramHasASlot (0 ms)
+[ RUN      ] ProgramSlotMap.HasTheExpectedSize
+[       OK ] ProgramSlotMap.HasTheExpectedSize (0 ms)
+[ RUN      ] ProgramSlotMap.DepthIgnoresSpecialization
+[       OK ] ProgramSlotMap.DepthIgnoresSpecialization (0 ms)
+[ RUN      ] ProgramSlotMap.HasNoSlotForProgramsTheMaterialCantHave
+[       OK ] ProgramSlotMap.HasNoSlotForProgramsTheMaterialCantHave (0 ms)
+[----------] 5 tests from ProgramSlotMap (0 ms total)
+
+[----------] 3 tests from MaterialDomainValidation
+[ RUN      ] MaterialDomainValidation.RejectsInvalidAndMissingDomain
+Material package is missing its material domain.
+Invalid material domain: 255
+FEngine (64 bits) created at 0x5676ec6609b0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1100 bytes
+[       OK ] MaterialDomainValidation.RejectsInvalidAndMissingDomain (3 ms)
+[ RUN      ] MaterialDomainValidation.UserVariantFilterIsInertForPostProcessMaterials
+FEngine (64 bits) created at 0x5676ec6609b0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1316 bytes
+[       OK ] MaterialDomainValidation.UserVariantFilterIsInertForPostProcessMaterials (81 ms)
+[ RUN      ] MaterialDomainValidation.FeatureLevel0IncludesBothPostProcessVariants
+FEngine (64 bits) created at 0x5676ec6609b0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1100 bytes
+[       OK ] MaterialDomainValidation.FeatureLevel0IncludesBothPostProcessVariants (120 ms)
+[----------] 3 tests from MaterialDomainValidation (205 ms total)
+
+[----------] 8 tests from RenderPassAutoInstancingTest
+[ RUN      ] RenderPassAutoInstancingTest.SparseAutoInstancingInLargePass
+FEngine (64 bits) created at 0x5676ec6609b0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 147572 bytes
+[       OK ] RenderPassAutoInstancingTest.SparseAutoInstancingInLargePass (10 ms)
+[ RUN      ] RenderPassAutoInstancingTest.ExactMaxInstancesBatch
+FEngine (64 bits) created at 0x5676ec6609b0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 4212 bytes
+[       OK ] RenderPassAutoInstancingTest.ExactMaxInstancesBatch (4 ms)
+[ RUN      ] RenderPassAutoInstancingTest.MultiChunkAutoInstancingAndDynamicOffsets
+FEngine (64 bits) created at 0x5676ec6609b0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 4212 bytes
+[       OK ] RenderPassAutoInstancingTest.MultiChunkAutoInstancingAndDynamicOffsets (4 ms)
+[ RUN      ] RenderPassAutoInstancingTest.NoAutoInstancingZeroAllocations
+FEngine (64 bits) created at 0x5676ec6609b0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 8412 bytes
+[       OK ] RenderPassAutoInstancingTest.NoAutoInstancingZeroAllocations (4 ms)
+[ RUN      ] RenderPassAutoInstancingTest.UnfinalizedRenderPassIssuesNoDriverCommands
+FEngine (64 bits) created at 0x5676ec6609b0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 4212 bytes
+[       OK ] RenderPassAutoInstancingTest.UnfinalizedRenderPassIssuesNoDriverCommands (4 ms)
+[ RUN      ] RenderPassAutoInstancingTest.SameProgramIsMergedInColorPass
+FEngine (64 bits) created at 0x5676ec6609b0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 4212 bytes
+[       OK ] RenderPassAutoInstancingTest.SameProgramIsMergedInColorPass (4 ms)
+[ RUN      ] RenderPassAutoInstancingTest.DifferentShadowReceiverStatesAreNotMerged
+FEngine (64 bits) created at 0x5676ec6609b0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 4212 bytes
+[       OK ] RenderPassAutoInstancingTest.DifferentShadowReceiverStatesAreNotMerged (4 ms)
+[ RUN      ] RenderPassAutoInstancingTest.DifferentFogStatesAreNotMerged
+FEngine (64 bits) created at 0x5676ec6609b0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 4212 bytes
+[       OK ] RenderPassAutoInstancingTest.DifferentFogStatesAreNotMerged (4 ms)
+[----------] 8 tests from RenderPassAutoInstancingTest (40 ms total)
+
+[----------] 8 tests from TextureCacheTest
+[ RUN      ] TextureCacheTest.KeepPolicyPreservesAllEntriesWithoutAdvancingAge
+[       OK ] TextureCacheTest.KeepPolicyPreservesAllEntriesWithoutAdvancingAge (0 ms)
+[ RUN      ] TextureCacheTest.AgedOutRateLimitedEviction
+[       OK ] TextureCacheTest.AgedOutRateLimitedEviction (0 ms)
+[ RUN      ] TextureCacheTest.UniqueAgeLimitRetainsThreeBuckets
+[       OK ] TextureCacheTest.UniqueAgeLimitRetainsThreeBuckets (0 ms)
+[ RUN      ] TextureCacheTest.IdleAgePolicyEvictsEvenLastRenderedFrame
+[       OK ] TextureCacheTest.IdleAgePolicyEvictsEvenLastRenderedFrame (0 ms)
+[ RUN      ] TextureCacheTest.EvictAllPurgesEveryEntryImmediately
+[       OK ] TextureCacheTest.EvictAllPurgesEveryEntryImmediately (0 ms)
+[ RUN      ] TextureCacheTest.AgedOutHardLimitPurgesBurstOfAbandonedTextures
+[       OK ] TextureCacheTest.AgedOutHardLimitPurgesBurstOfAbandonedTextures (0 ms)
+[ RUN      ] TextureCacheTest.HardLimitRespectsConfiguredMaxAge
+[       OK ] TextureCacheTest.HardLimitRespectsConfiguredMaxAge (0 ms)
+[ RUN      ] TextureCacheTest.HardEvictionDoesNotConsumeSoftEvictionBudget
+[       OK ] TextureCacheTest.HardEvictionDoesNotConsumeSoftEvictionBudget (0 ms)
+[----------] 8 tests from TextureCacheTest (0 ms total)
+
+[----------] 24 tests from UboManagerTest
+[ RUN      ] UboManagerTest.InitialState
+FEngine (64 bits) created at 0x5676ec6609b0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1316 bytes
+[       OK ] UboManagerTest.InitialState (3 ms)
+[ RUN      ] UboManagerTest.BeginFrameWithoutReallocate
+FEngine (64 bits) created at 0x5676ec712c40 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1596 bytes
+[       OK ] UboManagerTest.BeginFrameWithoutReallocate (3 ms)
+[ RUN      ] UboManagerTest.BeginFrameWithReallocate
+FEngine (64 bits) created at 0x5676ec712c40 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 6076 bytes
+[       OK ] UboManagerTest.BeginFrameWithReallocate (3 ms)
+[ RUN      ] UboManagerTest.ManagingPendingInstanceTwiceAsserts
+FEngine (64 bits) created at 0x5676ec712c40 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+
+[WARNING] /home/dev/feedback/uid74597/third_party/libgtest/tnt/../googletest/src/gtest-death-test.cc:1104:: Death tests use fork(), which is unsafe particularly in a threaded context. For this test, Google Test detected 17 threads. See https://github.com/google/googletest/blob/main/docs/advanced.md#death-tests-and-threads for more explanation and suggested solutions, especially if this is the last message you see before your test times out.
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1596 bytes
+[       OK ] UboManagerTest.ManagingPendingInstanceTwiceAsserts (9 ms)
+[ RUN      ] UboManagerTest.ManagingManagedInstanceAgainAsserts
+FEngine (64 bits) created at 0x5676ec712c40 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+
+[WARNING] /home/dev/feedback/uid74597/third_party/libgtest/tnt/../googletest/src/gtest-death-test.cc:1104:: Death tests use fork(), which is unsafe particularly in a threaded context. For this test, Google Test detected 17 threads. See https://github.com/google/googletest/blob/main/docs/advanced.md#death-tests-and-threads for more explanation and suggested solutions, especially if this is the last message you see before your test times out.
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1596 bytes
+[       OK ] UboManagerTest.ManagingManagedInstanceAgainAsserts (7 ms)
+[ RUN      ] UboManagerTest.ManageAndUnmanageBeforeBeginFrame
+FEngine (64 bits) created at 0x5676ec712c40 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1596 bytes
+[       OK ] UboManagerTest.ManageAndUnmanageBeforeBeginFrame (3 ms)
+[ RUN      ] UboManagerTest.UnmanageUnmanaged
+FEngine (64 bits) created at 0x5676ec712c40 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1596 bytes
+[       OK ] UboManagerTest.UnmanageUnmanaged (3 ms)
+[ RUN      ] UboManagerTest.StableInstancesNeedNoPerAllocationFenceTracking
+FEngine (64 bits) created at 0x5676ec712c40 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/dev/feedback/uid74597/filament/test/test_UboManager.cpp:296:
+    Function call: getFenceStatus(4-byte object <03-00 00-00>)
+          Returns: 1-byte object <01>
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by blindly adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/dev/feedback/uid74597/filament/test/test_UboManager.cpp:296:
+    Function call: getFenceStatus(4-byte object <05-00 00-00>)
+          Returns: 1-byte object <01>
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by blindly adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/dev/feedback/uid74597/filament/test/test_UboManager.cpp:296:
+    Function call: getFenceStatus(4-byte object <03-00 00-00>)
+          Returns: 1-byte object <01>
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by blindly adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/dev/feedback/uid74597/filament/test/test_UboManager.cpp:296:
+    Function call: getFenceStatus(4-byte object <07-00 00-00>)
+          Returns: 1-byte object <01>
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by blindly adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/dev/feedback/uid74597/filament/test/test_UboManager.cpp:296:
+    Function call: getFenceStatus(4-byte object <05-00 00-00>)
+          Returns: 1-byte object <01>
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by blindly adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/dev/feedback/uid74597/filament/test/test_UboManager.cpp:296:
+    Function call: getFenceStatus(4-byte object <03-00 00-00>)
+          Returns: 1-byte object <01>
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by blindly adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 2716 bytes
+[       OK ] UboManagerTest.StableInstancesNeedNoPerAllocationFenceTracking (2 ms)
+[ RUN      ] UboManagerTest.FrameWithoutUboSlotsInUseCreatesNoFence
+FEngine (64 bits) created at 0x5676ec712c40 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1596 bytes
+[       OK ] UboManagerTest.FrameWithoutUboSlotsInUseCreatesNoFence (2 ms)
+[ RUN      ] UboManagerTest.DestroyDuringFrameWaitsForCurrentFence
+FEngine (64 bits) created at 0x5676ec712c40 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 2156 bytes
+[       OK ] UboManagerTest.DestroyDuringFrameWaitsForCurrentFence (2 ms)
+[ RUN      ] UboManagerTest.DestroyAfterFenceSignaledRetiresImmediately
+FEngine (64 bits) created at 0x5676ec712c40 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1876 bytes
+[       OK ] UboManagerTest.DestroyAfterFenceSignaledRetiresImmediately (2 ms)
+[ RUN      ] UboManagerTest.RetirementWaitsForLastFrameUsingAllocation
+FEngine (64 bits) created at 0x5676ec712c40 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 2156 bytes
+[       OK ] UboManagerTest.RetirementWaitsForLastFrameUsingAllocation (3 ms)
+[ RUN      ] UboManagerTest.PartialFenceCompletionReclaimsOnlyCoveredOrphans
+FEngine (64 bits) created at 0x5676ec712c40 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/dev/feedback/uid74597/filament/test/test_UboManager.cpp:456:
+    Function call: getFenceStatus(4-byte object <03-00 00-00>)
+          Returns: 1-byte object <01>
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by blindly adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/dev/feedback/uid74597/filament/test/test_UboManager.cpp:456:
+    Function call: getFenceStatus(4-byte object <05-00 00-00>)
+          Returns: 1-byte object <01>
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by blindly adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/dev/feedback/uid74597/filament/test/test_UboManager.cpp:456:
+    Function call: getFenceStatus(4-byte object <03-00 00-00>)
+          Returns: 1-byte object <01>
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by blindly adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 2156 bytes
+[       OK ] UboManagerTest.PartialFenceCompletionReclaimsOnlyCoveredOrphans (3 ms)
+[ RUN      ] UboManagerTest.CompletedFrameAllowsDirtyInstanceToUpdateInPlace
+FEngine (64 bits) created at 0x5676ec712c40 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1596 bytes
+[       OK ] UboManagerTest.CompletedFrameAllowsDirtyInstanceToUpdateInPlace (2 ms)
+[ RUN      ] UboManagerTest.NewInstanceIsNotOrphanedByOlderFrames
+FEngine (64 bits) created at 0x5676ec712c40 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1876 bytes
+[       OK ] UboManagerTest.NewInstanceIsNotOrphanedByOlderFrames (2 ms)
+[ RUN      ] UboManagerTest.UpdateSlot
+FEngine (64 bits) created at 0x5676ec712c40 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1596 bytes
+[       OK ] UboManagerTest.UpdateSlot (2 ms)
+[ RUN      ] UboManagerTest.ReallocationDiscardsPendingRetirements
+FEngine (64 bits) created at 0x5676ec712c40 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 6636 bytes
+[       OK ] UboManagerTest.ReallocationDiscardsPendingRetirements (2 ms)
+[ RUN      ] UboManagerTest.OrphanThatDoesNotFitTriggersReallocation
+FEngine (64 bits) created at 0x5676ec712c40 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 3836 bytes
+[       OK ] UboManagerTest.OrphanThatDoesNotFitTriggersReallocation (3 ms)
+[ RUN      ] UboManagerTest.ReallocationSizeGrowsByMultiplier
+FEngine (64 bits) created at 0x5676ec712c40 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 4116 bytes
+[       OK ] UboManagerTest.ReallocationSizeGrowsByMultiplier (3 ms)
+[ RUN      ] UboManagerTest.RetiredAllocationsStaySortedBySerial
+FEngine (64 bits) created at 0x5676ec712c40 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/dev/feedback/uid74597/filament/test/test_UboManager.cpp:673:
+    Function call: getFenceStatus(4-byte object <03-00 00-00>)
+          Returns: 1-byte object <01>
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by blindly adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/dev/feedback/uid74597/filament/test/test_UboManager.cpp:673:
+    Function call: getFenceStatus(4-byte object <05-00 00-00>)
+          Returns: 1-byte object <01>
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by blindly adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/dev/feedback/uid74597/filament/test/test_UboManager.cpp:673:
+    Function call: getFenceStatus(4-byte object <03-00 00-00>)
+          Returns: 1-byte object <01>
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by blindly adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/dev/feedback/uid74597/filament/test/test_UboManager.cpp:673:
+    Function call: getFenceStatus(4-byte object <07-00 00-00>)
+          Returns: 1-byte object <01>
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by blindly adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/dev/feedback/uid74597/filament/test/test_UboManager.cpp:673:
+    Function call: getFenceStatus(4-byte object <05-00 00-00>)
+          Returns: 1-byte object <01>
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by blindly adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/dev/feedback/uid74597/filament/test/test_UboManager.cpp:673:
+    Function call: getFenceStatus(4-byte object <03-00 00-00>)
+          Returns: 1-byte object <01>
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by blindly adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/dev/feedback/uid74597/filament/test/test_UboManager.cpp:673:
+    Function call: getFenceStatus(4-byte object <09-00 00-00>)
+          Returns: 1-byte object <01>
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by blindly adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/dev/feedback/uid74597/filament/test/test_UboManager.cpp:673:
+    Function call: getFenceStatus(4-byte object <07-00 00-00>)
+          Returns: 1-byte object <01>
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by blindly adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/dev/feedback/uid74597/filament/test/test_UboManager.cpp:673:
+    Function call: getFenceStatus(4-byte object <05-00 00-00>)
+          Returns: 1-byte object <01>
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by blindly adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/dev/feedback/uid74597/filament/test/test_UboManager.cpp:673:
+    Function call: getFenceStatus(4-byte object <03-00 00-00>)
+          Returns: 1-byte object <01>
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by blindly adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/dev/feedback/uid74597/filament/test/test_UboManager.cpp:673:
+    Function call: getFenceStatus(4-byte object <0C-00 00-00>)
+          Returns: 1-byte object <01>
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by blindly adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/dev/feedback/uid74597/filament/test/test_UboManager.cpp:673:
+    Function call: getFenceStatus(4-byte object <0E-00 00-00>)
+          Returns: 1-byte object <01>
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by blindly adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+
+GMOCK WARNING:
+Uninteresting mock function call - taking default action specified at:
+/home/dev/feedback/uid74597/filament/test/test_UboManager.cpp:673:
+    Function call: getFenceStatus(4-byte object <0C-00 00-00>)
+          Returns: 1-byte object <01>
+NOTE: You can safely ignore the above warning unless this call should not happen.  Do not suppress it by blindly adding an EXPECT_CALL() if you don't mean to enforce the call.  See https://github.com/google/googletest/blob/main/docs/gmock_cook_book.md#knowing-when-to-expect-useoncall for details.
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 4956 bytes
+[       OK ] UboManagerTest.RetiredAllocationsStaySortedBySerial (2 ms)
+[ RUN      ] UboManagerTest.OutOfOrderRetirementAsserts
+FEngine (64 bits) created at 0x5676ec712c40 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+
+[WARNING] /home/dev/feedback/uid74597/third_party/libgtest/tnt/../googletest/src/gtest-death-test.cc:1104:: Death tests use fork(), which is unsafe particularly in a threaded context. For this test, Google Test detected 17 threads. See https://github.com/google/googletest/blob/main/docs/advanced.md#death-tests-and-threads for more explanation and suggested solutions, especially if this is the last message you see before your test times out.
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1596 bytes
+[       OK ] UboManagerTest.OutOfOrderRetirementAsserts (7 ms)
+[ RUN      ] UboManagerTest.ReallocationReservesDoubleSizeForAllDirtyExistingInstances
+FEngine (64 bits) created at 0x5676ec712c40 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 2716 bytes
+[       OK ] UboManagerTest.ReallocationReservesDoubleSizeForAllDirtyExistingInstances (3 ms)
+[ RUN      ] UboManagerTest.InitialSizeIsRoundedToSlotMultiple
+FEngine (64 bits) created at 0x5676ec712c40 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1316 bytes
+[       OK ] UboManagerTest.InitialSizeIsRoundedToSlotMultiple (2 ms)
+[ RUN      ] UboManagerTest.RequiredSizeOverflowFailsCleanly
+FEngine (64 bits) created at 0x5676ec712c40 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 2996 bytes
+[       OK ] UboManagerTest.RequiredSizeOverflowFailsCleanly (2 ms)
+[----------] 24 tests from UboManagerTest (89 ms total)
+
+[----------] 7 tests from VertexBufferTest
+[ RUN      ] VertexBufferTest.CompletedCreationBuildsRenderable
+FEngine (64 bits) created at 0x5676ec712c40 (threading is enabled)
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1376 bytes
+[       OK ] VertexBufferTest.CompletedCreationBuildsRenderable (3 ms)
+[ RUN      ] VertexBufferTest.CanceledCreationRejectedByRenderableBuilder
+FEngine (64 bits) created at 0x5676ec712c40 (threading is enabled)
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1376 bytes
+[       OK ] VertexBufferTest.CanceledCreationRejectedByRenderableBuilder (3 ms)
+[ RUN      ] VertexBufferTest.CanceledCreationRejectedBySetGeometryAt
+FEngine (64 bits) created at 0x5676ec712c40 (threading is enabled)
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1652 bytes
+[       OK ] VertexBufferTest.CanceledCreationRejectedBySetGeometryAt (5 ms)
+[ RUN      ] VertexBufferTest.InterleavedBufferSize
+FEngine (64 bits) created at 0x5676ec712c40 (threading is enabled)
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1376 bytes
+[       OK ] VertexBufferTest.InterleavedBufferSize (2 ms)
+[ RUN      ] VertexBufferTest.ConcatenatedBufferSize
+FEngine (64 bits) created at 0x5676ec712c40 (threading is enabled)
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1376 bytes
+[       OK ] VertexBufferTest.ConcatenatedBufferSize (2 ms)
+[ RUN      ] VertexBufferTest.TrailingPaddingInterleavedBufferSize
+FEngine (64 bits) created at 0x5676ec712c40 (threading is enabled)
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1376 bytes
+[       OK ] VertexBufferTest.TrailingPaddingInterleavedBufferSize (2 ms)
+[ RUN      ] VertexBufferTest.LeakedAsyncBufferOutlivesShutdownCleanup
+FEngine (64 bits) created at 0x5676ec712c40 (threading is enabled)
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+cleaning up 1 leaked <no-rtti>
+FEngine::mHeapAllocator arena: High watermark 1376 bytes
+[       OK ] VertexBufferTest.LeakedAsyncBufferOutlivesShutdownCleanup (2 ms)
+[----------] 7 tests from VertexBufferTest (22 ms total)
+
+[----------] 2 tests from FilamentExposureWithEngineTest
+[ RUN      ] FilamentExposureWithEngineTest.SetExposure
+FEngine (64 bits) created at 0x5676ec712c40 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 2332 bytes
+[       OK ] FilamentExposureWithEngineTest.SetExposure (2 ms)
+[ RUN      ] FilamentExposureWithEngineTest.ComputeEV100
+FEngine (64 bits) created at 0x5676ec712c40 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 2332 bytes
+[       OK ] FilamentExposureWithEngineTest.ComputeEV100 (2 ms)
+[----------] 2 tests from FilamentExposureWithEngineTest (5 ms total)
+
+[----------] 4 tests from FilamentExposureTest
+[ RUN      ] FilamentExposureTest.ComputeEV100FromLuminance
+[       OK ] FilamentExposureTest.ComputeEV100FromLuminance (0 ms)
+[ RUN      ] FilamentExposureTest.ComputeLuminanceFromEV100
+[       OK ] FilamentExposureTest.ComputeLuminanceFromEV100 (0 ms)
+[ RUN      ] FilamentExposureTest.ComputeEV100FromIlluminance
+[       OK ] FilamentExposureTest.ComputeEV100FromIlluminance (0 ms)
+[ RUN      ] FilamentExposureTest.ComputeIlluminanceFromEV100
+[       OK ] FilamentExposureTest.ComputeIlluminanceFromEV100 (0 ms)
+[----------] 4 tests from FilamentExposureTest (0 ms total)
+
+[----------] 3 tests from RenderingTest
+[ RUN      ] RenderingTest.ClearRed
+FEngine (64 bits) created at 0x5676ec712c40 (threading is enabled)
+FEngine resolved backend: Vulkan
+Vulkan device driver: llvmpipe Mesa 26.0.8-1ubuntu0.3 (LLVM 21.1.8)
+Selected physical device 'llvmpipe (LLVM 21.1.8, 256 bits)' from 1 physical devices. (vendor 0x10005, device 0x0, driver 0x6800008, api 1.4)
+Backend feature level: 3
+FEngine feature level: 1
+Renderer: Commands High watermark 0 KiB (0%), 3 commands, 64 bytes/command
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 14100 bytes
+[       OK ] RenderingTest.ClearRed (57 ms)
+[ RUN      ] RenderingTest.ClearGreen
+FEngine (64 bits) created at 0x5676ec712c40 (threading is enabled)
+FEngine resolved backend: Vulkan
+Vulkan device driver: llvmpipe Mesa 26.0.8-1ubuntu0.3 (LLVM 21.1.8)
+Selected physical device 'llvmpipe (LLVM 21.1.8, 256 bits)' from 1 physical devices. (vendor 0x10005, device 0x0, driver 0x6800008, api 1.4)
+Backend feature level: 3
+FEngine feature level: 1
+Renderer: Commands High watermark 0 KiB (0%), 3 commands, 64 bytes/command
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 14100 bytes
+[       OK ] RenderingTest.ClearGreen (50 ms)
+[ RUN      ] RenderingTest.VisibleRenderableCount
+FEngine (64 bits) created at 0x5676ec712c40 (threading is enabled)
+FEngine resolved backend: Vulkan
+Vulkan device driver: llvmpipe Mesa 26.0.8-1ubuntu0.3 (LLVM 21.1.8)
+Selected physical device 'llvmpipe (LLVM 21.1.8, 256 bits)' from 1 physical devices. (vendor 0x10005, device 0x0, driver 0x6800008, api 1.4)
+Backend feature level: 3
+FEngine feature level: 1
+Renderer: Commands High watermark 0 KiB (0%), 3 commands, 64 bytes/command
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 20436 bytes
+[       OK ] RenderingTest.VisibleRenderableCount (41 ms)
+[----------] 3 tests from RenderingTest (149 ms total)
+
+[----------] 3 tests from ShadowTest
+[ RUN      ] ShadowTest.DirectionalBoundsIgnoreDepthClampWhenUnsupported
+FEngine (64 bits) created at 0x5676ec712c40 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Renderer: Commands High watermark 0 KiB (0%), 3 commands, 64 bytes/command
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 330536 bytes
+[       OK ] ShadowTest.DirectionalBoundsIgnoreDepthClampWhenUnsupported (43 ms)
+[ RUN      ] ShadowTest.VsmViewWithoutShadowsRendersLitMaterial
+FEngine (64 bits) created at 0x5676ec712c40 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Renderer: Commands High watermark 0 KiB (0%), 5 commands, 64 bytes/command
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 15928 bytes
+[       OK ] ShadowTest.VsmViewWithoutShadowsRendersLitMaterial (959 ms)
+[ RUN      ] ShadowTest.PcfViewRendersLitShadowReceiver
+FEngine (64 bits) created at 0x5676ef4256c0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Renderer: Commands High watermark 0 KiB (0%), 5 commands, 64 bytes/command
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 331320 bytes
+[       OK ] ShadowTest.PcfViewRendersLitShadowReceiver (870 ms)
+[----------] 3 tests from ShadowTest (1874 ms total)
+
+[----------] 13 tests from ShadowCoverageTest
+[ RUN      ] ShadowCoverageTest.AspectAndOrientationShareCoverage
+[       OK ] ShadowCoverageTest.AspectAndOrientationShareCoverage (0 ms)
+[ RUN      ] ShadowCoverageTest.MobileAndDesktopMapSizesShareCoverage
+[       OK ] ShadowCoverageTest.MobileAndDesktopMapSizesShareCoverage (0 ms)
+[ RUN      ] ShadowCoverageTest.GrazingViewKeepsAUsableRectangle
+[       OK ] ShadowCoverageTest.GrazingViewKeepsAUsableRectangle (0 ms)
+[ RUN      ] ShadowCoverageTest.ExtremeFrustumIsClampedAndFinite
+[       OK ] ShadowCoverageTest.ExtremeFrustumIsClampedAndFinite (0 ms)
+[ RUN      ] ShadowCoverageTest.ZeroSizedShadowMapDoesNotDivideByZero
+[       OK ] ShadowCoverageTest.ZeroSizedShadowMapDoesNotDivideByZero (0 ms)
+[ RUN      ] ShadowCoverageTest.ExtremeClipDistancesAreSanitized
+[       OK ] ShadowCoverageTest.ExtremeClipDistancesAreSanitized (0 ms)
+[ RUN      ] ShadowCoverageTest.NaNMatricesDegradeObservablyAndStayFinite
+[       OK ] ShadowCoverageTest.NaNMatricesDegradeObservablyAndStayFinite (0 ms)
+[ RUN      ] ShadowCoverageTest.EmptySceneFallsBackWithoutCrash
+[       OK ] ShadowCoverageTest.EmptySceneFallsBackWithoutCrash (0 ms)
+[ RUN      ] ShadowCoverageTest.HistoryPreventsPoppingWhenCameraMoves
+[       OK ] ShadowCoverageTest.HistoryPreventsPoppingWhenCameraMoves (0 ms)
+[ RUN      ] ShadowCoverageTest.HistoryConvergesAfterShrink
+[       OK ] ShadowCoverageTest.HistoryConvergesAfterShrink (0 ms)
+[ RUN      ] ShadowCoverageTest.ConcurrentComputeAndSnapshotHaveNoRaces
+[       OK ] ShadowCoverageTest.ConcurrentComputeAndSnapshotHaveNoRaces (38 ms)
+[ RUN      ] ShadowCoverageTest.FixedStorageBudgetIsEnforced
+[       OK ] ShadowCoverageTest.FixedStorageBudgetIsEnforced (0 ms)
+[ RUN      ] ShadowCoverageTest.PerFrameCostStaysBelowShadowPassBudget
+[ShadowCoverage] per-cascade compute: best=6.050 us avg=6.375 us (absolute gate 200 us, component is called once per cascade)
+[       OK ] ShadowCoverageTest.PerFrameCostStaysBelowShadowPassBudget (14 ms)
+[----------] 13 tests from ShadowCoverageTest (54 ms total)
+
+[----------] 3 tests from BimapTest
+[ RUN      ] BimapTest.InsertAndFind
+[       OK ] BimapTest.InsertAndFind (0 ms)
+[ RUN      ] BimapTest.FindNonExistent
+[       OK ] BimapTest.FindNonExistent (0 ms)
+[ RUN      ] BimapTest.KeyLifecycleOnClear
+[       OK ] BimapTest.KeyLifecycleOnClear (0 ms)
+[----------] 3 tests from BimapTest (0 ms total)
+
+[----------] 4 tests from BimapEraseTest
+[ RUN      ] BimapEraseTest.EraseByKey
+[       OK ] BimapEraseTest.EraseByKey (0 ms)
+[ RUN      ] BimapEraseTest.EraseByKeyNonExistent
+[       OK ] BimapEraseTest.EraseByKeyNonExistent (0 ms)
+[ RUN      ] BimapEraseTest.EraseByForwardIterator
+[       OK ] BimapEraseTest.EraseByForwardIterator (0 ms)
+[ RUN      ] BimapEraseTest.EraseByBackwardIterator
+[       OK ] BimapEraseTest.EraseByBackwardIterator (0 ms)
+[----------] 4 tests from BimapEraseTest (0 ms total)
+
+[----------] 1 test from BimapEraseLifecycleTest
+[ RUN      ] BimapEraseLifecycleTest.EraseCallsKeyDestructor
+[       OK ] BimapEraseLifecycleTest.EraseCallsKeyDestructor (0 ms)
+[----------] 1 test from BimapEraseLifecycleTest (0 ms total)
+
+[----------] 3 tests from DependencyGraphTest
+[ RUN      ] DependencyGraphTest.Simple
+[       OK ] DependencyGraphTest.Simple (0 ms)
+[ RUN      ] DependencyGraphTest.Culling1
+[       OK ] DependencyGraphTest.Culling1 (0 ms)
+[ RUN      ] DependencyGraphTest.Culling2
+[       OK ] DependencyGraphTest.Culling2 (0 ms)
+[----------] 3 tests from DependencyGraphTest (0 ms total)
+
+[----------] 15 tests from FrameGraphTest
+[ RUN      ] FrameGraphTest.ReadRead
+[       OK ] FrameGraphTest.ReadRead (0 ms)
+[ RUN      ] FrameGraphTest.WriteWrite
+[       OK ] FrameGraphTest.WriteWrite (0 ms)
+[ RUN      ] FrameGraphTest.WriteRead
+[       OK ] FrameGraphTest.WriteRead (0 ms)
+[ RUN      ] FrameGraphTest.ReadWrite
+[       OK ] FrameGraphTest.ReadWrite (0 ms)
+[ RUN      ] FrameGraphTest.Culling1
+[       OK ] FrameGraphTest.Culling1 (0 ms)
+[ RUN      ] FrameGraphTest.Basic
+[       OK ] FrameGraphTest.Basic (0 ms)
+[ RUN      ] FrameGraphTest.ImportResource
+[       OK ] FrameGraphTest.ImportResource (0 ms)
+[ RUN      ] FrameGraphTest.ForwardResource
+[       OK ] FrameGraphTest.ForwardResource (0 ms)
+[ RUN      ] FrameGraphTest.ForwardImportedResource
+[       OK ] FrameGraphTest.ForwardImportedResource (0 ms)
+[ RUN      ] FrameGraphTest.SubResourcesWrite
+[       OK ] FrameGraphTest.SubResourcesWrite (0 ms)
+[ RUN      ] FrameGraphTest.SubResourcesRead
+[       OK ] FrameGraphTest.SubResourcesRead (0 ms)
+[ RUN      ] FrameGraphTest.SubResourcesWriteRead
+[       OK ] FrameGraphTest.SubResourcesWriteRead (0 ms)
+[ RUN      ] FrameGraphTest.WriteResourceReadAsAttachment
+[       OK ] FrameGraphTest.WriteResourceReadAsAttachment (0 ms)
+[ RUN      ] FrameGraphTest.GenericCustomResource
+[       OK ] FrameGraphTest.GenericCustomResource (0 ms)
+[ RUN      ] FrameGraphTest.BackendCustomResource
+[       OK ] FrameGraphTest.BackendCustomResource (0 ms)
+[----------] 15 tests from FrameGraphTest (3 ms total)
+
+[----------] 54 tests from FilamentTest
+[ RUN      ] FilamentTest.AabbMath
+[       OK ] FilamentTest.AabbMath (0 ms)
+[ RUN      ] FilamentTest.SkinningMath
+[       OK ] FilamentTest.SkinningMath (0 ms)
+[ RUN      ] FilamentTest.Bones
+[       OK ] FilamentTest.Bones (0 ms)
+[ RUN      ] FilamentTest.TransformManagerSimple
+[       OK ] FilamentTest.TransformManagerSimple (0 ms)
+[ RUN      ] FilamentTest.TransformManager
+[       OK ] FilamentTest.TransformManager (0 ms)
+[ RUN      ] FilamentTest.TransformManagerSetParentCycle
+
+[WARNING] /home/dev/feedback/uid74597/third_party/libgtest/tnt/../googletest/src/gtest-death-test.cc:1104:: Death tests use fork(), which is unsafe particularly in a threaded context. For this test, Google Test detected 16 threads. See https://github.com/google/googletest/blob/main/docs/advanced.md#death-tests-and-threads for more explanation and suggested solutions, especially if this is the last message you see before your test times out.
+
+[WARNING] /home/dev/feedback/uid74597/third_party/libgtest/tnt/../googletest/src/gtest-death-test.cc:1104:: Death tests use fork(), which is unsafe particularly in a threaded context. For this test, Google Test detected 16 threads. See https://github.com/google/googletest/blob/main/docs/advanced.md#death-tests-and-threads for more explanation and suggested solutions, especially if this is the last message you see before your test times out.
+
+[WARNING] /home/dev/feedback/uid74597/third_party/libgtest/tnt/../googletest/src/gtest-death-test.cc:1104:: Death tests use fork(), which is unsafe particularly in a threaded context. For this test, Google Test detected 16 threads. See https://github.com/google/googletest/blob/main/docs/advanced.md#death-tests-and-threads for more explanation and suggested solutions, especially if this is the last message you see before your test times out.
+[       OK ] FilamentTest.TransformManagerSetParentCycle (16 ms)
+[ RUN      ] FilamentTest.TransformManagerChildrenIteration
+[       OK ] FilamentTest.TransformManagerChildrenIteration (0 ms)
+[ RUN      ] FilamentTest.RenderableManagerCallback
+FEngine (64 bits) created at 0x5676ec6e74c0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1100 bytes
+[       OK ] FilamentTest.RenderableManagerCallback (3 ms)
+[ RUN      ] FilamentTest.LightManagerCallback
+FEngine (64 bits) created at 0x5676ef5bc8c0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1100 bytes
+[       OK ] FilamentTest.LightManagerCallback (2 ms)
+[ RUN      ] FilamentTest.TransformManagerCallback
+FEngine (64 bits) created at 0x5676ec6e0860 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1100 bytes
+[       OK ] FilamentTest.TransformManagerCallback (2 ms)
+[ RUN      ] FilamentTest.InstanceBufferUidAndRevision
+FEngine (64 bits) created at 0x5676ec6e0860 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1212 bytes
+[       OK ] FilamentTest.InstanceBufferUidAndRevision (2 ms)
+[ RUN      ] FilamentTest.TransformManagerHierarchyAndMath
+[       OK ] FilamentTest.TransformManagerHierarchyAndMath (2 ms)
+[ RUN      ] FilamentTest.TransformManagerLazyAndConcurrent
+[       OK ] FilamentTest.TransformManagerLazyAndConcurrent (0 ms)
+[ RUN      ] FilamentTest.TransformManagerCreateOverloadsAndRecreation
+[       OK ] FilamentTest.TransformManagerCreateOverloadsAndRecreation (0 ms)
+[ RUN      ] FilamentTest.ComponentManagersSingleProbeCreateAndDestroy
+FEngine (64 bits) created at 0x5676ec6e0860 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 3564 bytes
+[       OK ] FilamentTest.ComponentManagersSingleProbeCreateAndDestroy (2 ms)
+[ RUN      ] FilamentTest.TransformManagerDefragment
+[       OK ] FilamentTest.TransformManagerDefragment (3 ms)
+[ RUN      ] FilamentTest.TransformManagerOrphans
+[       OK ] FilamentTest.TransformManagerOrphans (0 ms)
+[ RUN      ] FilamentTest.TransformManagerRandomizedHierarchy
+[       OK ] FilamentTest.TransformManagerRandomizedHierarchy (65 ms)
+[ RUN      ] FilamentTest.UniformInterfaceBlock
+[       OK ] FilamentTest.UniformInterfaceBlock (0 ms)
+[ RUN      ] FilamentTest.UniformBuffer
+[       OK ] FilamentTest.UniformBuffer (0 ms)
+[ RUN      ] FilamentTest.UniformBufferSize1
+[       OK ] FilamentTest.UniformBufferSize1 (0 ms)
+[ RUN      ] FilamentTest.UniformBufferSize2
+[       OK ] FilamentTest.UniformBufferSize2 (0 ms)
+[ RUN      ] FilamentTest.BufferInterfaceBlockRejectsOffsetWrap
+[       OK ] FilamentTest.BufferInterfaceBlockRejectsOffsetWrap (0 ms)
+[ RUN      ] FilamentTest.ChunkUniformInterfaceBlockUnflattenValidation
+[       OK ] FilamentTest.ChunkUniformInterfaceBlockUnflattenValidation (108 ms)
+[ RUN      ] FilamentTest.BoxCulling
+[       OK ] FilamentTest.BoxCulling (0 ms)
+[ RUN      ] FilamentTest.SphereCulling
+[       OK ] FilamentTest.SphereCulling (0 ms)
+[ RUN      ] FilamentTest.BoxCulling12Planes
+[       OK ] FilamentTest.BoxCulling12Planes (0 ms)
+[ RUN      ] FilamentTest.BoxCulling12PlanesMatchesReference
+[       OK ] FilamentTest.BoxCulling12PlanesMatchesReference (0 ms)
+[ RUN      ] FilamentTest.BoxCulling12PlanesBitHandling
+[       OK ] FilamentTest.BoxCulling12PlanesBitHandling (0 ms)
+[ RUN      ] FilamentTest.ShadowCasterVolume
+[       OK ] FilamentTest.ShadowCasterVolume (364 ms)
+[ RUN      ] FilamentTest.ColorConversion
+[       OK ] FilamentTest.ColorConversion (0 ms)
+[ RUN      ] FilamentTest.FroxelData
+FRenderer: per-frame allocator arena: Leaked 131072 bytes at 0x5676eeef7d80 during destruction with allocation callstack:
+#0	test_filament                       0x5676cbd46a29 <unknown> + 0
+#1	test_filament                       0x5676cbf3b21e <unknown> + 0
+#2	test_filament                       0x5676cbf33366 <unknown> + 0
+#3	test_filament                       0x5676cbd7e912 <unknown> + 0
+#4	test_filament                       0x5676cc143168 <unknown> + 0
+#5	test_filament                       0x5676cc13becb <unknown> + 0
+#6	test_filament                       0x5676cc1167c3 <unknown> + 0
+#7	test_filament                       0x5676cc117268 <unknown> + 0
+#8	test_filament                       0x5676cc117bc8 <unknown> + 0
+#9	test_filament                       0x5676cc127f8b <unknown> + 0
+#10	test_filament                       0x5676cc14436c <unknown> + 0
+#11	test_filament                       0x5676cc13d0bd <unknown> + 0
+#12	test_filament                       0x5676cc126007 <unknown> + 0
+
+
+FRenderer: per-frame allocator arena: Leaked 262144 bytes at 0x5676eef17d80 during destruction with allocation callstack:
+#0	test_filament                       0x5676cbd46a29 <unknown> + 0
+#1	test_filament                       0x5676cbf3b32e <unknown> + 0
+#2	test_filament                       0x5676cbf33395 <unknown> + 0
+#3	test_filament                       0x5676cbd7e912 <unknown> + 0
+#4	test_filament                       0x5676cc143168 <unknown> + 0
+#5	test_filament                       0x5676cc13becb <unknown> + 0
+#6	test_filament                       0x5676cc1167c3 <unknown> + 0
+#7	test_filament                       0x5676cc117268 <unknown> + 0
+#8	test_filament                       0x5676cc117bc8 <unknown> + 0
+#9	test_filament                       0x5676cc127f8b <unknown> + 0
+#10	test_filament                       0x5676cc14436c <unknown> + 0
+#11	test_filament                       0x5676cc13d0bd <unknown> + 0
+#12	test_filament                       0x5676cc126007 <unknown> + 0
+
+
+FEngine (64 bits) created at 0x5676ec6e0860 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Froxel: 1280x640 / 64x64
+Froxel: 20x10x16 = 3200 (896 lost)
+CircularBuffer: High watermark 0 KiB (0%)
+cleaning up 1 leaked Light components
+FEngine::mHeapAllocator arena: High watermark 1100 bytes
+[       OK ] FilamentTest.FroxelData (9 ms)
+[ RUN      ] FilamentTest.GoogleLineDirective
+[       OK ] FilamentTest.GoogleLineDirective (0 ms)
+[ RUN      ] FilamentTest.GridSnapping
+FEngine (64 bits) created at 0x5676ec6e0860 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 10996 bytes
+[       OK ] FilamentTest.GridSnapping (2 ms)
+[ RUN      ] FilamentTest.ColorGradingExportLutValidation
+FEngine (64 bits) created at 0x5676ec6e0860 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1136 bytes
+[       OK ] FilamentTest.ColorGradingExportLutValidation (49 ms)
+[ RUN      ] FilamentTest.FrameHistoryStreamTest
+FEngine (64 bits) created at 0x5676ec6e0860 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Renderer: Commands High watermark 0 KiB (0%), 0 commands, 64 bytes/command
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 3668 bytes
+[       OK ] FilamentTest.FrameHistoryStreamTest (3 ms)
+[ RUN      ] FilamentTest.RendererSkipFrameHints
+FEngine (64 bits) created at 0x5676ec6e0860 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Renderer: Commands High watermark 0 KiB (0%), 0 commands, 64 bytes/command
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 3668 bytes
+[       OK ] FilamentTest.RendererSkipFrameHints (3 ms)
+[ RUN      ] FilamentTest.RendererSkipFrameHintPolicy
+[       OK ] FilamentTest.RendererSkipFrameHintPolicy (0 ms)
+[ RUN      ] FilamentTest.FlushAndWaitDispatchesCallbacksOfPendingCommands
+FEngine (64 bits) created at 0x5676ec6e0860 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1136 bytes
+[       OK ] FilamentTest.FlushAndWaitDispatchesCallbacksOfPendingCommands (2 ms)
+[ RUN      ] FilamentTest.FrameHistoryStreamConsumesFramesWhenQueried
+[       OK ] FilamentTest.FrameHistoryStreamConsumesFramesWhenQueried (0 ms)
+[ RUN      ] FilamentTest.FrameHistoryStreamRangeCanBeIteratedTwice
+[       OK ] FilamentTest.FrameHistoryStreamRangeCanBeIteratedTwice (0 ms)
+[ RUN      ] FilamentTest.FrameHistoryStreamStopsAtPendingFrame
+[       OK ] FilamentTest.FrameHistoryStreamStopsAtPendingFrame (0 ms)
+[ RUN      ] FilamentTest.FrameHistoryStreamDelaysMissingFramesBeforePendingFrame
+[       OK ] FilamentTest.FrameHistoryStreamDelaysMissingFramesBeforePendingFrame (0 ms)
+[ RUN      ] FilamentTest.FrameHistoryStreamReportsMissingFrames
+[       OK ] FilamentTest.FrameHistoryStreamReportsMissingFrames (0 ms)
+[ RUN      ] FilamentTest.DebugRegistryConstQueriesWithCallback
+FEngine (64 bits) created at 0x5676ec6e0860 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1100 bytes
+[       OK ] FilamentTest.DebugRegistryConstQueriesWithCallback (2 ms)
+[ RUN      ] FilamentTest.DefaultMaterialInstance
+FEngine (64 bits) created at 0x5676ec6e0860 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1100 bytes
+[       OK ] FilamentTest.DefaultMaterialInstance (2 ms)
+[ RUN      ] FilamentTest.CompressedFormatsHaveBlockInfo
+[       OK ] FilamentTest.CompressedFormatsHaveBlockInfo (0 ms)
+[ RUN      ] FilamentTest.Norm16TextureFormats
+[       OK ] FilamentTest.Norm16TextureFormats (0 ms)
+[ RUN      ] FilamentTest.TextureSetImageCompressedSizeValidation
+FEngine (64 bits) created at 0x5676ec6e0860 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1228 bytes
+[       OK ] FilamentTest.TextureSetImageCompressedSizeValidation (2 ms)
+[ RUN      ] FilamentTest.TextureSetImageUploadSizeLimit
+FEngine (64 bits) created at 0x5676ec6e0860 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1228 bytes
+[       OK ] FilamentTest.TextureSetImageUploadSizeLimit (2 ms)
+[ RUN      ] FilamentTest.ECREpochBasedReclamationManagers
+FEngine (64 bits) created at 0x5676ec6e0860 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+cleaning up 1 leaked Renderable components
+cleaning up 1 leaked Light components
+cleaning up 1 leaked Camera components
+FEngine::mHeapAllocator arena: High watermark 3564 bytes
+[       OK ] FilamentTest.ECREpochBasedReclamationManagers (2 ms)
+[ RUN      ] FilamentTest.EngineGcInStandaloneViewLoop
+FEngine (64 bits) created at 0x5676ec6e0860 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Froxel: 64x64 / 8x8
+Froxel: 8x8x16 = 1024 (3072 lost)
+Renderer: Commands High watermark 8 KiB (0%), 129 commands, 64 bytes/command
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 14800 bytes
+[       OK ] FilamentTest.EngineGcInStandaloneViewLoop (45 ms)
+[ RUN      ] FilamentTest.MultipleDirectionalLights
+FEngine (64 bits) created at 0x5676ec6e0860 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 9764 bytes
+[       OK ] FilamentTest.MultipleDirectionalLights (2 ms)
+[ RUN      ] FilamentTest.SceneCacheUboRowsAreZeroed
+[       OK ] FilamentTest.SceneCacheUboRowsAreZeroed (0 ms)
+[----------] 54 tests from FilamentTest (705 ms total)
+
+[----------] 20 tests from SceneCacheTest
+[ RUN      ] SceneCacheTest.DestroyedEntityIsEvictedFromAllViews
+FEngine (64 bits) created at 0x5676ec6e0860 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 16100 bytes
+[       OK ] SceneCacheTest.DestroyedEntityIsEvictedFromAllViews (2 ms)
+[ RUN      ] SceneCacheTest.RemoveAndDestroyOnDifferentPagesKeepsOtherEntities
+FEngine (64 bits) created at 0x5676ec6e0860 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 9764 bytes
+[       OK ] SceneCacheTest.RemoveAndDestroyOnDifferentPagesKeepsOtherEntities (5 ms)
+[ RUN      ] SceneCacheTest.SceneSwitchDropsOldSceneRows
+FEngine (64 bits) created at 0x5676ec6e0860 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 12092 bytes
+[       OK ] SceneCacheTest.SceneSwitchDropsOldSceneRows (2 ms)
+[ RUN      ] SceneCacheTest.SceneSwitchKeepsSharedEntity
+FEngine (64 bits) created at 0x5676ec6e0860 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 12092 bytes
+[       OK ] SceneCacheTest.SceneSwitchKeepsSharedEntity (2 ms)
+[ RUN      ] SceneCacheTest.FreshCacheLoadsExistingEntities
+FEngine (64 bits) created at 0x5676ec6e0860 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 9764 bytes
+[       OK ] SceneCacheTest.FreshCacheLoadsExistingEntities (2 ms)
+[ RUN      ] SceneCacheTest.AddDestroyedEntityIsNoOp
+FEngine (64 bits) created at 0x5676ec6e0860 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 9764 bytes
+[       OK ] SceneCacheTest.AddDestroyedEntityIsNoOp (2 ms)
+[ RUN      ] SceneCacheTest.RemoveAllEntitiesEvictsRows
+FEngine (64 bits) created at 0x5676ec6e0860 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 9764 bytes
+[       OK ] SceneCacheTest.RemoveAllEntitiesEvictsRows (2 ms)
+[ RUN      ] SceneCacheTest.SetSkinningBufferUpdatesCache
+FEngine (64 bits) created at 0x5676ec6e0860 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 9780 bytes
+[       OK ] SceneCacheTest.SetSkinningBufferUpdatesCache (2 ms)
+[ RUN      ] SceneCacheTest.LightDataCapacityForSimdOverRead
+FEngine (64 bits) created at 0x5676ec6e0860 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 9764 bytes
+[       OK ] SceneCacheTest.LightDataCapacityForSimdOverRead (2 ms)
+[ RUN      ] SceneCacheTest.LightDistancesFitScratchBuffer
+FEngine (64 bits) created at 0x5676ec6e0860 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Froxel: 64x64 / 8x8
+Froxel: 8x8x16 = 1024 (3072 lost)
+Renderer: Commands High watermark 0 KiB (0%), 1 commands, 64 bytes/command
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 14568 bytes
+[       OK ] SceneCacheTest.LightDistancesFitScratchBuffer (48 ms)
+[ RUN      ] SceneCacheTest.EntitiesWithoutTransformUseIdentity
+FEngine (64 bits) created at 0x5676ec6e0860 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 9764 bytes
+[       OK ] SceneCacheTest.EntitiesWithoutTransformUseIdentity (2 ms)
+[ RUN      ] SceneCacheTest.DirectionalLightTies
+FEngine (64 bits) created at 0x5676ec6e0860 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1100 bytes
+FEngine (64 bits) created at 0x5676ec6e0860 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 9764 bytes
+[       OK ] SceneCacheTest.DirectionalLightTies (4 ms)
+[ RUN      ] SceneCacheTest.ConcurrentDestroyAndViewSceneChanges
+FEngine (64 bits) created at 0x5676ec6e0860 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 71444 bytes
+[       OK ] SceneCacheTest.ConcurrentDestroyAndViewSceneChanges (3 ms)
+[ RUN      ] SceneCacheTest.DestroyedEntityPrunedOnUnregisterView
+FEngine (64 bits) created at 0x5676ec6e0860 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 18428 bytes
+[       OK ] SceneCacheTest.DestroyedEntityPrunedOnUnregisterView (2 ms)
+[ RUN      ] SceneCacheTest.RebuiltRenderableRefreshesFramePrimitives
+FEngine (64 bits) created at 0x5676ec6e0860 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Renderer: Commands High watermark 0 KiB (0%), 7 commands, 64 bytes/command
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 16296 bytes
+[       OK ] SceneCacheTest.RebuiltRenderableRefreshesFramePrimitives (40 ms)
+[ RUN      ] SceneCacheTest.ContactShadowsFollowSceneLightsAndShadowOptions
+FEngine (64 bits) created at 0x5676ec6e0860 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Renderer: Commands High watermark 0 KiB (0%), 3 commands, 64 bytes/command
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 14568 bytes
+[       OK ] SceneCacheTest.ContactShadowsFollowSceneLightsAndShadowOptions (39 ms)
+[ RUN      ] SceneCacheTest.CameraTranslationSkipsRebuildAndPreservesPrecision
+FEngine (64 bits) created at 0x5676ec6e0860 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 9764 bytes
+[       OK ] SceneCacheTest.CameraTranslationSkipsRebuildAndPreservesPrecision (2 ms)
+[ RUN      ] SceneCacheTest.UnrelatedEntitiesDoNotDirtySceneCache
+FEngine (64 bits) created at 0x5676ec6e0860 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 9764 bytes
+[       OK ] SceneCacheTest.UnrelatedEntitiesDoNotDirtySceneCache (2 ms)
+[ RUN      ] SceneCacheTest.SceneHoldsEbrWatermarkAndMultiViewEvictionSurvivesIndexRecycling
+FEngine (64 bits) created at 0x5676ec6e0860 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 16100 bytes
+[       OK ] SceneCacheTest.SceneHoldsEbrWatermarkAndMultiViewEvictionSurvivesIndexRecycling (7 ms)
+[ RUN      ] SceneCacheTest.SoaCacheEntityInstanceMapInvariants
+FEngine (64 bits) created at 0x5676ec6e0860 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1100 bytes
+[       OK ] SceneCacheTest.SoaCacheEntityInstanceMapInvariants (4 ms)
+[----------] 20 tests from SceneCacheTest (184 ms total)
+
+[----------] 4 tests from MaterialTransformName
+[ RUN      ] MaterialTransformName.QuerySamplerWithTransform
+FEngine (64 bits) created at 0x5676ec6e0860 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1316 bytes
+[       OK ] MaterialTransformName.QuerySamplerWithTransform (2 ms)
+[ RUN      ] MaterialTransformName.QueryMultipleSamplersWithTransforms
+FEngine (64 bits) created at 0x5676ec6e0860 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1316 bytes
+[       OK ] MaterialTransformName.QueryMultipleSamplersWithTransforms (2 ms)
+[ RUN      ] MaterialTransformName.QuerySamplerWithoutTransform
+FEngine (64 bits) created at 0x5676ec6e0860 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1316 bytes
+[       OK ] MaterialTransformName.QuerySamplerWithoutTransform (3 ms)
+[ RUN      ] MaterialTransformName.QueryMultipleSamplersWithoutTransforms
+FEngine (64 bits) created at 0x5676ec6e0860 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1316 bytes
+[       OK ] MaterialTransformName.QueryMultipleSamplersWithoutTransforms (3 ms)
+[----------] 4 tests from MaterialTransformName (12 ms total)
+
+[----------] 28 tests from Material
+[ RUN      ] Material.MaterialWithSourceMaterialSuccessfullyRetrieveSource
+FEngine (64 bits) created at 0x5676ec6e0860 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1316 bytes
+[       OK ] Material.MaterialWithSourceMaterialSuccessfullyRetrieveSource (836 ms)
+[ RUN      ] Material.MaterialWithoutSourceMaterialReturnsEmptySource
+FEngine (64 bits) created at 0x5676ef5bc040 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1316 bytes
+[       OK ] Material.MaterialWithoutSourceMaterialReturnsEmptySource (826 ms)
+[ RUN      ] Material.MaterialSettingValidApiLevelReturnsAnValidPackage
+FEngine (64 bits) created at 0x5676ec6b8920 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1100 bytes
+[       OK ] Material.MaterialSettingValidApiLevelReturnsAnValidPackage (1680 ms)
+[ RUN      ] Material.MaterialSettingInvalidApiLevelReturnsAnInvalidPackage
+Error: api level can't be set below 1 or above unstable material level(2)
+Error: api level can't be set below 1 or above unstable material level(2)
+FEngine (64 bits) created at 0x5676ec6b8880 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1100 bytes
+[       OK ] Material.MaterialSettingInvalidApiLevelReturnsAnInvalidPackage (3 ms)
+[ RUN      ] Material.CompileMaterialWithSkinningEnabled
+FEngine (64 bits) created at 0x5676ec6b8880 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 7652 bytes
+[       OK ] Material.CompileMaterialWithSkinningEnabled (249 ms)
+[ RUN      ] Material.CompileLitMaterialWithShadowReceiverEnabled
+FEngine (64 bits) created at 0x5676ef5bc040 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 7652 bytes
+[       OK ] Material.CompileLitMaterialWithShadowReceiverEnabled (821 ms)
+[ RUN      ] Material.SsrFilteredLitMaterialContainsPunctualShadowPrograms
+FEngine (64 bits) created at 0x5676ec6b2ce0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1316 bytes
+[       OK ] Material.SsrFilteredLitMaterialContainsPunctualShadowPrograms (822 ms)
+[ RUN      ] Material.FogFilteredMaterialRejectsFogSpecKey
+FEngine (64 bits) created at 0x5676ec6cec10 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1316 bytes
+[       OK ] Material.FogFilteredMaterialRejectsFogSpecKey (790 ms)
+[ RUN      ] Material.ShadowReceiverFilteredMaterialRejectsShadowReceiverSpecKey
+FEngine (64 bits) created at 0x5676ec6cec10 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1316 bytes
+[       OK ] Material.ShadowReceiverFilteredMaterialRejectsShadowReceiverSpecKey (556 ms)
+[ RUN      ] Material.VsmFilteredMaterialKeepsS2dProgramsWithoutShadowing
+FEngine (64 bits) created at 0x5676ec6cec10 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1316 bytes
+[       OK ] Material.VsmFilteredMaterialKeepsS2dProgramsWithoutShadowing (735 ms)
+[ RUN      ] Material.ResolveProgramIsIdempotentAndValid
+FEngine (64 bits) created at 0x5676ec6845f0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1316 bytes
+[       OK ] Material.ResolveProgramIsIdempotentAndValid (2759 ms)
+[ RUN      ] Material.SsrFilteredShadowMultiplierContainsPunctualShadowPrograms
+FEngine (64 bits) created at 0x5676ec6609b0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1316 bytes
+[       OK ] Material.SsrFilteredShadowMultiplierContainsPunctualShadowPrograms (412 ms)
+[ RUN      ] Material.CompileUnlitMaterialShadowMultiplierWithShadowReceiverEnabled
+FEngine (64 bits) created at 0x5676ec6609b0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 7652 bytes
+[       OK ] Material.CompileUnlitMaterialShadowMultiplierWithShadowReceiverEnabled (405 ms)
+[ RUN      ] Material.CompileVariantsIncludeMotionVectorsWhenEnabled
+FEngine (64 bits) created at 0x5676ec6609b0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 7652 bytes
+[       OK ] Material.CompileVariantsIncludeMotionVectorsWhenEnabled (817 ms)
+[ RUN      ] Material.HasMotionVectorsVariantFollowsRenderedPrograms
+FEngine (64 bits) created at 0x5676ec6609b0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1748 bytes
+[       OK ] Material.HasMotionVectorsVariantFollowsRenderedPrograms (755 ms)
+[ RUN      ] Material.MotionVectorsCompileVariantsFollowRenderedPrograms
+FEngine (64 bits) created at 0x5676ec6609b0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 8300 bytes
+[       OK ] Material.MotionVectorsCompileVariantsFollowRenderedPrograms (1012 ms)
+[ RUN      ] Material.MotionVectorsOmittedWhenSharedOrFragmentStandard
+FEngine (64 bits) created at 0x5676ec6cec10 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1316 bytes
+[       OK ] Material.MotionVectorsOmittedWhenSharedOrFragmentStandard (788 ms)
+[ RUN      ] Material.FeatureLevel0PackageHasNoEssl1MotionVectorsShaders
+FEngine (64 bits) created at 0x5676ec6609b0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1100 bytes
+[       OK ] Material.FeatureLevel0PackageHasNoEssl1MotionVectorsShaders (321 ms)
+[ RUN      ] Material.MaterialCacheDestroyTriggersUAF
+FEngine (64 bits) created at 0x5676ec6f3590 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1316 bytes
+[       OK ] Material.MaterialCacheDestroyTriggersUAF (260 ms)
+[ RUN      ] Material.MaterialCacheThirdBuildTriggersUAFAndCorruption
+FEngine (64 bits) created at 0x5676ec6609b0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1532 bytes
+[       OK ] Material.MaterialCacheThirdBuildTriggersUAFAndCorruption (254 ms)
+[ RUN      ] Material.ProgramCacheLruEvictUAF
+FEngine (64 bits) created at 0x5676ec6609b0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1316 bytes
+[       OK ] Material.ProgramCacheLruEvictUAF (1724 ms)
+[ RUN      ] Material.ProgramCacheSeparatesMaterialsWithSameCrc32
+FEngine (64 bits) created at 0x5676ef579d40 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1748 bytes
+[       OK ] Material.ProgramCacheSeparatesMaterialsWithSameCrc32 (1739 ms)
+[ RUN      ] Material.RejectMismatchedDescriptorBindingsAndLayout
+The material 'DescriptorMismatchTest' has a descriptor binding (63) that does not match its descriptor set layout.
+The material 'DescriptorMismatchTest' has a descriptor binding (1) that does not match its descriptor set layout.
+The material 'DescriptorMismatchTest' has invalid descriptor bindings.
+FEngine (64 bits) created at 0x5676ef5bc040 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1316 bytes
+[       OK ] Material.RejectMismatchedDescriptorBindingsAndLayout (269 ms)
+[ RUN      ] Material.RejectMismatchedSamplerInterfaceBlockAndLayout
+The material 'SibMismatchTest' has a sampler binding (50) that does not match its descriptor set layout.
+The material 'SibMismatchTest' has an invalid sampler interface block.
+The material 'SibMismatchTest' has a sampler binding (0) that does not match its descriptor set layout.
+The material 'SibMismatchTest' has a sampler binding (1) that does not match its descriptor set layout.
+FEngine (64 bits) created at 0x5676ef5bc040 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1316 bytes
+[       OK ] Material.RejectMismatchedSamplerInterfaceBlockAndLayout (256 ms)
+[ RUN      ] Material.DescriptorSetBoundsCheck
+FEngine (64 bits) created at 0x5676ecbe80b0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1100 bytes
+[       OK ] Material.DescriptorSetBoundsCheck (2 ms)
+[ RUN      ] Material.MaterialInstanceNameAndLazySource
+FEngine (64 bits) created at 0x5676ecbe80b0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 2996 bytes
+[       OK ] Material.MaterialInstanceNameAndLazySource (247 ms)
+[ RUN      ] Material.BuiltInMaterialsAreAlignedAndParseZeroCopy
+[       OK ] Material.BuiltInMaterialsAreAlignedAndParseZeroCopy (1 ms)
+[ RUN      ] Material.MisalignedStaticMaterialBufferAndDuplicatePendingSpecConstants
+FEngine (64 bits) created at 0x5676ec642b60 (threading is enabled)
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1316 bytes
+FEngine (64 bits) created at 0x5676ec7d6040 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1876 bytes
+[       OK ] Material.MisalignedStaticMaterialBufferAndDuplicatePendingSpecConstants (782 ms)
+[----------] 28 tests from Material (20134 ms total)
+
+[----------] 2 tests from MaterialInstanceTest
+[ RUN      ] MaterialInstanceTest.SetConstant
+FEngine (64 bits) created at 0x5676ef5bc040 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1596 bytes
+[       OK ] MaterialInstanceTest.SetConstant (834 ms)
+[ RUN      ] MaterialInstanceTest.ParameterLargerThanFieldIsRejected
+FEngine (64 bits) created at 0x5676ef5bc040 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1596 bytes
+[       OK ] MaterialInstanceTest.ParameterLargerThanFieldIsRejected (846 ms)
+[----------] 2 tests from MaterialInstanceTest (1681 ms total)
+
+[----------] 5 tests from MaterialVariant
+[ RUN      ] MaterialVariant.DynamicLightingSpecKeySupportsPunctualShadowReceivers
+[       OK ] MaterialVariant.DynamicLightingSpecKeySupportsPunctualShadowReceivers (0 ms)
+[ RUN      ] MaterialVariant.DirectionalLightingSpecKeyExcludesDepthAndSsr
+[       OK ] MaterialVariant.DirectionalLightingSpecKeyExcludesDepthAndSsr (0 ms)
+[ RUN      ] MaterialVariant.ExtraDirectionalLightsRequireDirectionalLighting
+[       OK ] MaterialVariant.ExtraDirectionalLightsRequireDirectionalLighting (0 ms)
+[ RUN      ] MaterialVariant.FogSpecKeyIsOnlyValidForColorSurfaceVariants
+[       OK ] MaterialVariant.FogSpecKeyIsOnlyValidForColorSurfaceVariants (0 ms)
+[ RUN      ] MaterialVariant.ShadowReceiverSpecKeyIsOnlyValidForLitColorSurfaceVariants
+[       OK ] MaterialVariant.ShadowReceiverSpecKeyIsOnlyValidForLitColorSurfaceVariants (0 ms)
+[----------] 5 tests from MaterialVariant (0 ms total)
+
+[----------] 26 tests from MotionVectorsTest
+[ RUN      ] MotionVectorsTest.FastPath
+FEngine (64 bits) created at 0x5676ec691660 (threading is enabled)
+FEngine resolved backend: Vulkan
+Vulkan device driver: llvmpipe Mesa 26.0.8-1ubuntu0.3 (LLVM 21.1.8)
+Selected physical device 'llvmpipe (LLVM 21.1.8, 256 bits)' from 1 physical devices. (vendor 0x10005, device 0x0, driver 0x6800008, api 1.4)
+Backend feature level: 3
+FEngine feature level: 1
+Renderer: Commands High watermark 0 KiB (0%), 5 commands, 64 bytes/command
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 15192 bytes
+[       OK ] MotionVectorsTest.FastPath (105 ms)
+[ RUN      ] MotionVectorsTest.MovingEntityAndCamera
+FEngine (64 bits) created at 0x5676ec714180 (threading is enabled)
+FEngine resolved backend: Vulkan
+Vulkan device driver: llvmpipe Mesa 26.0.8-1ubuntu0.3 (LLVM 21.1.8)
+Selected physical device 'llvmpipe (LLVM 21.1.8, 256 bits)' from 1 physical devices. (vendor 0x10005, device 0x0, driver 0x6800008, api 1.4)
+Backend feature level: 3
+FEngine feature level: 1
+Renderer: Commands High watermark 0 KiB (0%), 5 commands, 64 bytes/command
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 15192 bytes
+[       OK ] MotionVectorsTest.MovingEntityAndCamera (93 ms)
+[ RUN      ] MotionVectorsTest.OccluderHidesMotion
+FEngine (64 bits) created at 0x5676ec714180 (threading is enabled)
+FEngine resolved backend: Vulkan
+Vulkan device driver: llvmpipe Mesa 26.0.8-1ubuntu0.3 (LLVM 21.1.8)
+Selected physical device 'llvmpipe (LLVM 21.1.8, 256 bits)' from 1 physical devices. (vendor 0x10005, device 0x0, driver 0x6800008, api 1.4)
+Backend feature level: 3
+FEngine feature level: 1
+Renderer: Commands High watermark 0 KiB (0%), 7 commands, 64 bytes/command
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 15192 bytes
+[       OK ] MotionVectorsTest.OccluderHidesMotion (90 ms)
+[ RUN      ] MotionVectorsTest.OccluderHidesMotionWithMsaa
+FEngine (64 bits) created at 0x5676ec714180 (threading is enabled)
+FEngine resolved backend: Vulkan
+Vulkan device driver: llvmpipe Mesa 26.0.8-1ubuntu0.3 (LLVM 21.1.8)
+Selected physical device 'llvmpipe (LLVM 21.1.8, 256 bits)' from 1 physical devices. (vendor 0x10005, device 0x0, driver 0x6800008, api 1.4)
+Backend feature level: 3
+FEngine feature level: 1
+Renderer: Commands High watermark 0 KiB (0%), 9 commands, 64 bytes/command
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 15192 bytes
+[       OK ] MotionVectorsTest.OccluderHidesMotionWithMsaa (101 ms)
+[ RUN      ] MotionVectorsTest.ChannelDepthClear
+FEngine (64 bits) created at 0x5676ec714180 (threading is enabled)
+FEngine resolved backend: Vulkan
+Vulkan device driver: llvmpipe Mesa 26.0.8-1ubuntu0.3 (LLVM 21.1.8)
+Selected physical device 'llvmpipe (LLVM 21.1.8, 256 bits)' from 1 physical devices. (vendor 0x10005, device 0x0, driver 0x6800008, api 1.4)
+Backend feature level: 3
+FEngine feature level: 1
+Renderer: Commands High watermark 0 KiB (0%), 15 commands, 64 bytes/command
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 15688 bytes
+[       OK ] MotionVectorsTest.ChannelDepthClear (92 ms)
+[ RUN      ] MotionVectorsTest.MultiView
+FEngine (64 bits) created at 0x5676ec714180 (threading is enabled)
+FEngine resolved backend: Vulkan
+Vulkan device driver: llvmpipe Mesa 26.0.8-1ubuntu0.3 (LLVM 21.1.8)
+Selected physical device 'llvmpipe (LLVM 21.1.8, 256 bits)' from 1 physical devices. (vendor 0x10005, device 0x0, driver 0x6800008, api 1.4)
+Backend feature level: 3
+FEngine feature level: 1
+Renderer: Commands High watermark 0 KiB (0%), 5 commands, 64 bytes/command
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 21824 bytes
+[       OK ] MotionVectorsTest.MultiView (113 ms)
+[ RUN      ] MotionVectorsTest.InstanceBuffer
+FEngine (64 bits) created at 0x5676ec714180 (threading is enabled)
+FEngine resolved backend: Vulkan
+Vulkan device driver: llvmpipe Mesa 26.0.8-1ubuntu0.3 (LLVM 21.1.8)
+Selected physical device 'llvmpipe (LLVM 21.1.8, 256 bits)' from 1 physical devices. (vendor 0x10005, device 0x0, driver 0x6800008, api 1.4)
+Backend feature level: 3
+FEngine feature level: 1
+Renderer: Commands High watermark 0 KiB (0%), 5 commands, 64 bytes/command
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 15248 bytes
+[       OK ] MotionVectorsTest.InstanceBuffer (110 ms)
+[ RUN      ] MotionVectorsTest.InstanceBufferChangedAndRestored
+FEngine (64 bits) created at 0x5676ec714180 (threading is enabled)
+FEngine resolved backend: Vulkan
+Vulkan device driver: llvmpipe Mesa 26.0.8-1ubuntu0.3 (LLVM 21.1.8)
+Selected physical device 'llvmpipe (LLVM 21.1.8, 256 bits)' from 1 physical devices. (vendor 0x10005, device 0x0, driver 0x6800008, api 1.4)
+Backend feature level: 3
+FEngine feature level: 1
+Renderer: Commands High watermark 0 KiB (0%), 5 commands, 64 bytes/command
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 15248 bytes
+[       OK ] MotionVectorsTest.InstanceBufferChangedAndRestored (101 ms)
+[ RUN      ] MotionVectorsTest.InstanceBufferRecreated
+FEngine (64 bits) created at 0x5676ef5bc040 (threading is enabled)
+FEngine resolved backend: Vulkan
+Vulkan device driver: llvmpipe Mesa 26.0.8-1ubuntu0.3 (LLVM 21.1.8)
+Selected physical device 'llvmpipe (LLVM 21.1.8, 256 bits)' from 1 physical devices. (vendor 0x10005, device 0x0, driver 0x6800008, api 1.4)
+Backend feature level: 3
+FEngine feature level: 1
+Renderer: Commands High watermark 0 KiB (0%), 7 commands, 64 bytes/command
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 15248 bytes
+[       OK ] MotionVectorsTest.InstanceBufferRecreated (101 ms)
+[ RUN      ] MotionVectorsTest.InstanceBufferCulledThenVisible
+FEngine (64 bits) created at 0x5676ef5bc040 (threading is enabled)
+FEngine resolved backend: Vulkan
+Vulkan device driver: llvmpipe Mesa 26.0.8-1ubuntu0.3 (LLVM 21.1.8)
+Selected physical device 'llvmpipe (LLVM 21.1.8, 256 bits)' from 1 physical devices. (vendor 0x10005, device 0x0, driver 0x6800008, api 1.4)
+Backend feature level: 3
+FEngine feature level: 1
+Renderer: Commands High watermark 0 KiB (0%), 7 commands, 64 bytes/command
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 15248 bytes
+[       OK ] MotionVectorsTest.InstanceBufferCulledThenVisible (99 ms)
+[ RUN      ] MotionVectorsTest.InstanceBufferEntersView
+FEngine (64 bits) created at 0x5676ef5bc040 (threading is enabled)
+FEngine resolved backend: Vulkan
+Vulkan device driver: llvmpipe Mesa 26.0.8-1ubuntu0.3 (LLVM 21.1.8)
+Selected physical device 'llvmpipe (LLVM 21.1.8, 256 bits)' from 1 physical devices. (vendor 0x10005, device 0x0, driver 0x6800008, api 1.4)
+Backend feature level: 3
+FEngine feature level: 1
+Renderer: Commands High watermark 0 KiB (0%), 5 commands, 64 bytes/command
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 15248 bytes
+[       OK ] MotionVectorsTest.InstanceBufferEntersView (94 ms)
+[ RUN      ] MotionVectorsTest.MaterialVertexDisplacement
+FEngine (64 bits) created at 0x5676ef5bc040 (threading is enabled)
+FEngine resolved backend: Vulkan
+Vulkan device driver: llvmpipe Mesa 26.0.8-1ubuntu0.3 (LLVM 21.1.8)
+Selected physical device 'llvmpipe (LLVM 21.1.8, 256 bits)' from 1 physical devices. (vendor 0x10005, device 0x0, driver 0x6800008, api 1.4)
+Backend feature level: 3
+FEngine feature level: 1
+Renderer: Commands High watermark 0 KiB (0%), 5 commands, 64 bytes/command
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 15688 bytes
+[       OK ] MotionVectorsTest.MaterialVertexDisplacement (195 ms)
+[ RUN      ] MotionVectorsTest.MaskedWithVsmFilter
+FEngine (64 bits) created at 0x5676ef5bc040 (threading is enabled)
+FEngine resolved backend: Vulkan
+Vulkan device driver: llvmpipe Mesa 26.0.8-1ubuntu0.3 (LLVM 21.1.8)
+Selected physical device 'llvmpipe (LLVM 21.1.8, 256 bits)' from 1 physical devices. (vendor 0x10005, device 0x0, driver 0x6800008, api 1.4)
+Backend feature level: 3
+FEngine feature level: 1
+Renderer: Commands High watermark 0 KiB (0%), 5 commands, 64 bytes/command
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 15688 bytes
+[       OK ] MotionVectorsTest.MaskedWithVsmFilter (187 ms)
+[ RUN      ] MotionVectorsTest.MotionVectorsFilteredMaterials
+FEngine (64 bits) created at 0x5676ef5bc040 (threading is enabled)
+FEngine resolved backend: Vulkan
+Vulkan device driver: llvmpipe Mesa 26.0.8-1ubuntu0.3 (LLVM 21.1.8)
+Selected physical device 'llvmpipe (LLVM 21.1.8, 256 bits)' from 1 physical devices. (vendor 0x10005, device 0x0, driver 0x6800008, api 1.4)
+Backend feature level: 3
+FEngine feature level: 1
+Renderer: Commands High watermark 0 KiB (0%), 9 commands, 64 bytes/command
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 16184 bytes
+[       OK ] MotionVectorsTest.MotionVectorsFilteredMaterials (294 ms)
+[ RUN      ] MotionVectorsTest.CompileSharedMotionVectorsPrograms
+FEngine (64 bits) created at 0x5676ef5bc040 (threading is enabled)
+FEngine resolved backend: Vulkan
+Vulkan device driver: llvmpipe Mesa 26.0.8-1ubuntu0.3 (LLVM 21.1.8)
+Selected physical device 'llvmpipe (LLVM 21.1.8, 256 bits)' from 1 physical devices. (vendor 0x10005, device 0x0, driver 0x6800008, api 1.4)
+Backend feature level: 3
+FEngine feature level: 1
+/home/dev/feedback/uid74597/filament/test/filament_motion_vectors_test.cpp:1287: Skipped
+Engine::compile() only prepares programs with parallel compilation
+
+Renderer: Commands High watermark 0 KiB (0%), 0 commands, 64 bytes/command
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 14660 bytes
+[  SKIPPED ] MotionVectorsTest.CompileSharedMotionVectorsPrograms (27 ms)
+[ RUN      ] MotionVectorsTest.FirstMoveAfterAddEntityAndSetScene
+FEngine (64 bits) created at 0x5676ef5bc040 (threading is enabled)
+FEngine resolved backend: Vulkan
+Vulkan device driver: llvmpipe Mesa 26.0.8-1ubuntu0.3 (LLVM 21.1.8)
+Selected physical device 'llvmpipe (LLVM 21.1.8, 256 bits)' from 1 physical devices. (vendor 0x10005, device 0x0, driver 0x6800008, api 1.4)
+Backend feature level: 3
+FEngine feature level: 1
+Renderer: Commands High watermark 0 KiB (0%), 7 commands, 64 bytes/command
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 17520 bytes
+[       OK ] MotionVectorsTest.FirstMoveAfterAddEntityAndSetScene (104 ms)
+[ RUN      ] MotionVectorsTest.TransformTransaction
+FEngine (64 bits) created at 0x5676ef5bc040 (threading is enabled)
+FEngine resolved backend: Vulkan
+Vulkan device driver: llvmpipe Mesa 26.0.8-1ubuntu0.3 (LLVM 21.1.8)
+Selected physical device 'llvmpipe (LLVM 21.1.8, 256 bits)' from 1 physical devices. (vendor 0x10005, device 0x0, driver 0x6800008, api 1.4)
+Backend feature level: 3
+FEngine feature level: 1
+Renderer: Commands High watermark 0 KiB (0%), 9 commands, 64 bytes/command
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 15192 bytes
+[       OK ] MotionVectorsTest.TransformTransaction (99 ms)
+[ RUN      ] MotionVectorsTest.TransformChangedAndRestored
+FEngine (64 bits) created at 0x5676ef5bc040 (threading is enabled)
+FEngine resolved backend: Vulkan
+Vulkan device driver: llvmpipe Mesa 26.0.8-1ubuntu0.3 (LLVM 21.1.8)
+Selected physical device 'llvmpipe (LLVM 21.1.8, 256 bits)' from 1 physical devices. (vendor 0x10005, device 0x0, driver 0x6800008, api 1.4)
+Backend feature level: 3
+FEngine feature level: 1
+Renderer: Commands High watermark 0 KiB (0%), 7 commands, 64 bytes/command
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 15192 bytes
+[       OK ] MotionVectorsTest.TransformChangedAndRestored (91 ms)
+[ RUN      ] MotionVectorsTest.TransformComponentDestroyed
+FEngine (64 bits) created at 0x5676ef5bc040 (threading is enabled)
+FEngine resolved backend: Vulkan
+Vulkan device driver: llvmpipe Mesa 26.0.8-1ubuntu0.3 (LLVM 21.1.8)
+Selected physical device 'llvmpipe (LLVM 21.1.8, 256 bits)' from 1 physical devices. (vendor 0x10005, device 0x0, driver 0x6800008, api 1.4)
+Backend feature level: 3
+FEngine feature level: 1
+Renderer: Commands High watermark 0 KiB (0%), 5 commands, 64 bytes/command
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 15192 bytes
+[       OK ] MotionVectorsTest.TransformComponentDestroyed (96 ms)
+[ RUN      ] MotionVectorsTest.PreviousPositionBehindCamera
+FEngine (64 bits) created at 0x5676ef5bc040 (threading is enabled)
+FEngine resolved backend: Vulkan
+Vulkan device driver: llvmpipe Mesa 26.0.8-1ubuntu0.3 (LLVM 21.1.8)
+Selected physical device 'llvmpipe (LLVM 21.1.8, 256 bits)' from 1 physical devices. (vendor 0x10005, device 0x0, driver 0x6800008, api 1.4)
+Backend feature level: 3
+FEngine feature level: 1
+Renderer: Commands High watermark 0 KiB (0%), 5 commands, 64 bytes/command
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 15192 bytes
+[       OK ] MotionVectorsTest.PreviousPositionBehindCamera (88 ms)
+[ RUN      ] MotionVectorsTest.TaaWithoutHistory
+FEngine (64 bits) created at 0x5676ef5bc040 (threading is enabled)
+FEngine resolved backend: Vulkan
+Vulkan device driver: llvmpipe Mesa 26.0.8-1ubuntu0.3 (LLVM 21.1.8)
+Selected physical device 'llvmpipe (LLVM 21.1.8, 256 bits)' from 1 physical devices. (vendor 0x10005, device 0x0, driver 0x6800008, api 1.4)
+Backend feature level: 3
+FEngine feature level: 1
+Renderer: Commands High watermark 0 KiB (0%), 5 commands, 64 bytes/command
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 15688 bytes
+[       OK ] MotionVectorsTest.TaaWithoutHistory (110 ms)
+[ RUN      ] MotionVectorsTest.TaaMotionAdaptiveAndDepthDisocclusion
+FEngine (64 bits) created at 0x5676ef5bc040 (threading is enabled)
+FEngine resolved backend: Vulkan
+Vulkan device driver: llvmpipe Mesa 26.0.8-1ubuntu0.3 (LLVM 21.1.8)
+Selected physical device 'llvmpipe (LLVM 21.1.8, 256 bits)' from 1 physical devices. (vendor 0x10005, device 0x0, driver 0x6800008, api 1.4)
+Backend feature level: 3
+FEngine feature level: 1
+Renderer: Commands High watermark 0 KiB (0%), 7 commands, 64 bytes/command
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 15688 bytes
+[       OK ] MotionVectorsTest.TaaMotionAdaptiveAndDepthDisocclusion (103 ms)
+[ RUN      ] MotionVectorsTest.TaaReprojectsMovingObject
+FEngine (64 bits) created at 0x5676ef5bc040 (threading is enabled)
+FEngine resolved backend: Vulkan
+Vulkan device driver: llvmpipe Mesa 26.0.8-1ubuntu0.3 (LLVM 21.1.8)
+Selected physical device 'llvmpipe (LLVM 21.1.8, 256 bits)' from 1 physical devices. (vendor 0x10005, device 0x0, driver 0x6800008, api 1.4)
+Backend feature level: 3
+FEngine feature level: 1
+Renderer: Commands High watermark 0 KiB (0%), 5 commands, 64 bytes/command
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 16184 bytes
+[       OK ] MotionVectorsTest.TaaReprojectsMovingObject (571 ms)
+[ RUN      ] MotionVectorsTest.AutomaticInstancing
+FEngine (64 bits) created at 0x5676ef5bc040 (threading is enabled)
+FEngine resolved backend: Vulkan
+Vulkan device driver: llvmpipe Mesa 26.0.8-1ubuntu0.3 (LLVM 21.1.8)
+Selected physical device 'llvmpipe (LLVM 21.1.8, 256 bits)' from 1 physical devices. (vendor 0x10005, device 0x0, driver 0x6800008, api 1.4)
+Backend feature level: 3
+FEngine feature level: 1
+Renderer: Commands High watermark 0 KiB (0%), 9 commands, 64 bytes/command
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 15192 bytes
+[       OK ] MotionVectorsTest.AutomaticInstancing (94 ms)
+[ RUN      ] MotionVectorsTest.ReadbackHook
+FEngine (64 bits) created at 0x5676ef5bc040 (threading is enabled)
+FEngine resolved backend: Vulkan
+Vulkan device driver: llvmpipe Mesa 26.0.8-1ubuntu0.3 (LLVM 21.1.8)
+Selected physical device 'llvmpipe (LLVM 21.1.8, 256 bits)' from 1 physical devices. (vendor 0x10005, device 0x0, driver 0x6800008, api 1.4)
+Backend feature level: 3
+FEngine feature level: 1
+Renderer: Commands High watermark 0 KiB (0%), 5 commands, 64 bytes/command
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 15296 bytes
+[       OK ] MotionVectorsTest.ReadbackHook (96 ms)
+[ RUN      ] MotionVectorsTest.DebugView
+FEngine (64 bits) created at 0x5676ef5bc040 (threading is enabled)
+FEngine resolved backend: Vulkan
+Vulkan device driver: llvmpipe Mesa 26.0.8-1ubuntu0.3 (LLVM 21.1.8)
+Selected physical device 'llvmpipe (LLVM 21.1.8, 256 bits)' from 1 physical devices. (vendor 0x10005, device 0x0, driver 0x6800008, api 1.4)
+Backend feature level: 3
+FEngine feature level: 1
+Renderer: Commands High watermark 0 KiB (0%), 7 commands, 64 bytes/command
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 15688 bytes
+[       OK ] MotionVectorsTest.DebugView (147 ms)
+[----------] 26 tests from MotionVectorsTest (3414 ms total)
+
+[----------] 4 tests from MaterialInstanceTest/SpecializedInstanceLifetimeTest
+[ RUN      ] MaterialInstanceTest/SpecializedInstanceLifetimeTest.DestroyInstanceKeepsMaterialDefinition/NoProgramCache_Single
+FEngine (64 bits) created at 0x5676ef5bc040 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1596 bytes
+[       OK ] MaterialInstanceTest/SpecializedInstanceLifetimeTest.DestroyInstanceKeepsMaterialDefinition/NoProgramCache_Single (839 ms)
+[ RUN      ] MaterialInstanceTest/SpecializedInstanceLifetimeTest.DestroyInstanceKeepsMaterialDefinition/NoProgramCache_Duplicated
+FEngine (64 bits) created at 0x5676ec6f3590 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1876 bytes
+[       OK ] MaterialInstanceTest/SpecializedInstanceLifetimeTest.DestroyInstanceKeepsMaterialDefinition/NoProgramCache_Duplicated (851 ms)
+[ RUN      ] MaterialInstanceTest/SpecializedInstanceLifetimeTest.DestroyInstanceKeepsMaterialDefinition/ProgramCache_Single
+FEngine (64 bits) created at 0x5676ef5bc040 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1596 bytes
+[       OK ] MaterialInstanceTest/SpecializedInstanceLifetimeTest.DestroyInstanceKeepsMaterialDefinition/ProgramCache_Single (828 ms)
+[ RUN      ] MaterialInstanceTest/SpecializedInstanceLifetimeTest.DestroyInstanceKeepsMaterialDefinition/ProgramCache_Duplicated
+FEngine (64 bits) created at 0x5676ef5bc040 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 1876 bytes
+[       OK ] MaterialInstanceTest/SpecializedInstanceLifetimeTest.DestroyInstanceKeepsMaterialDefinition/ProgramCache_Duplicated (839 ms)
+[----------] 4 tests from MaterialInstanceTest/SpecializedInstanceLifetimeTest (3359 ms total)
+
+[----------] Global test environment tear-down
+[==========] 402 tests from 41 test suites ran. (33888 ms total)
+[  PASSED  ] 401 tests.
+[  SKIPPED ] 1 test, listed below:
+[  SKIPPED ] MotionVectorsTest.CompileSharedMotionVectorsPrograms

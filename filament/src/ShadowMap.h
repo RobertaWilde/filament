@@ -18,6 +18,7 @@
 #define TNT_FILAMENT_DETAILS_SHADOWMAP_H
 
 #include "Culler.h"
+#include "ShadowCoverage.h"
 
 #include "components/LightManager.h"
 
@@ -147,7 +148,8 @@ public:
             CameraInfo const& camera,
             ShadowMapInfo const& shadowMapInfo,
             SceneInfo const& sceneInfo,
-            bool useDepthClamp) noexcept;
+            bool useDepthClamp,
+            ShadowCoverageResult const* coverage = nullptr) noexcept;
 
     ShaderParameters updateSpot(FEngine& engine,
             const FScene::LightSoa& lightData, size_t index,
@@ -179,6 +181,14 @@ public:
             assert_invariant(mOptions);
             return *mOptions;
     }
+
+    // Clamp a user-provided shadow-map size to a value that keeps the one-texel border and all
+    // texture-coordinate math well defined. Zero-sized maps degrade to the smallest usable map
+    // instead of underflowing unsigned dimensions.
+    static constexpr uint32_t getSafeMapSize(uint32_t const mapSize) noexcept {
+        return mapSize < 4u ? 4u : (mapSize > 65535u ? 65535u : mapSize);
+    }
+
     utils::Entity getLightEntity() const { return mLightEntity; }
     size_t getLightIndex() const { return mLightSoAIndex; }
     uint16_t getShadowIndex() const { return mShadowIndex; }
@@ -247,7 +257,8 @@ private:
             FLightManager::ShadowParams params,
             CameraInfo const& camera,
             SceneInfo const& sceneInfo,
-            bool useDepthClamp) noexcept;
+            bool useDepthClamp,
+            ShadowCoverageResult const* coverage = nullptr) noexcept;
 
     static math::mat4f applyLISPSM(math::mat4f& Wp,
             CameraInfo const& camera, FLightManager::ShadowParams const& params,

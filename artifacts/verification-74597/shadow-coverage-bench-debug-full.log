@@ -1,0 +1,34 @@
+2026-12-10T00:29:00+08:00
+Running ./out/cmake-debug/filament/benchmark/benchmark_filament
+Run on (16 X 3799.91 MHz CPU s)
+CPU Caches:
+  L1 Data 48 KiB (x8)
+  L1 Instruction 32 KiB (x8)
+  L2 Unified 1024 KiB (x8)
+  L3 Unified 32768 KiB (x1)
+Load Average: 4.12, 7.31, 5.75
+***WARNING*** Library was built as DEBUG. Timings may be affected.
+----------------------------------------------------------------------------------------------
+Benchmark                                                    Time             CPU   Iterations
+----------------------------------------------------------------------------------------------
+BM_ShadowCoverageStateless/min_time:0.500                 7106 ns         7103 ns        97481 one camera/cascade coverage, no history
+BM_ShadowCoverageStateless/min_time:0.500                 7051 ns         7051 ns        97481 one camera/cascade coverage, no history
+BM_ShadowCoverageStateless/min_time:0.500                 6884 ns         6883 ns        97481 one camera/cascade coverage, no history
+BM_ShadowCoverageStateless/min_time:0.500_mean            7014 ns         7012 ns            3 one camera/cascade coverage, no history
+BM_ShadowCoverageStateless/min_time:0.500_median          7051 ns         7051 ns            3 one camera/cascade coverage, no history
+BM_ShadowCoverageStateless/min_time:0.500_stddev           116 ns          115 ns            3 one camera/cascade coverage, no history
+BM_ShadowCoverageStateless/min_time:0.500_cv              1.65 %          1.63 %             3 one camera/cascade coverage, no history
+BM_ShadowCoverageStateful/min_time:0.500                  6978 ns         6978 ns        99577 one camera/cascade coverage, with hysteresis history
+BM_ShadowCoverageStateful/min_time:0.500                  6894 ns         6894 ns        99577 one camera/cascade coverage, with hysteresis history
+BM_ShadowCoverageStateful/min_time:0.500                  6891 ns         6890 ns        99577 one camera/cascade coverage, with hysteresis history
+BM_ShadowCoverageStateful/min_time:0.500_mean             6921 ns         6921 ns            3 one camera/cascade coverage, with hysteresis history
+BM_ShadowCoverageStateful/min_time:0.500_median           6894 ns         6894 ns            3 one camera/cascade coverage, with hysteresis history
+BM_ShadowCoverageStateful/min_time:0.500_stddev           49.6 ns         49.7 ns            3 one camera/cascade coverage, with hysteresis history
+BM_ShadowCoverageStateful/min_time:0.500_cv               0.72 %          0.72 %             3 one camera/cascade coverage, with hysteresis history
+BM_ShadowCoverageFourCascades/min_time:0.500             27855 ns        27853 ns        25242 items_per_second=143.609k/s four directional cascades per frame
+BM_ShadowCoverageFourCascades/min_time:0.500             27925 ns        27923 ns        25242 items_per_second=143.251k/s four directional cascades per frame
+BM_ShadowCoverageFourCascades/min_time:0.500             27890 ns        27890 ns        25242 items_per_second=143.419k/s four directional cascades per frame
+BM_ShadowCoverageFourCascades/min_time:0.500_mean        27890 ns        27889 ns            3 items_per_second=143.426k/s four directional cascades per frame
+BM_ShadowCoverageFourCascades/min_time:0.500_median      27890 ns        27890 ns            3 items_per_second=143.419k/s four directional cascades per frame
+BM_ShadowCoverageFourCascades/min_time:0.500_stddev       34.8 ns         34.9 ns            3 items_per_second=179.287/s four directional cascades per frame
+BM_ShadowCoverageFourCascades/min_time:0.500_cv           0.12 %          0.12 %             3 items_per_second=0.13% four directional cascades per frame

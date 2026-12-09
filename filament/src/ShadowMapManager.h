@@ -18,6 +18,7 @@
 #define TNT_FILAMENT_DETAILS_SHADOWMAPMANAGER_H
 
 #include "Culler.h"
+#include "ShadowCoverage.h"
 #include "ShadowMap.h"
 
 #include "components/RenderableManager.h"
@@ -170,6 +171,16 @@ public:
 
     bool hasSpotShadows() const { return mSpotShadowMapCount > 0; }
 
+    // Shadow coverage used by the directional cascade path. Exposed for diagnostics and tests.
+    ShadowCoverage& getShadowCoverage() noexcept { return mShadowCoverage; }
+    ShadowCoverage const& getShadowCoverage() const noexcept { return mShadowCoverage; }
+    ShadowCoverageResult const& getCascadeCoverage(size_t const index) const noexcept {
+        return mCascadeCoverage[index];
+    }
+    ShadowCoverageResult const& getFullViewCoverage() const noexcept {
+        return mCascadeCoverage[CONFIG_MAX_SHADOW_CASCADES];
+    }
+
     // for debugging only
     utils::FixedCapacityVector<Camera const*> getDirectionalShadowCameras() const noexcept;
 
@@ -298,6 +309,14 @@ private:
     backend::Handle<backend::HwBufferObject> mShadowUbh;
 
     ShadowMappingUniforms mShadowMappingUniforms{};
+
+    // One fixed-capacity coverage calculator for all cascades. Its history has a compile-time
+    // bound, so its memory does not scale with the number of lights.
+    ShadowCoverage mShadowCoverage;
+    // Slots [0, CONFIG_MAX_SHADOW_CASCADES) are cascades; the last slot is the full-view
+    // coverage used for the preliminary caster-culling update.
+    ShadowCoverageResult mCascadeCoverage[CONFIG_MAX_SHADOW_CASCADES + 1]{};
+    uint64_t mCoverageFrame = 0;
 
     ShadowMap::SceneInfo mSceneInfo{};
 

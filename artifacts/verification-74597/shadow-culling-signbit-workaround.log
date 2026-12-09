@@ -1,0 +1,73 @@
+Note: Google Test filter = FilamentTest.BoxCulling:FilamentTest.SphereCulling:ShadowTest.*:ShadowCoverageTest.*
+[==========] Running 18 tests from 3 test suites.
+[----------] Global test environment set-up.
+[----------] 3 tests from ShadowTest
+[ RUN      ] ShadowTest.DirectionalBoundsIgnoreDepthClampWhenUnsupported
+FEngine (64 bits) created at 0x59e302c64da0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Renderer: Commands High watermark 0 KiB (0%), 3 commands, 64 bytes/command
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 330536 bytes
+[       OK ] ShadowTest.DirectionalBoundsIgnoreDepthClampWhenUnsupported (48 ms)
+[ RUN      ] ShadowTest.VsmViewWithoutShadowsRendersLitMaterial
+FEngine (64 bits) created at 0x59e302c64da0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Renderer: Commands High watermark 0 KiB (0%), 5 commands, 64 bytes/command
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 15928 bytes
+[       OK ] ShadowTest.VsmViewWithoutShadowsRendersLitMaterial (1421 ms)
+[ RUN      ] ShadowTest.PcfViewRendersLitShadowReceiver
+FEngine (64 bits) created at 0x59e303e4f1c0 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Renderer: Commands High watermark 0 KiB (0%), 5 commands, 64 bytes/command
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 331320 bytes
+[       OK ] ShadowTest.PcfViewRendersLitShadowReceiver (872 ms)
+[----------] 3 tests from ShadowTest (2342 ms total)
+
+[----------] 13 tests from ShadowCoverageTest
+[ RUN      ] ShadowCoverageTest.AspectAndOrientationShareCoverage
+[       OK ] ShadowCoverageTest.AspectAndOrientationShareCoverage (0 ms)
+[ RUN      ] ShadowCoverageTest.MobileAndDesktopMapSizesShareCoverage
+[       OK ] ShadowCoverageTest.MobileAndDesktopMapSizesShareCoverage (0 ms)
+[ RUN      ] ShadowCoverageTest.GrazingViewKeepsAUsableRectangle
+[       OK ] ShadowCoverageTest.GrazingViewKeepsAUsableRectangle (0 ms)
+[ RUN      ] ShadowCoverageTest.ExtremeFrustumIsClampedAndFinite
+[       OK ] ShadowCoverageTest.ExtremeFrustumIsClampedAndFinite (0 ms)
+[ RUN      ] ShadowCoverageTest.ZeroSizedShadowMapDoesNotDivideByZero
+[       OK ] ShadowCoverageTest.ZeroSizedShadowMapDoesNotDivideByZero (0 ms)
+[ RUN      ] ShadowCoverageTest.ExtremeClipDistancesAreSanitized
+[       OK ] ShadowCoverageTest.ExtremeClipDistancesAreSanitized (0 ms)
+[ RUN      ] ShadowCoverageTest.NaNMatricesDegradeObservablyAndStayFinite
+[       OK ] ShadowCoverageTest.NaNMatricesDegradeObservablyAndStayFinite (0 ms)
+[ RUN      ] ShadowCoverageTest.EmptySceneFallsBackWithoutCrash
+[       OK ] ShadowCoverageTest.EmptySceneFallsBackWithoutCrash (0 ms)
+[ RUN      ] ShadowCoverageTest.HistoryPreventsPoppingWhenCameraMoves
+[       OK ] ShadowCoverageTest.HistoryPreventsPoppingWhenCameraMoves (0 ms)
+[ RUN      ] ShadowCoverageTest.HistoryConvergesAfterShrink
+[       OK ] ShadowCoverageTest.HistoryConvergesAfterShrink (0 ms)
+[ RUN      ] ShadowCoverageTest.ConcurrentComputeAndSnapshotHaveNoRaces
+[       OK ] ShadowCoverageTest.ConcurrentComputeAndSnapshotHaveNoRaces (36 ms)
+[ RUN      ] ShadowCoverageTest.FixedStorageBudgetIsEnforced
+[       OK ] ShadowCoverageTest.FixedStorageBudgetIsEnforced (0 ms)
+[ RUN      ] ShadowCoverageTest.PerFrameCostStaysBelowShadowPassBudget
+[ShadowCoverage] per-cascade compute: best=6.010 us avg=6.662 us (absolute gate 200 us, component is called once per cascade)
+[       OK ] ShadowCoverageTest.PerFrameCostStaysBelowShadowPassBudget (14 ms)
+[----------] 13 tests from ShadowCoverageTest (53 ms total)
+
+[----------] 2 tests from FilamentTest
+[ RUN      ] FilamentTest.BoxCulling
+[       OK ] FilamentTest.BoxCulling (0 ms)
+[ RUN      ] FilamentTest.SphereCulling
+[       OK ] FilamentTest.SphereCulling (0 ms)
+[----------] 2 tests from FilamentTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 18 tests from 3 test suites ran. (2395 ms total)
+[  PASSED  ] 18 tests.

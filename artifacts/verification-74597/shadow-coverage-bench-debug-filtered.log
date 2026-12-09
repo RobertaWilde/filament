@@ -1,0 +1,25 @@
+2026-12-10T00:42:49+08:00
+Running ./out/cmake-debug/filament/benchmark/benchmark_filament
+Run on (16 X 3799.91 MHz CPU s)
+CPU Caches:
+  L1 Data 48 KiB (x8)
+  L1 Instruction 32 KiB (x8)
+  L2 Unified 1024 KiB (x8)
+  L3 Unified 32768 KiB (x1)
+Load Average: 2.63, 3.21, 3.70
+***WARNING*** Library was built as DEBUG. Timings may be affected.
+----------------------------------------------------------------------------------------------
+Benchmark                                                    Time             CPU   Iterations
+----------------------------------------------------------------------------------------------
+BM_ShadowCoverageStateless/min_time:0.500                 7133 ns         7132 ns        98578 one camera/cascade coverage, no history
+BM_ShadowCoverageStateless/min_time:0.500                 7222 ns         7220 ns        98578 one camera/cascade coverage, no history
+BM_ShadowCoverageStateless/min_time:0.500_mean            7177 ns         7176 ns            2 one camera/cascade coverage, no history
+BM_ShadowCoverageStateless/min_time:0.500_median          7177 ns         7176 ns            2 one camera/cascade coverage, no history
+BM_ShadowCoverageStateless/min_time:0.500_stddev          63.3 ns         61.7 ns            2 one camera/cascade coverage, no history
+BM_ShadowCoverageStateless/min_time:0.500_cv              0.88 %          0.86 %             2 one camera/cascade coverage, no history
+BM_ShadowCoverageFourCascades/min_time:0.500             29042 ns        29039 ns        24337 items_per_second=137.744k/s four directional cascades per frame
+BM_ShadowCoverageFourCascades/min_time:0.500             28947 ns        28911 ns        24337 items_per_second=138.355k/s four directional cascades per frame
+BM_ShadowCoverageFourCascades/min_time:0.500_mean        28994 ns        28975 ns            2 items_per_second=138.049k/s four directional cascades per frame
+BM_ShadowCoverageFourCascades/min_time:0.500_median      28994 ns        28975 ns            2 items_per_second=138.049k/s four directional cascades per frame
+BM_ShadowCoverageFourCascades/min_time:0.500_stddev       67.1 ns         90.7 ns            2 items_per_second=432.149/s four directional cascades per frame
+BM_ShadowCoverageFourCascades/min_time:0.500_cv           0.23 %          0.31 %             2 items_per_second=0.31% four directional cascades per frame
