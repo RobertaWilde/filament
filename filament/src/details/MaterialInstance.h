@@ -19,6 +19,7 @@
 
 #include "downcast.h"
 #include "LocalProgramCache.h"
+#include "MaterialParameterValidator.h"
 #include "UniformBuffer.h"
 
 #include "details/BufferAllocator.h"
@@ -292,10 +293,12 @@ private:
     LocalProgramCache const& getPrograms() const noexcept;
 
     template<size_t Size>
-    void setParameterUntypedImpl(std::string_view name, const void* value);
+    void setParameterUntypedImpl(std::string_view name, const void* value,
+            MaterialParameterValidator::Value const& validationValue);
 
     template<size_t Size>
-    void setParameterUntypedImpl(std::string_view name, const void* value, size_t count);
+    void setParameterUntypedImpl(std::string_view name, const void* value, size_t count,
+            MaterialParameterValidator::Value const& validationValue);
 
     template<typename T>
     void setParameterImpl(std::string_view name, T const& value);

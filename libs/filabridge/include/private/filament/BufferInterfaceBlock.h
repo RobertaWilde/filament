@@ -177,6 +177,11 @@ public:
         return mInfoMap.find(name) != mInfoMap.end();
     }
 
+    FieldInfo const* findFieldInfo(std::string_view name) const noexcept {
+        auto const it = mInfoMap.find(name);
+        return it == mInfoMap.end() ? nullptr : &mFieldInfoList[it->second];
+    }
+
     bool isEmpty() const noexcept { return mFieldInfoList.empty(); }
 
     bool isEmptyForFeatureLevel(backend::FeatureLevel featureLevel) const noexcept;

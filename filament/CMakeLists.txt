@@ -96,6 +96,7 @@ set(SRCS
         src/MaterialInstance.cpp
         src/MaterialInstanceManager.cpp
         src/MaterialParser.cpp
+        src/MaterialParameterValidator.cpp
         src/MorphTargetBuffer.cpp
         src/PostProcessManager.cpp
         src/ProgramSlotMap.cpp
@@ -197,6 +198,7 @@ set(PRIVATE_HDRS
         src/MaterialCache.h
         src/MaterialDefinition.h
         src/MaterialParser.h
+        src/MaterialParameterValidator.h
         src/LocalProgramCache.h
         src/MaterialInstanceManager.h
         src/PIDController.h

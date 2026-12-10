@@ -42,6 +42,7 @@
 #include <utils/CString.h>
 #include <utils/debug.h>
 #include <utils/Logger.h>
+#include <utils/Mutex.h>
 #include <utils/ostream.h>
 #include <utils/Panic.h>
 
@@ -317,12 +318,14 @@ void FMaterialInstance::setParameter(std::string_view const name,
         Handle<HwTexture> texture, SamplerParams const params) {
     auto const binding = mMaterial->getSamplerBinding(name);
 
+    utils::LockGuard const lock(mMaterial->getParameterWriteLock());
     mDescriptorSet.setSampler(mMaterial->getDescriptorSetLayout(),
         binding, texture, params);
 }
 
 void FMaterialInstance::setParameterImpl(std::string_view const name,
         FTexture const* texture, TextureSampler const& sampler) {
+    utils::LockGuard const lock(mMaterial->getParameterWriteLock());
 
 #ifndef NDEBUG
     // Per GLES3.x specification, depth texture can't be filtered unless in compare mode.

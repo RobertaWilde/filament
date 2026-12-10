@@ -19,6 +19,7 @@
 
 #include "downcast.h"
 #include "LocalProgramCache.h"
+#include "MaterialParameterValidator.h"
 
 #include "details/MaterialInstance.h"
 
@@ -83,6 +84,14 @@ public:
     // return the uniform interface block for this material
     const BufferInterfaceBlock& getUniformInterfaceBlock() const noexcept {
         return mDefinition.uniformInterfaceBlock;
+    }
+
+    MaterialParameterValidator const& getParameterValidator() const noexcept {
+        return mParameterValidator;
+    }
+
+    utils::Mutex& getParameterWriteLock() const noexcept {
+        return mParameterWriteLock;
     }
 
     DescriptorSetLayout const& getPerViewDescriptorSetLayout() const noexcept {
@@ -302,6 +311,8 @@ private:
     bool computeHasMotionVectorsVariant() const noexcept;
 
     MaterialDefinition const& mDefinition;
+    MaterialParameterValidator mParameterValidator;
+    mutable utils::Mutex mParameterWriteLock;
 
     bool mIsDefaultMaterial = false;
 

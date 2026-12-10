@@ -1265,7 +1265,7 @@ FrameGraphId<FrameGraphTexture> PostProcessManager::screenSpaceAmbientOcclusion(
                 mi->setParameter("projectionScaleRadius", projectionScale * options.radius);
                 mi->setParameter("positionParams",
                         float2{ invProjection[0][0], invProjection[1][1] } * 2.0f);
-                mi->setParameter("maxLevel", uint32_t(levelCount - 1));
+                mi->setParameter("maxLevel", static_cast<int32_t>(levelCount - 1));
                 mi->setParameter("invFarPlane", 1.0f / -cameraInfo.zf);
                 mi->setParameter("ssctShadowDistance", options.ssct.shadowDistance);
                 mi->setParameter("ssctConeAngleTangeant",
@@ -1404,7 +1404,7 @@ FrameGraphId<FrameGraphTexture> PostProcessManager::bilateralBlurPass(FrameGraph
                 mi->setParameter("ssao", ssao, { /* only reads level 0 */ });
                 mi->setParameter("axis", axis / float2{desc.width, desc.height});
                 mi->setParameter("kernel", kGaussianSamples, kGaussianCount);
-                mi->setParameter("sampleCount", kGaussianCount);
+                mi->setParameter("sampleCount", static_cast<int32_t>(kGaussianCount));
                 mi->setParameter("farPlaneOverEdgeDistance", -zf / config.bilateralThreshold);
 
                 mi->commit(driver, getUboManager());
@@ -1589,7 +1589,7 @@ FrameGraphId<FrameGraphTexture> PostProcessManager::gaussianBlurPass(FrameGraph&
                         .filterMag = SamplerMagFilter::LINEAR,
                         .filterMin = SamplerMinFilter::LINEAR_MIPMAP_NEAREST
                     });
-                    mi->setParameter("reinhard", reinhard ? uint32_t(1) : uint32_t(0));
+                    mi->setParameter("reinhard", reinhard ? int32_t(1) : int32_t(0));
                     mi->setParameter("count", int32_t(m));
                     mi->setParameter("kernel", kernel, m);
                 };
@@ -2436,7 +2436,7 @@ FrameGraphId<FrameGraphTexture> PostProcessManager::downscalePass(FrameGraph& fg
                         .filterMag = SamplerMagFilter::LINEAR,
                         .filterMin = SamplerMinFilter::LINEAR
                 });
-                mi->setParameter("level", 0);
+                mi->setParameter("level", 0.0f);
                 mi->setParameter("threshold", threshold ? 1.0f : 0.0f);
                 mi->setParameter("fireflies", fireflies ? 1.0f : 0.0f);
                 mi->setParameter("invHighlight", std::isinf(highlight) ? 0.0f : 1.0f / highlight);
@@ -3247,8 +3247,8 @@ FMaterialInstance* PostProcessManager::configureColorGradingMaterial(backend::Dr
     float4 const vignetteParameters = getVignetteParameters(vignetteOptions, width, height);
     mi->setParameter("vignette", vignetteParameters);
     mi->setParameter("vignetteColor", vignetteOptions.color);
-    mi->setParameter("dithering", colorGradingConfig.dithering);
-    mi->setParameter("outputLuminance", colorGradingConfig.outputLuminance);
+    mi->setParameter("dithering", int32_t(colorGradingConfig.dithering));
+    mi->setParameter("outputLuminance", int32_t(colorGradingConfig.outputLuminance));
     mi->setParameter("temporalNoise", temporalNoise);
 
     return mi;
@@ -4389,9 +4389,9 @@ FrameGraphId<FrameGraphTexture> PostProcessManager::debugDisplayShadowTexture(
                     mi->setParameter("shadowmap", in, SamplerParams{
                         .filterMin = SamplerMinFilter::NEAREST_MIPMAP_NEAREST });
                     mi->setParameter("scale", s);
-                    mi->setParameter("layer", (uint32_t)layer);
-                    mi->setParameter("level", (uint32_t)level);
-                    mi->setParameter("channel", (uint32_t)channel);
+                    mi->setParameter("layer", static_cast<int32_t>(layer));
+                    mi->setParameter("level", static_cast<int32_t>(level));
+                    mi->setParameter("channel", static_cast<int32_t>(channel));
                     mi->setParameter("power", power);
                     commitAndRenderFullScreenQuad(driver, out, mi);
                     unbindAllDescriptorSets(driver);

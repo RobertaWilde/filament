@@ -343,21 +343,30 @@ TEST(MaterialInstanceTest, ParameterLargerThanFieldIsRejected) {
 
 #if GTEST_HAS_EXCEPTIONS
     // These stay inside the buffer but overrun the next field.
-    EXPECT_THROW(instance->setParameter("f", math::float4{ 9.0f }), utils::PreconditionPanic);
+    EXPECT_NO_THROW(instance->setParameter("f", math::float4{ 9.0f }));
     EXPECT_EQ(instance->getParameter<float>("g"), 3.0f);
-    EXPECT_THROW(instance->setParameter("f", math::float2{}), utils::PreconditionPanic);
-    EXPECT_THROW(instance->setParameter("f", math::mat3f{}), utils::PreconditionPanic);
-    EXPECT_THROW(instance->setParameter("m", math::mat4f{}), utils::PreconditionPanic);
-    EXPECT_THROW(instance->setParameter("f", two, 2), utils::PreconditionPanic);
+    EXPECT_EQ(instance->getParameter<float>("f"), 1.0f);
+    EXPECT_NO_THROW(instance->setParameter("f", math::float2{}));
+    EXPECT_EQ(instance->getParameter<float>("f"), 1.0f);
+    EXPECT_NO_THROW(instance->setParameter("f", math::mat3f{}));
+    EXPECT_EQ(instance->getParameter<float>("f"), 1.0f);
+    EXPECT_NO_THROW(instance->setParameter("m", math::mat4f{}));
+    EXPECT_EQ(instance->getParameter<math::mat3f>("m"), math::mat3f{ 3.0f });
+    EXPECT_NO_THROW(instance->setParameter("f", two, 2));
+    EXPECT_EQ(instance->getParameter<float>("g"), 3.0f);
+    EXPECT_EQ(instance->getParameter<float>("f"), 1.0f);
     math::mat3f const mats[2] = {};
-    EXPECT_THROW(instance->setParameter("m", mats, 2), utils::PreconditionPanic);
+    EXPECT_NO_THROW(instance->setParameter("m", mats, 2));
+    EXPECT_EQ(instance->getParameter<math::mat3f>("m"), math::mat3f{ 3.0f });
+    EXPECT_EQ(instance->getParameter<float>("a"), 1.0f);
     EXPECT_THROW(instance->getParameter<math::float4>("f"), utils::PreconditionPanic);
     EXPECT_THROW(instance->getParameter<math::mat3f>("f"), utils::PreconditionPanic);
     EXPECT_THROW(instance->getParameter<math::mat4f>("m"), utils::PreconditionPanic);
 
     // This one runs past the end of the buffer.
     float const three[3] = { 1.0f, 2.0f, 3.0f };
-    EXPECT_THROW(instance->setParameter("a", three, 3), utils::PreconditionPanic);
+    EXPECT_NO_THROW(instance->setParameter("a", three, 3));
+    EXPECT_EQ(instance->getParameter<float>("a"), 1.0f);
 #endif
 
     engine->destroy(instance);

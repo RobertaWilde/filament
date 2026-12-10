@@ -167,6 +167,7 @@ Material* Material::Builder::build(Engine& engine) const {
 
 FMaterial::FMaterial(FEngine& engine, const Builder& builder, MaterialDefinition const& definition)
         : mDefinition(definition),
+          mParameterValidator(mDefinition.uniformInterfaceBlock),
           mIsDefaultMaterial(builder->mDefaultMaterial),
           mUseUboBatching(shouldEnableBatching(engine, builder->mUboBatchingMode,
                   definition.materialDomain)),

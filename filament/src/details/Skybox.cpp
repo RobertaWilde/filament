@@ -111,8 +111,8 @@ FSkybox::FSkybox(FEngine& engine, const Builder& builder) noexcept
     auto *pInstance = static_cast<MaterialInstance*>(mSkyboxMaterialInstance);
     FTexture const* texture = mSkyboxTexture ? mSkyboxTexture : engine.getDummyCubemap();
     pInstance->setParameter("skybox", texture, sampler);
-    pInstance->setParameter("showSun", builder->mShowSun);
-    pInstance->setParameter("constantColor", mSkyboxTexture == nullptr);
+    pInstance->setParameter("showSun", int32_t(builder->mShowSun));
+    pInstance->setParameter("constantColor", int32_t(mSkyboxTexture == nullptr));
     pInstance->setParameter("color", builder->mColor);
 
     mSkybox = engine.getEntityManager().create();

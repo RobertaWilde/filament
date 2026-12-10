@@ -16,6 +16,8 @@
 
 #include "details/MaterialInstance.h"
 
+#include "MaterialParameterValidator.h"
+
 #include "details/Material.h"
 
 #include <private/filament/BufferInterfaceBlock.h>
@@ -28,6 +30,9 @@
 
 #include <utils/compiler.h>
 #include <utils/debug.h>
+#include <utils/Logger.h>
+#include <utils/Mutex.h>
+#include <utils/ostream.h>
 #include <utils/Panic.h>
 
 #include <math/mat3.h>
@@ -61,6 +66,103 @@ bool fitsInField(BufferInterfaceBlock::FieldInfo const& info, size_t const size,
     return size <= extent && count - 1 <= (extent - size) / stride;
 }
 
+template<typename T>
+constexpr MaterialParameterValidator::ValueType parameterValueType() noexcept {
+    using ValueType = MaterialParameterValidator::ValueType;
+    if constexpr (std::is_same_v<T, bool>) {
+        return ValueType::Bool;
+    } else if constexpr (std::is_same_v<T, math::bool2>) {
+        return ValueType::Bool2;
+    } else if constexpr (std::is_same_v<T, math::bool3>) {
+        return ValueType::Bool3;
+    } else if constexpr (std::is_same_v<T, math::bool4>) {
+        return ValueType::Bool4;
+    } else if constexpr (std::is_same_v<T, float>) {
+        return ValueType::Float;
+    } else if constexpr (std::is_same_v<T, math::float2>) {
+        return ValueType::Float2;
+    } else if constexpr (std::is_same_v<T, math::float3>) {
+        return ValueType::Float3;
+    } else if constexpr (std::is_same_v<T, math::float4>) {
+        return ValueType::Float4;
+    } else if constexpr (std::is_same_v<T, int32_t>) {
+        return ValueType::Int;
+    } else if constexpr (std::is_same_v<T, math::int2>) {
+        return ValueType::Int2;
+    } else if constexpr (std::is_same_v<T, math::int3>) {
+        return ValueType::Int3;
+    } else if constexpr (std::is_same_v<T, math::int4>) {
+        return ValueType::Int4;
+    } else if constexpr (std::is_same_v<T, uint32_t>) {
+        return ValueType::UInt;
+    } else if constexpr (std::is_same_v<T, math::uint2>) {
+        return ValueType::UInt2;
+    } else if constexpr (std::is_same_v<T, math::uint3>) {
+        return ValueType::UInt3;
+    } else if constexpr (std::is_same_v<T, math::uint4>) {
+        return ValueType::UInt4;
+    } else if constexpr (std::is_same_v<T, math::mat3f>) {
+        return ValueType::Mat3;
+    } else if constexpr (std::is_same_v<T, math::mat4f>) {
+        return ValueType::Mat4;
+    } else {
+        return ValueType::Unknown;
+    }
+}
+
+template<typename T>
+MaterialParameterValidator::Value makeParameterValue(T const& value) noexcept {
+    return { parameterValueType<T>(), &value, 1, sizeof(T) };
+}
+
+template<typename T>
+MaterialParameterValidator::Value makeParameterArrayValue(T const* values, size_t count) noexcept {
+    return { parameterValueType<T>(), values, count, sizeof(T) };
+}
+
+void logRejectedParameter(FMaterialInstance const* instance, std::string_view const name,
+        MaterialParameterValidator::Report const& report) noexcept {
+    utils::CString const parameterName{ name };
+    utils::slog.e << "Rejected material parameter \"" << parameterName.c_str_safe()
+                  << "\" on material \"" << instance->getMaterial()->getName().c_str_safe()
+                  << "\": " << MaterialParameterValidator::toString(report.status);
+    if (report.elementIndex != SIZE_MAX) {
+        utils::slog.e << " (element " << report.elementIndex;
+        if (report.componentIndex != SIZE_MAX) {
+            utils::slog.e << ", component " << report.componentIndex;
+        }
+        utils::slog.e << ", observed " << report.observed << ')';
+    }
+    utils::slog.e << utils::io::endl;
+}
+
+bool validateParameterWrite(FMaterialInstance const* instance, std::string_view const name,
+        BufferInterfaceBlock::FieldInfo const& info,
+        MaterialParameterValidator::Value const& value) noexcept {
+    auto const report =
+            instance->getMaterial()->getParameterValidator().validateField(info, value);
+    if (UTILS_LIKELY(report.accepted())) {
+        return true;
+    }
+    logRejectedParameter(instance, name, report);
+    return false;
+}
+
+void logLayoutRejection(FMaterialInstance const* instance, std::string_view const name,
+        size_t const valueSize, size_t const count) noexcept {
+    utils::CString const parameterName{ name };
+    utils::slog.e << "Rejected material parameter \"" << parameterName.c_str_safe()
+                  << "\" on material \"" << instance->getMaterial()->getName().c_str_safe()
+                  << "\": value does not fit (element size " << valueSize
+                  << ", count " << count << ')' << utils::io::endl;
+}
+
+BufferInterfaceBlock::FieldInfo const* findParameterField(
+        FMaterialInstance const* instance, std::string_view const name) noexcept {
+    auto const& block = instance->getMaterial()->getUniformInterfaceBlock();
+    return block.findFieldInfo(name);
+}
+
 } // anonymous namespace
 
 // ------------------------------------------------------------------------------------------------
@@ -69,11 +171,23 @@ bool fitsInField(BufferInterfaceBlock::FieldInfo const& info, size_t const size,
 // vec4<float>. This must not be inlined (this is the whole point).
 template<size_t Size>
 UTILS_NOINLINE
-void FMaterialInstance::setParameterUntypedImpl(std::string_view const name, const void* value) {
-    auto const* info = mMaterial->getUniformInterfaceBlock().getFieldInfo(name);
-    FILAMENT_CHECK_PRECONDITION(fitsInField(*info, Size, 1))
-            << "value does not fit parameter \"" << name << "\"";
+void FMaterialInstance::setParameterUntypedImpl(std::string_view const name, const void* value,
+        MaterialParameterValidator::Value const& validationValue) {
+    auto const* info = findParameterField(this, name);
+    if (info == nullptr) {
+        auto const report = mMaterial->getParameterValidator().validate(name, validationValue);
+        logRejectedParameter(this, name, report);
+        return;
+    }
+    if (!validateParameterWrite(this, name, *info, validationValue)) {
+        return;
+    }
+    if (!fitsInField(*info, Size, 1)) {
+        logLayoutRejection(this, name, Size, 1);
+        return;
+    }
     // handles specialization for mat3f
+    utils::LockGuard const lock(mMaterial->getParameterWriteLock());
     mUniforms.setUniformUntyped<Size>(info->getBufferOffset(), value);
 }
 
@@ -84,16 +198,29 @@ template<typename T>
 UTILS_ALWAYS_INLINE
 inline void FMaterialInstance::setParameterImpl(std::string_view const name, T const& value) {
     static_assert(!std::is_same_v<T, mat3f>);
-    setParameterUntypedImpl<sizeof(T)>(name, &value);
+    setParameterUntypedImpl<sizeof(T)>(name, &value, makeParameterValue(value));
 }
 
 // specialization for mat3f
 template<>
 inline void FMaterialInstance::setParameterImpl(std::string_view const name, mat3f const& value) {
-    auto const* info = mMaterial->getUniformInterfaceBlock().getFieldInfo(name);
+    auto const* info = findParameterField(this, name);
+    if (info == nullptr) {
+        MaterialParameterValidator::Value const validationValue = makeParameterValue(value);
+        auto const report = mMaterial->getParameterValidator().validate(name, validationValue);
+        logRejectedParameter(this, name, report);
+        return;
+    }
+    MaterialParameterValidator::Value const validationValue = makeParameterValue(value);
+    if (!validateParameterWrite(this, name, *info, validationValue)) {
+        return;
+    }
     // written as an array of three float3
-    FILAMENT_CHECK_PRECONDITION(fitsInField(*info, sizeof(float3), 3))
-            << "value does not fit parameter \"" << name << "\"";
+    if (!fitsInField(*info, sizeof(float3), 3)) {
+        logLayoutRejection(this, name, sizeof(float3), 3);
+        return;
+    }
+    utils::LockGuard const lock(mMaterial->getParameterWriteLock());
     mUniforms.setUniform(info->getBufferOffset(), value);
 }
 
@@ -102,10 +229,22 @@ inline void FMaterialInstance::setParameterImpl(std::string_view const name, mat
 template<size_t Size>
 UTILS_NOINLINE
 void FMaterialInstance::setParameterUntypedImpl(std::string_view const name,
-        const void* value, size_t const count) {
-    auto const* info = mMaterial->getUniformInterfaceBlock().getFieldInfo(name);
-    FILAMENT_CHECK_PRECONDITION(fitsInField(*info, Size, count))
-            << "values do not fit parameter \"" << name << "\"";
+        const void* value, size_t const count,
+        MaterialParameterValidator::Value const& validationValue) {
+    auto const* info = findParameterField(this, name);
+    if (info == nullptr) {
+        auto const report = mMaterial->getParameterValidator().validate(name, validationValue);
+        logRejectedParameter(this, name, report);
+        return;
+    }
+    if (!validateParameterWrite(this, name, *info, validationValue)) {
+        return;
+    }
+    if (!fitsInField(*info, Size, count)) {
+        logLayoutRejection(this, name, Size, count);
+        return;
+    }
+    utils::LockGuard const lock(mMaterial->getParameterWriteLock());
     mUniforms.setUniformArrayUntyped<Size>(info->getBufferOffset(), value, count);
 }
 
@@ -114,7 +253,7 @@ UTILS_ALWAYS_INLINE
 inline void FMaterialInstance::setParameterImpl(std::string_view const name,
         const T* value, size_t const count) {
     static_assert(!std::is_same_v<T, mat3f>);
-    setParameterUntypedImpl<sizeof(T)>(name, value, count);
+    setParameterUntypedImpl<sizeof(T)>(name, value, count, makeParameterArrayValue(value, count));
 }
 
 // ------------------------------------------------------------------------------------------------
@@ -233,7 +372,8 @@ T FMaterialInstance::getParameterImpl(std::string_view const name) const {
     FILAMENT_CHECK_PRECONDITION(
             fitsInField(*info, isMat3 ? sizeof(float4) : sizeof(T), isMat3 ? 3 : 1))
             << "parameter \"" << name << "\" is smaller than the requested type";
-    return downcast(this)->getUniformBuffer().getUniform<T>(info->getBufferOffset());
+    utils::LockGuard const lock(mMaterial->getParameterWriteLock());
+    return mUniforms.getUniform<T>(info->getBufferOffset());
 }
 
 template<typename T>
