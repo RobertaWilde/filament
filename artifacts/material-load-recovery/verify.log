@@ -1,0 +1,48 @@
+ninja: no work to do.
+Note: Google Test filter = ResourceLoadRecoveryTest.*
+[==========] Running 6 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 6 tests from ResourceLoadRecoveryTest
+[ RUN      ] ResourceLoadRecoveryTest.ResumesInterruptedOutOfOrderLoadAndVerifiesPackage
+[       OK ] ResourceLoadRecoveryTest.ResumesInterruptedOutOfOrderLoadAndVerifiesPackage (1 ms)
+[ RUN      ] ResourceLoadRecoveryTest.BudgetRejectsOversizedPackageBeforeAllocation
+[       OK ] ResourceLoadRecoveryTest.BudgetRejectsOversizedPackageBeforeAllocation (0 ms)
+[ RUN      ] ResourceLoadRecoveryTest.ValidatesManifestAndChunkBoundaries
+[       OK ] ResourceLoadRecoveryTest.ValidatesManifestAndChunkBoundaries (0 ms)
+[ RUN      ] ResourceLoadRecoveryTest.FinalChecksumRejectsTamperedPackage
+[       OK ] ResourceLoadRecoveryTest.FinalChecksumRejectsTamperedPackage (0 ms)
+[ RUN      ] ResourceLoadRecoveryTest.FileBackedRecoveryFallsBackAndRepairsHalfWrittenState
+[       OK ] ResourceLoadRecoveryTest.FileBackedRecoveryFallsBackAndRepairsHalfWrittenState (2 ms)
+[ RUN      ] ResourceLoadRecoveryTest.CorruptAllJournalsIsRejected
+[       OK ] ResourceLoadRecoveryTest.CorruptAllJournalsIsRejected (0 ms)
+[----------] 6 tests from ResourceLoadRecoveryTest (3 ms total)
+
+[----------] Global test environment tear-down
+[==========] 6 tests from 1 test suite ran. (3 ms total)
+[  PASSED  ] 6 tests.
+Note: Google Test filter = glTFIOTest.FileSystemTextureUsesBoundedResourceRecovery
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from glTFIOTest
+[ RUN      ] glTFIOTest.FileSystemTextureUsesBoundedResourceRecovery
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+FEngine (64 bits) created at 0x582434a69630 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+gltfio: Auto-loading resources from the filesystem is deprecated. Please manually load bytes and use ResourceLoader::addResourceData.
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 2708 bytes
+[       OK ] glTFIOTest.FileSystemTextureUsesBoundedResourceRecovery (175 ms)
+[----------] 1 test from glTFIOTest (175 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (175 ms total)
+[  PASSED  ] 1 test.

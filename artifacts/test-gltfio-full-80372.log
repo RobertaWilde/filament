@@ -1,0 +1,1432 @@
+[==========] Running 82 tests from 5 test suites.
+[----------] Global test environment set-up.
+[----------] 71 tests from glTFIOTest
+[ RUN      ] glTFIOTest.AnimatedMorphCubeMaterials
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+FEngine (64 bits) created at 0x5a2f878ac670 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 2644 bytes
+[       OK ] glTFIOTest.AnimatedMorphCubeMaterials (216 ms)
+[ RUN      ] glTFIOTest.ClearCoatPicksUbershader
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+FEngine (64 bits) created at 0x5a2f878ac670 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 2860 bytes
+[       OK ] glTFIOTest.ClearCoatPicksUbershader (62 ms)
+[ RUN      ] glTFIOTest.StbProviderCancelFreesDecodedTextureWithStbAllocator
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+FEngine (64 bits) created at 0x5a2f878ac670 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 2708 bytes
+[       OK ] glTFIOTest.StbProviderCancelFreesDecodedTextureWithStbAllocator (60 ms)
+[ RUN      ] glTFIOTest.AnimatedMorphCubeTransforms
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+FEngine (64 bits) created at 0x5a2f878ac670 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 2644 bytes
+[       OK ] glTFIOTest.AnimatedMorphCubeTransforms (55 ms)
+[ RUN      ] glTFIOTest.AnimatedMorphCubeRenderables
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+FEngine (64 bits) created at 0x5a2f878ac670 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 2644 bytes
+[       OK ] glTFIOTest.AnimatedMorphCubeRenderables (69 ms)
+[ RUN      ] glTFIOTest.DamagedHelmetWebpMaterials
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+FEngine (64 bits) created at 0x5a2f878ac670 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 2644 bytes
+[       OK ] glTFIOTest.DamagedHelmetWebpMaterials (55 ms)
+[ RUN      ] glTFIOTest.MeshoptAllocationFailureRejectsGracefully
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Failed cgltf validation.
+FEngine (64 bits) created at 0x5a2f878ac670 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 2644 bytes
+[       OK ] glTFIOTest.MeshoptAllocationFailureRejectsGracefully (56 ms)
+[ RUN      ] glTFIOTest.MeshoptRejectsInvalidTrianglesCount
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Failed cgltf validation.
+FEngine (64 bits) created at 0x5a2f878ac670 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 2644 bytes
+[       OK ] glTFIOTest.MeshoptRejectsInvalidTrianglesCount (55 ms)
+[ RUN      ] glTFIOTest.MeshoptRejectsInvalidTrianglesStride
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Failed cgltf validation.
+FEngine (64 bits) created at 0x5a2f878ac670 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 2644 bytes
+[       OK ] glTFIOTest.MeshoptRejectsInvalidTrianglesStride (55 ms)
+[ RUN      ] glTFIOTest.MeshoptRejectsInvalidIndicesStride
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Failed cgltf validation.
+FEngine (64 bits) created at 0x5a2f878ac670 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 2644 bytes
+[       OK ] glTFIOTest.MeshoptRejectsInvalidIndicesStride (60 ms)
+[ RUN      ] glTFIOTest.MeshoptPreconditions
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+gltfio: meshopt decompression failed, invalid attributes stride.
+gltfio: meshopt decompression failed, invalid attributes stride.
+gltfio: meshopt decompression failed, count must be divisible by 3 for TRIANGLES mode.
+gltfio: meshopt decompression failed, stride must be 2 or 4 for index decoding.
+gltfio: meshopt decompression failed, stride must be 2 or 4 for index decoding.
+gltfio: meshopt decompression failed, stride must be 2 or 4 for index decoding.
+gltfio: meshopt decompression failed, stride must be 2 or 4 for index decoding.
+gltfio: meshopt decompression failed, filter is not allowed for index decoding.
+gltfio: meshopt decompression failed, filter is not allowed for index decoding.
+gltfio: meshopt decompression failed, unsupported mode (0).
+gltfio: meshopt decompression failed, octahedral filter requires stride 4 or 8.
+gltfio: meshopt decompression failed, quaternion filter requires stride 8.
+gltfio: meshopt decompression failed, invalid attributes stride.
+gltfio: meshopt decompression failed, unsupported filter (4).
+gltfio: meshopt decompression exceeds maximum count of 4611686018427387903 (actual=18446744073709551615) given stride of 4.
+gltfio: meshopt decompression failed, missing buffer data.
+gltfio: meshopt decompression failed, missing buffer data.
+gltfio: meshopt decompression failed, buffer bounds exceeded.
+FEngine (64 bits) created at 0x5a2f878ac670 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 2644 bytes
+[       OK ] glTFIOTest.MeshoptPreconditions (57 ms)
+[ RUN      ] glTFIOTest.MalformedMeshTargetNamesWithoutPrimitives
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+FEngine (64 bits) created at 0x5a2f878ac670 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 2644 bytes
+[       OK ] glTFIOTest.MalformedMeshTargetNamesWithoutPrimitives (56 ms)
+[ RUN      ] glTFIOTest.MorphTargetsExceedingMaxDoNotOverflow
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+FEngine (64 bits) created at 0x5a2f878ac670 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+WARNING: Exceeded max morph target count of 256
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 3244 bytes
+[       OK ] glTFIOTest.MorphTargetsExceedingMaxDoNotOverflow (58 ms)
+[ RUN      ] glTFIOTest.MorphTargetsExceedingMaxComputeTangents
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+FEngine (64 bits) created at 0x5a2f878ac670 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+WARNING: Exceeded max morph target count of 256
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 3280 bytes
+[       OK ] glTFIOTest.MorphTargetsExceedingMaxComputeTangents (68 ms)
+[ RUN      ] glTFIOTest.MorphTargetWeightAnimationExceedingMaxDoesNotPanic
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+FEngine (64 bits) created at 0x5a2f878ac670 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+WARNING: Exceeded max morph target count of 256
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 3280 bytes
+[       OK ] glTFIOTest.MorphTargetWeightAnimationExceedingMaxDoesNotPanic (66 ms)
+[ RUN      ] glTFIOTest.StridedVec4MorphTargetPositions
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+FEngine (64 bits) created at 0x5a2f878ac670 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 3604 bytes
+[       OK ] glTFIOTest.StridedVec4MorphTargetPositions (58 ms)
+[ RUN      ] glTFIOTest.ExtendedMorphTargetsWithoutMaterialDoNotOverflow
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+FEngine (64 bits) created at 0x5a2f878ac670 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 3292 bytes
+[       OK ] glTFIOTest.ExtendedMorphTargetsWithoutMaterialDoNotOverflow (57 ms)
+[ RUN      ] glTFIOTest.ExtendedMorphTargetsWithUnlitMaterialDoNotOverflow
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+FEngine (64 bits) created at 0x5a2f878ac670 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 3496 bytes
+[       OK ] glTFIOTest.ExtendedMorphTargetsWithUnlitMaterialDoNotOverflow (68 ms)
+[ RUN      ] glTFIOTest.ExtendedMorphTargetsWithLitMaterial
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+FEngine (64 bits) created at 0x5a2f878ac670 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 3292 bytes
+[       OK ] glTFIOTest.ExtendedMorphTargetsWithLitMaterial (57 ms)
+[ RUN      ] glTFIOTest.ExtendedMorphTargetsWithBaseColors
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+FEngine (64 bits) created at 0x5a2f878ac670 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 3496 bytes
+[       OK ] glTFIOTest.ExtendedMorphTargetsWithBaseColors (61 ms)
+[ RUN      ] glTFIOTest.ExtendedMorphTargetsWithColorSeam
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+FEngine (64 bits) created at 0x5a2f878ac670 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+Morph target 0 of <unknown> has 4 vertices after remeshing, but the base has 6. The target will have no effect.
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 3496 bytes
+[       OK ] glTFIOTest.ExtendedMorphTargetsWithColorSeam (57 ms)
+[ RUN      ] glTFIOTest.RejectsOversizedEightBitIndexAccessor
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Failed cgltf validation.
+FEngine (64 bits) created at 0x5a2f878ac670 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+Missing bounding box in <unknown>
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 3440 bytes
+[       OK ] glTFIOTest.RejectsOversizedEightBitIndexAccessor (56 ms)
+[ RUN      ] glTFIOTest.RejectsIndexAccessorAboveMaxIndexCount
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Malformed index accessor in <unknown>: indices must be scalar, tightly packed and non-sparse.
+FEngine (64 bits) created at 0x5a2f878ac670 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 2644 bytes
+[       OK ] glTFIOTest.RejectsIndexAccessorAboveMaxIndexCount (55 ms)
+[ RUN      ] glTFIOTest.RejectsNonScalarIndexAccessor
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Malformed index accessor in <unknown>: indices must be scalar, tightly packed and non-sparse.
+FEngine (64 bits) created at 0x5a2f878ac670 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 2644 bytes
+[       OK ] glTFIOTest.RejectsNonScalarIndexAccessor (56 ms)
+[ RUN      ] glTFIOTest.RejectsStridedIndexAccessor
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Malformed index accessor in <unknown>: indices must be scalar, tightly packed and non-sparse.
+FEngine (64 bits) created at 0x5a2f878ac670 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 2644 bytes
+[       OK ] glTFIOTest.RejectsStridedIndexAccessor (56 ms)
+[ RUN      ] glTFIOTest.AcceptsConformingIndexAccessor
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+FEngine (64 bits) created at 0x5a2f878ac670 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+Missing bounding box in <unknown>
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 3260 bytes
+[       OK ] glTFIOTest.AcceptsConformingIndexAccessor (55 ms)
+[ RUN      ] glTFIOTest.UploadableIndexAccessorContract
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+FEngine (64 bits) created at 0x5a2f878ac670 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 2644 bytes
+[       OK ] glTFIOTest.UploadableIndexAccessorContract (61 ms)
+[ RUN      ] glTFIOTest.SkipsInverseBindMatricesOutsideBufferView
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+FEngine (64 bits) created at 0x5a2f878ac670 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+Cannot copy inverse bind matrices, accessor count is too small.
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 2644 bytes
+[       OK ] glTFIOTest.SkipsInverseBindMatricesOutsideBufferView (56 ms)
+[ RUN      ] glTFIOTest.SkinWithUnusableInverseBindMatricesKeepsItsIndex
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+FEngine (64 bits) created at 0x5a2f878ac670 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+Cannot copy inverse bind matrices, unsupported accessor type.
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 2644 bytes
+[       OK ] glTFIOTest.SkinWithUnusableInverseBindMatricesKeepsItsIndex (63 ms)
+[ RUN      ] glTFIOTest.MorphTargetTangentInvalidTypeIsRejected
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Unsupported morph target accessor type in <unknown>
+FEngine (64 bits) created at 0x5a2f878ac670 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 2656 bytes
+[       OK ] glTFIOTest.MorphTargetTangentInvalidTypeIsRejected (67 ms)
+[ RUN      ] glTFIOTest.PrimitiveWithoutPositionsIsSkipped
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+FEngine (64 bits) created at 0x5a2f878ac670 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+Skipping primitive without POSITION data in <unknown>
+Skipping primitive without POSITION data in <unknown>
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 2644 bytes
+[       OK ] glTFIOTest.PrimitiveWithoutPositionsIsSkipped (64 ms)
+[ RUN      ] glTFIOTest.MeshWithPositionlessAndValidPrimitives
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+FEngine (64 bits) created at 0x5a2f878ac670 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+Skipping primitive without POSITION data in <unknown>
+Skipping primitive without POSITION data in <unknown>
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 3272 bytes
+[       OK ] glTFIOTest.MeshWithPositionlessAndValidPrimitives (66 ms)
+[ RUN      ] glTFIOTest.QuantizedPositionBoundsAreDecoded
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+FEngine (64 bits) created at 0x5a2f878ac670 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 3292 bytes
+[       OK ] glTFIOTest.QuantizedPositionBoundsAreDecoded (76 ms)
+[ RUN      ] glTFIOTest.EmptyImageDoesNotCrash
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing image source data
+Missing image source data
+Non-URI images must supply a mime type.
+Missing buffer data for texture
+FEngine (64 bits) created at 0x5a2f878ac670 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 2644 bytes
+[       OK ] glTFIOTest.EmptyImageDoesNotCrash (59 ms)
+[ RUN      ] glTFIOTest.FileSystemTextureUsesBoundedResourceRecovery
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+FEngine (64 bits) created at 0x5a2f878ac670 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+gltfio: Auto-loading resources from the filesystem is deprecated. Please manually load bytes and use ResourceLoader::addResourceData.
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 2708 bytes
+[       OK ] glTFIOTest.FileSystemTextureUsesBoundedResourceRecovery (62 ms)
+[ RUN      ] glTFIOTest.InvalidDracoDecodeLoadsWithZeroFilledBuffers
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Cannot decompress mesh, Draco decoding error.
+Cannot decompress mesh, Draco decoding error.
+FEngine (64 bits) created at 0x5a2f878ac670 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 3272 bytes
+[       OK ] glTFIOTest.InvalidDracoDecodeLoadsWithZeroFilledBuffers (67 ms)
+[ RUN      ] glTFIOTest.OutOfBoundsMaterialTexCoordDoesNotOverflow
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Too many texture coordinate sets in <unknown>
+Too many texture coordinate sets in <unknown>
+Too many texture coordinate sets in <unknown>
+Too many texture coordinate sets in <unknown>
+Missing texture provider for image/png
+Too many or invalid texture coordinate sets in <unknown>
+Too many or invalid texture coordinate sets in <unknown>
+Too many or invalid texture coordinate sets in <unknown>
+Too many or invalid texture coordinate sets in <unknown>
+Missing texture provider for image/png
+Too many texture coordinate sets in <unknown>
+Too many texture coordinate sets in <unknown>
+Too many texture coordinate sets in <unknown>
+Too many texture coordinate sets in <unknown>
+Missing texture provider for image/png
+Too many or invalid texture coordinate sets in <unknown>
+Too many or invalid texture coordinate sets in <unknown>
+Too many or invalid texture coordinate sets in <unknown>
+Too many or invalid texture coordinate sets in <unknown>
+Missing texture provider for image/png
+Too many texture coordinate sets in <unknown>
+Too many texture coordinate sets in <unknown>
+Too many texture coordinate sets in <unknown>
+Too many texture coordinate sets in <unknown>
+Missing texture provider for image/png
+Too many or invalid texture coordinate sets in <unknown>
+Too many or invalid texture coordinate sets in <unknown>
+Too many or invalid texture coordinate sets in <unknown>
+Too many or invalid texture coordinate sets in <unknown>
+Missing texture provider for image/png
+Too many texture coordinate sets in <unknown>
+Too many texture coordinate sets in <unknown>
+Too many texture coordinate sets in <unknown>
+Too many texture coordinate sets in <unknown>
+Missing texture provider for image/png
+Too many or invalid texture coordinate sets in <unknown>
+Too many or invalid texture coordinate sets in <unknown>
+Too many or invalid texture coordinate sets in <unknown>
+Too many or invalid texture coordinate sets in <unknown>
+Missing texture provider for image/png
+Too many texture coordinate sets in <unknown>
+Too many texture coordinate sets in <unknown>
+Too many texture coordinate sets in <unknown>
+Too many texture coordinate sets in <unknown>
+Missing texture provider for image/png
+Too many or invalid texture coordinate sets in <unknown>
+Too many or invalid texture coordinate sets in <unknown>
+Too many or invalid texture coordinate sets in <unknown>
+Too many or invalid texture coordinate sets in <unknown>
+Missing texture provider for image/png
+Too many texture coordinate sets in <unknown>
+Too many texture coordinate sets in <unknown>
+Too many texture coordinate sets in <unknown>
+Too many texture coordinate sets in <unknown>
+Missing texture provider for image/png
+Too many or invalid texture coordinate sets in <unknown>
+Too many or invalid texture coordinate sets in <unknown>
+Too many or invalid texture coordinate sets in <unknown>
+Too many or invalid texture coordinate sets in <unknown>
+Missing texture provider for image/png
+Too many texture coordinate sets in <unknown>
+Too many texture coordinate sets in <unknown>
+Too many texture coordinate sets in <unknown>
+Too many texture coordinate sets in <unknown>
+Missing texture provider for image/png
+Too many or invalid texture coordinate sets in <unknown>
+Too many or invalid texture coordinate sets in <unknown>
+Too many or invalid texture coordinate sets in <unknown>
+Too many or invalid texture coordinate sets in <unknown>
+Missing texture provider for image/png
+Too many texture coordinate sets in <unknown>
+Too many texture coordinate sets in <unknown>
+Too many texture coordinate sets in <unknown>
+Too many texture coordinate sets in <unknown>
+Missing texture provider for image/png
+Too many or invalid texture coordinate sets in <unknown>
+Too many or invalid texture coordinate sets in <unknown>
+Too many or invalid texture coordinate sets in <unknown>
+Too many or invalid texture coordinate sets in <unknown>
+Missing texture provider for image/png
+Too many texture coordinate sets in <unknown>
+Too many texture coordinate sets in <unknown>
+Too many texture coordinate sets in <unknown>
+Too many texture coordinate sets in <unknown>
+Missing texture provider for image/png
+Too many or invalid texture coordinate sets in <unknown>
+Too many or invalid texture coordinate sets in <unknown>
+Too many or invalid texture coordinate sets in <unknown>
+Too many or invalid texture coordinate sets in <unknown>
+Missing texture provider for image/png
+Too many texture coordinate sets in <unknown>
+Too many texture coordinate sets in <unknown>
+Too many texture coordinate sets in <unknown>
+Too many texture coordinate sets in <unknown>
+Missing texture provider for image/png
+Too many or invalid texture coordinate sets in <unknown>
+Too many or invalid texture coordinate sets in <unknown>
+Too many or invalid texture coordinate sets in <unknown>
+Too many or invalid texture coordinate sets in <unknown>
+Missing texture provider for image/png
+FEngine (64 bits) created at 0x5a2f878ac670 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+Only two sets of UVs are available
+Only two sets of UVs are available
+Only two sets of UVs are available
+Only two sets of UVs are available
+Only two sets of UVs are available
+Only two sets of UVs are available
+Only two sets of UVs are available
+Only two sets of UVs are available
+Only two sets of UVs are available
+Only two sets of UVs are available
+Only two sets of UVs are available
+Only two sets of UVs are available
+Missing UV1 data in <unknown>
+Missing UV0 data in <unknown>
+Missing UV0 data in <unknown>
+Missing UV0 data in <unknown>
+Missing UV1 data in <unknown>
+Only two sets of UVs are available
+Only two sets of UVs are available
+Only two sets of UVs are available
+Missing UV1 data in <unknown>
+Missing UV0 data in <unknown>
+Missing UV0 data in <unknown>
+Missing UV0 data in <unknown>
+Missing UV1 data in <unknown>
+Only two sets of UVs are available
+Only two sets of UVs are available
+Only two sets of UVs are available
+Missing UV1 data in <unknown>
+Missing UV0 data in <unknown>
+Missing UV0 data in <unknown>
+Missing UV0 data in <unknown>
+Missing UV1 data in <unknown>
+Only two sets of UVs are available
+Only two sets of UVs are available
+Only two sets of UVs are available
+Missing UV1 data in <unknown>
+Missing UV0 data in <unknown>
+Missing UV0 data in <unknown>
+Missing UV0 data in <unknown>
+Missing UV1 data in <unknown>
+Only two sets of UVs are available
+Only two sets of UVs are available
+Only two sets of UVs are available
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 7676 bytes
+[       OK ] glTFIOTest.OutOfBoundsMaterialTexCoordDoesNotOverflow (1727 ms)
+[ RUN      ] glTFIOTest.DummyBufferSizeOverflowIsRejected
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Dummy buffer size overflow in <unknown>
+Dummy buffer size overflow in <unknown>
+Vertex count overflow in <unknown>
+FEngine (64 bits) created at 0x5a2f8ac4d610 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 3148 bytes
+[       OK ] glTFIOTest.DummyBufferSizeOverflowIsRejected (55 ms)
+[ RUN      ] glTFIOTest.DeeplyNestedNodesDoNotOverflowStack
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+FEngine (64 bits) created at 0x5a2f8ac4d570 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 3476 bytes
+[       OK ] glTFIOTest.DeeplyNestedNodesDoNotOverflowStack (14466 ms)
+[ RUN      ] glTFIOTest.DracoVertexAttributeSizeOverflowIsRejected
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+FEngine (64 bits) created at 0x5a2f887eea00 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 2644 bytes
+[       OK ] glTFIOTest.DracoVertexAttributeSizeOverflowIsRejected (61 ms)
+[ RUN      ] glTFIOTest.DracoFaceIndicesSizeOverflowIsRejected
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+The glTF accessor wants 2 indices, but the decoded Draco mesh has 4294967298 indices.
+The glTF accessor wants 4294967298 indices, but the decoded Draco mesh has 4294967298 indices.
+FEngine (64 bits) created at 0x5a2f887eea00 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 2644 bytes
+[       OK ] glTFIOTest.DracoFaceIndicesSizeOverflowIsRejected (56 ms)
+[ RUN      ] glTFIOTest.RejectsMeshoptSparseAccessorWithOutOfBoundsIndex
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Failed cgltf validation after decoding Draco/Meshopt meshes.
+FEngine (64 bits) created at 0x5a2f887eea00 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 3224 bytes
+[       OK ] glTFIOTest.RejectsMeshoptSparseAccessorWithOutOfBoundsIndex (57 ms)
+[ RUN      ] glTFIOTest.GetEntitiesByPrefix
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+FEngine (64 bits) created at 0x5a2f887eea00 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 2644 bytes
+[       OK ] glTFIOTest.GetEntitiesByPrefix (55 ms)
+[ RUN      ] glTFIOTest.OutOfBoundsTexCoord
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Texture coordinate index 24 for baseColorTexture exceeds maximum supported index (7).
+Texture coordinate index 255 for normalTexture exceeds maximum supported index (7).
+Texture coordinate index 40 for occlusionTexture exceeds maximum supported index (7).
+FEngine (64 bits) created at 0x5a2f887eea00 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+Texture is missing image ((null)).
+Texture is missing image ((null)).
+Texture is missing image ((null)).
+Texture is missing image ((null)).
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 3224 bytes
+[       OK ] glTFIOTest.OutOfBoundsTexCoord (57 ms)
+[ RUN      ] glTFIOTest.TranslationAnimationPlays
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+FEngine (64 bits) created at 0x5a2f887eea00 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 2644 bytes
+[       OK ] glTFIOTest.TranslationAnimationPlays (57 ms)
+[ RUN      ] glTFIOTest.StridedAnimationTimestampsAreHonored
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+FEngine (64 bits) created at 0x5a2f887eea00 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 2644 bytes
+[       OK ] glTFIOTest.StridedAnimationTimestampsAreHonored (68 ms)
+[ RUN      ] glTFIOTest.NonFiniteAnimationTimestampsDisableChannel
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+FEngine (64 bits) created at 0x5a2f887eea00 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+Animation sampler has non-finite timestamps; animation disabled.
+Animation sampler has non-finite timestamps; animation disabled.
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 2644 bytes
+[       OK ] glTFIOTest.NonFiniteAnimationTimestampsDisableChannel (56 ms)
+[ RUN      ] glTFIOTest.AnimationWithUnloadedBufferIsDisabled
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+FEngine (64 bits) created at 0x5a2f887eea00 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+Disabling animation due to validation failure.
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 2644 bytes
+[       OK ] glTFIOTest.AnimationWithUnloadedBufferIsDisabled (56 ms)
+[ RUN      ] glTFIOTest.FailedLoadDoesNotCreateAnimator
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Failed cgltf validation.
+Cannot recompute bounding boxes, resources failed to load.
+FEngine (64 bits) created at 0x5a2f887eea00 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 2644 bytes
+[       OK ] glTFIOTest.FailedLoadDoesNotCreateAnimator (56 ms)
+[ RUN      ] glTFIOTest.ExtendedAnimationWithoutBufferDataIsDisabled
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+FEngine (64 bits) created at 0x5a2f887eea00 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+Disabling animation due to validation failure.
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 2644 bytes
+[       OK ] glTFIOTest.ExtendedAnimationWithoutBufferDataIsDisabled (55 ms)
+[ RUN      ] glTFIOTest.RetroreflectionMaterial
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/png
+FEngine (64 bits) created at 0x5a2f887eea00 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 5948 bytes
+[       OK ] glTFIOTest.RetroreflectionMaterial (881 ms)
+[ RUN      ] glTFIOTest.IridescenceMaterial
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/png
+FEngine (64 bits) created at 0x5a2f887eea00 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 5948 bytes
+[       OK ] glTFIOTest.IridescenceMaterial (918 ms)
+[ RUN      ] glTFIOTest.AnisotropyMaterial
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/png
+FEngine (64 bits) created at 0x5a2f887eea00 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 5948 bytes
+[       OK ] glTFIOTest.AnisotropyMaterial (868 ms)
+[ RUN      ] glTFIOTest.DiffuseTransmissionMaterial
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/png
+FEngine (64 bits) created at 0x5a2f887eea00 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 6780 bytes
+[       OK ] glTFIOTest.DiffuseTransmissionMaterial (1067 ms)
+[ RUN      ] glTFIOTest.DenseStrideOverflowInTangentsJobIsRejected
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Failed cgltf validation.
+Failed cgltf validation.
+Invalid vertex attribute stride (4611686018427387901) in <unknown>
+Failed cgltf validation.
+Failed cgltf validation.
+Invalid vertex attribute stride (9223372036854775805) in <unknown>
+FEngine (64 bits) created at 0x5a2f887eea00 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 3260 bytes
+[       OK ] glTFIOTest.DenseStrideOverflowInTangentsJobIsRejected (64 ms)
+[ RUN      ] glTFIOTest.OutOfBoundsMaterialVariantMappingIsSkipped
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Failed cgltf validation.
+Failed cgltf validation.
+Unable to parse glTF file.
+FEngine (64 bits) created at 0x5a2f887eea00 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+Material variant index 1 out of bounds in entity 10667
+Material variant index 1000 out of bounds in entity 10670
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 3540 bytes
+[       OK ] glTFIOTest.OutOfBoundsMaterialVariantMappingIsSkipped (56 ms)
+[ RUN      ] glTFIOTest.OutOfBoundsJointIndexInRecomputeBoundingBoxes
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+FEngine (64 bits) created at 0x5a2f887eea00 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 3284 bytes
+[       OK ] glTFIOTest.OutOfBoundsJointIndexInRecomputeBoundingBoxes (57 ms)
+[ RUN      ] glTFIOTest.SkinnedMeshAfterInvalidSkinInverseBindMatrices
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+FEngine (64 bits) created at 0x5a2f887eea00 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+Cannot copy inverse bind matrices, unsupported accessor type.
+Cannot copy inverse bind matrices, accessor count is too small.
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 3284 bytes
+[       OK ] glTFIOTest.SkinnedMeshAfterInvalidSkinInverseBindMatrices (56 ms)
+[ RUN      ] glTFIOTest.MorphAccessorCountMismatchDoesNotOverRead
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Failed cgltf validation.
+Failed cgltf validation.
+Failed cgltf validation.
+FEngine (64 bits) created at 0x5a2f887eea00 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 3604 bytes
+[       OK ] glTFIOTest.MorphAccessorCountMismatchDoesNotOverRead (64 ms)
+[ RUN      ] glTFIOTest.NonFloatTightMorphPositionsAreUnpacked
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+FEngine (64 bits) created at 0x5a2f887eea00 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 3280 bytes
+[       OK ] glTFIOTest.NonFloatTightMorphPositionsAreUnpacked (58 ms)
+[ RUN      ] glTFIOTest.BufferlessMorphPositionDimensionMismatchDoesNotOverRead
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+FEngine (64 bits) created at 0x5a2f887eea00 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+Unsupported morph target position type, skipping.
+Unsupported morph target position type, skipping.
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 3280 bytes
+[       OK ] glTFIOTest.BufferlessMorphPositionDimensionMismatchDoesNotOverRead (61 ms)
+[ RUN      ] glTFIOTest.InvalidMorphTargetDimensionsAreRejectedAndGuarded
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Unsupported morph target position accessor type in <unknown>
+Unsupported morph target position accessor type in <unknown>
+Unsupported morph target position accessor type in <unknown>
+Unsupported morph target position accessor type in <unknown>
+Unsupported morph target position accessor type in <unknown>
+Unsupported morph target position accessor type in <unknown>
+Unsupported morph target position accessor type in <unknown>
+Unsupported morph target position accessor type in <unknown>
+Unsupported morph target position accessor type in <unknown>
+Unsupported morph target position accessor type in <unknown>
+FEngine (64 bits) created at 0x5a2f887eea00 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+Unsupported morph target position type, skipping.
+Unsupported morph target position type, skipping.
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 3280 bytes
+[       OK ] glTFIOTest.InvalidMorphTargetDimensionsAreRejectedAndGuarded (58 ms)
+[ RUN      ] glTFIOTest.ExtendedLoaderDimensionMismatchedMorphsAndBaseAttributes
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+FEngine (64 bits) created at 0x5a2f887eea00 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+Missing bounding box in <unknown>
+Missing bounding box in <unknown>
+Missing bounding box in <unknown>
+Missing bounding box in <unknown>
+Missing bounding box in <unknown>
+Missing bounding box in <unknown>
+Missing bounding box in <unknown>
+Missing bounding box in <unknown>
+Missing bounding box in <unknown>
+Missing bounding box in <unknown>
+Missing bounding box in <unknown>
+Missing bounding box in <unknown>
+Missing bounding box in <unknown>
+Missing bounding box in <unknown>
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 3292 bytes
+[       OK ] glTFIOTest.ExtendedLoaderDimensionMismatchedMorphsAndBaseAttributes (64 ms)
+[ RUN      ] glTFIOTest.UbershaderBitmaskLookupMatchesFeatureCombinations
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+FEngine (64 bits) created at 0x5a2f887eea00 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 4220 bytes
+[       OK ] glTFIOTest.UbershaderBitmaskLookupMatchesFeatureCombinations (59 ms)
+[ RUN      ] glTFIOTest.AnimatorInterpolatesAndRejectsDuplicateTimestamps
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+FEngine (64 bits) created at 0x5a2f887eea00 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+Animation sampler has duplicate timestamps; animation disabled.
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 2644 bytes
+[       OK ] glTFIOTest.AnimatorInterpolatesAndRejectsDuplicateTimestamps (55 ms)
+[ RUN      ] glTFIOTest.NodeNameResolutionAndUnicodeUnescaping
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+FEngine (64 bits) created at 0x5a2f887eea00 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+gltfio: Unable to interpret node name=invalid_\\u123 as proper unicode encoding.
+gltfio: Unable to interpret node name=invalid_\\u123g as proper unicode encoding.
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 2644 bytes
+[       OK ] glTFIOTest.NodeNameResolutionAndUnicodeUnescaping (55 ms)
+[ RUN      ] glTFIOTest.HierarchicalBoundingBoxAndTransformPropagation
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+FEngine (64 bits) created at 0x5a2f887eea00 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 3224 bytes
+[       OK ] glTFIOTest.HierarchicalBoundingBoxAndTransformPropagation (56 ms)
+[ RUN      ] glTFIOTest.DependencyGraphMultiInstanceAndMultiMaterialReadiness
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+FEngine (64 bits) created at 0x5a2f887eea00 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 4344 bytes
+[       OK ] glTFIOTest.DependencyGraphMultiInstanceAndMultiMaterialReadiness (56 ms)
+[ RUN      ] glTFIOTest.ParallelMeshoptDecoding
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+gltfio: meshopt decompression failed with error -1
+FEngine (64 bits) created at 0x5a2f887eea00 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 2644 bytes
+[       OK ] glTFIOTest.ParallelMeshoptDecoding (55 ms)
+[ RUN      ] glTFIOTest.DestroyAssetReleasesInstanceTransform
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+FEngine (64 bits) created at 0x5a2f887eea00 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 2644 bytes
+[       OK ] glTFIOTest.DestroyAssetReleasesInstanceTransform (54 ms)
+[ RUN      ] glTFIOTest.DestroyAssetPreservesDetachedInstanceTransform
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+FEngine (64 bits) created at 0x5a2f887eea00 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 2644 bytes
+[       OK ] glTFIOTest.DestroyAssetPreservesDetachedInstanceTransform (55 ms)
+[----------] 71 tests from glTFIOTest (23960 ms total)
+
+[----------] 6 tests from glTFIOTangentsJobExtended
+[ RUN      ] glTFIOTangentsJobExtended.MorphTargetWithBaseColorsUnlit
+[       OK ] glTFIOTangentsJobExtended.MorphTargetWithBaseColorsUnlit (0 ms)
+[ RUN      ] glTFIOTangentsJobExtended.MorphTargetWithBaseColorsLit
+[       OK ] glTFIOTangentsJobExtended.MorphTargetWithBaseColorsLit (0 ms)
+[ RUN      ] glTFIOTangentsJobExtended.ColorSeamMorphTargetRemeshesDifferently
+[       OK ] glTFIOTangentsJobExtended.ColorSeamMorphTargetRemeshesDifferently (0 ms)
+[ RUN      ] glTFIOTangentsJobExtended.QuantizedPositionsAreDecoded
+[       OK ] glTFIOTangentsJobExtended.QuantizedPositionsAreDecoded (0 ms)
+[ RUN      ] glTFIOTangentsJobExtended.InvalidDracoDecodeZeroFillsAttributes
+[       OK ] glTFIOTangentsJobExtended.InvalidDracoDecodeZeroFillsAttributes (0 ms)
+[ RUN      ] glTFIOTangentsJobExtended.DimensionMismatchedMorphAndBaseAttributesDoNotOverRead
+[       OK ] glTFIOTangentsJobExtended.DimensionMismatchedMorphAndBaseAttributesDoNotOverRead (0 ms)
+[----------] 6 tests from glTFIOTangentsJobExtended (0 ms total)
+
+[----------] 2 tests from glTFIOCgltf
+[ RUN      ] glTFIOCgltf.SignedNormalizedValuesAreClamped
+[       OK ] glTFIOCgltf.SignedNormalizedValuesAreClamped (0 ms)
+[ RUN      ] glTFIOCgltf.DenseAccessorAndBufferViewOverflowIsRejected
+[       OK ] glTFIOCgltf.DenseAccessorAndBufferViewOverflowIsRejected (0 ms)
+[----------] 2 tests from glTFIOCgltf (0 ms total)
+
+[----------] 2 tests from glTFIOMaterialProvider
+[ RUN      ] glTFIOMaterialProvider.ConstrainMaterialRejectsOutOfBoundsUvIndices
+Texture coordinate index 8 for baseColorTexture exceeds maximum supported index (7).
+Texture coordinate index 8 for metallicRoughnessTexture exceeds maximum supported index (7).
+Texture coordinate index 8 for normalTexture exceeds maximum supported index (7).
+Texture coordinate index 8 for occlusionTexture exceeds maximum supported index (7).
+Texture coordinate index 8 for emissiveTexture exceeds maximum supported index (7).
+Texture coordinate index 8 for transmissionTexture exceeds maximum supported index (7).
+Texture coordinate index 8 for clearCoatTexture exceeds maximum supported index (7).
+Texture coordinate index 8 for clearCoatRoughnessTexture exceeds maximum supported index (7).
+Texture coordinate index 8 for clearCoatNormalTexture exceeds maximum supported index (7).
+Texture coordinate index 8 for sheenColorTexture exceeds maximum supported index (7).
+Texture coordinate index 8 for sheenRoughnessTexture exceeds maximum supported index (7).
+Texture coordinate index 8 for volumeThicknessTexture exceeds maximum supported index (7).
+Texture coordinate index 8 for specularTexture exceeds maximum supported index (7).
+Texture coordinate index 8 for specularColorTexture exceeds maximum supported index (7).
+Texture coordinate index 8 for retroreflectionTexture exceeds maximum supported index (7).
+Texture coordinate index 8 for iridescenceTexture exceeds maximum supported index (7).
+Texture coordinate index 8 for iridescenceThicknessTexture exceeds maximum supported index (7).
+Texture coordinate index 8 for anisotropyTexture exceeds maximum supported index (7).
+Texture coordinate index 8 for diffuseTransmissionTexture exceeds maximum supported index (7).
+Texture coordinate index 8 for diffuseTransmissionColorTexture exceeds maximum supported index (7).
+Texture coordinate index 100 for baseColorTexture exceeds maximum supported index (7).
+Texture coordinate index 100 for metallicRoughnessTexture exceeds maximum supported index (7).
+Texture coordinate index 100 for normalTexture exceeds maximum supported index (7).
+Texture coordinate index 100 for occlusionTexture exceeds maximum supported index (7).
+Texture coordinate index 100 for emissiveTexture exceeds maximum supported index (7).
+Texture coordinate index 100 for transmissionTexture exceeds maximum supported index (7).
+Texture coordinate index 100 for clearCoatTexture exceeds maximum supported index (7).
+Texture coordinate index 100 for clearCoatRoughnessTexture exceeds maximum supported index (7).
+Texture coordinate index 100 for clearCoatNormalTexture exceeds maximum supported index (7).
+Texture coordinate index 100 for sheenColorTexture exceeds maximum supported index (7).
+Texture coordinate index 100 for sheenRoughnessTexture exceeds maximum supported index (7).
+Texture coordinate index 100 for volumeThicknessTexture exceeds maximum supported index (7).
+Texture coordinate index 100 for specularTexture exceeds maximum supported index (7).
+Texture coordinate index 100 for specularColorTexture exceeds maximum supported index (7).
+Texture coordinate index 100 for retroreflectionTexture exceeds maximum supported index (7).
+Texture coordinate index 100 for iridescenceTexture exceeds maximum supported index (7).
+Texture coordinate index 100 for iridescenceThicknessTexture exceeds maximum supported index (7).
+Texture coordinate index 100 for anisotropyTexture exceeds maximum supported index (7).
+Texture coordinate index 100 for diffuseTransmissionTexture exceeds maximum supported index (7).
+Texture coordinate index 100 for diffuseTransmissionColorTexture exceeds maximum supported index (7).
+Texture coordinate index 127 for baseColorTexture exceeds maximum supported index (7).
+Texture coordinate index 127 for metallicRoughnessTexture exceeds maximum supported index (7).
+Texture coordinate index 127 for normalTexture exceeds maximum supported index (7).
+Texture coordinate index 127 for occlusionTexture exceeds maximum supported index (7).
+Texture coordinate index 127 for emissiveTexture exceeds maximum supported index (7).
+Texture coordinate index 127 for transmissionTexture exceeds maximum supported index (7).
+Texture coordinate index 127 for clearCoatTexture exceeds maximum supported index (7).
+Texture coordinate index 127 for clearCoatRoughnessTexture exceeds maximum supported index (7).
+Texture coordinate index 127 for clearCoatNormalTexture exceeds maximum supported index (7).
+Texture coordinate index 127 for sheenColorTexture exceeds maximum supported index (7).
+Texture coordinate index 127 for sheenRoughnessTexture exceeds maximum supported index (7).
+Texture coordinate index 127 for volumeThicknessTexture exceeds maximum supported index (7).
+Texture coordinate index 127 for specularTexture exceeds maximum supported index (7).
+Texture coordinate index 127 for specularColorTexture exceeds maximum supported index (7).
+Texture coordinate index 127 for retroreflectionTexture exceeds maximum supported index (7).
+Texture coordinate index 127 for iridescenceTexture exceeds maximum supported index (7).
+Texture coordinate index 127 for iridescenceThicknessTexture exceeds maximum supported index (7).
+Texture coordinate index 127 for anisotropyTexture exceeds maximum supported index (7).
+Texture coordinate index 127 for diffuseTransmissionTexture exceeds maximum supported index (7).
+Texture coordinate index 127 for diffuseTransmissionColorTexture exceeds maximum supported index (7).
+Texture coordinate index 100 for baseColorTexture exceeds maximum supported index (7).
+[       OK ] glTFIOMaterialProvider.ConstrainMaterialRejectsOutOfBoundsUvIndices (0 ms)
+[ RUN      ] glTFIOMaterialProvider.ProcessShaderStringHandlesOutOfBoundsUvIndices
+[       OK ] glTFIOMaterialProvider.ProcessShaderStringHandlesOutOfBoundsUvIndices (0 ms)
+[----------] 2 tests from glTFIOMaterialProvider (0 ms total)
+
+[----------] 1 test from glTFIOTangentsJob
+[ RUN      ] glTFIOTangentsJob.GeneratesExpectedQuatsAcrossAllModes
+[       OK ] glTFIOTangentsJob.GeneratesExpectedQuatsAcrossAllModes (0 ms)
+[----------] 1 test from glTFIOTangentsJob (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 82 tests from 5 test suites ran. (23961 ms total)
+[  PASSED  ] 82 tests.

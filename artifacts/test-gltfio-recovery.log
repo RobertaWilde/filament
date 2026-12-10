@@ -1,0 +1,26 @@
+Note: Google Test filter = glTFIOTest.FileSystemTextureUsesBoundedResourceRecovery
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from glTFIOTest
+[ RUN      ] glTFIOTest.FileSystemTextureUsesBoundedResourceRecovery
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+FEngine (64 bits) created at 0x561792d62800 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+gltfio: Auto-loading resources from the filesystem is deprecated. Please manually load bytes and use ResourceLoader::addResourceData.
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 2708 bytes
+[       OK ] glTFIOTest.FileSystemTextureUsesBoundedResourceRecovery (172 ms)
+[----------] 1 test from glTFIOTest (172 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (172 ms total)
+[  PASSED  ] 1 test.

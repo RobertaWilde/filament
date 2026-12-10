@@ -25,6 +25,7 @@
     - [sky](./samples/web/sky.md)
 - [Technical Notes](./notes/README.md)
   - [Material Properties](./notes/material_properties.md)
+  - [Resource Recovery](./notes/resource_load_recovery.md)
   - [AI Assistant Guidelines](./notes/AI_CONTEXT.md)
   - [Gemini in Android Studio](./notes/gemini_android_studio.md)
   - [Release](./release/README.md)

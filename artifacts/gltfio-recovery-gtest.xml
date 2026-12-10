@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="1" failures="0" disabled="0" errors="0" time="0.172" timestamp="2026-12-11T07:14:32.297" name="AllTests">
+  <testsuite name="glTFIOTest" tests="1" failures="0" disabled="0" skipped="0" errors="0" time="0.172" timestamp="2026-12-11T07:14:32.297">
+    <testcase name="FileSystemTextureUsesBoundedResourceRecovery" file="/home/dev/feedback/uid80372/libs/gltfio/test/gltfio_test.cpp" line="1413" status="run" result="completed" time="0.172" timestamp="2026-12-11T07:14:32.297" classname="glTFIOTest" />
+  </testsuite>
+</testsuites>

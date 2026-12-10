@@ -48,6 +48,7 @@ set(DIST_HDRS
         ${PUBLIC_HDR_DIR}/${TARGET}/PrivateImplementation.h
         ${PUBLIC_HDR_DIR}/${TARGET}/PrivateImplementation-impl.h
         ${PUBLIC_HDR_DIR}/${TARGET}/RefCountedMap.h
+        ${PUBLIC_HDR_DIR}/${TARGET}/ResourceLoadRecovery.h
         ${PUBLIC_HDR_DIR}/${TARGET}/SingleInstanceComponentManager.h
         ${PUBLIC_HDR_DIR}/${TARGET}/Slice.h
         ${PUBLIC_HDR_DIR}/${TARGET}/SparsePagedArray.h
@@ -97,6 +98,7 @@ set(SRCS
         src/Panic.cpp
         src/Path.cpp
         src/Profiler.cpp
+        src/ResourceLoadRecovery.cpp
         src/SingleInstanceComponentManager.cpp
         src/sstream.cpp
         src/string.cpp
@@ -236,6 +238,7 @@ if (FILAMENT_BUILD_TESTING)
             test/test_QuadTreeArray.cpp
             test/test_RangeMap.cpp
             test/test_RefCountedMap.cpp
+            test/test_ResourceLoadRecovery.cpp
             test/test_SingleInstanceComponentManager.cpp
             test/test_Slice.cpp
             test/test_StructureOfArrays.cpp

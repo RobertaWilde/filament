@@ -1,0 +1,1093 @@
+ninja: Entering directory `out/cmake-debug'
+[1/905] Building C object third_party/zstd/tnt/CMakeFiles/zstd.dir/__/lib/common/debug.c.o
+cc1: warning: command-line option ‘-fno-rtti’ is valid for C++/D/ObjC++ but not for C
+[2/905] Building C object third_party/zstd/tnt/CMakeFiles/zstd.dir/__/lib/common/threading.c.o
+cc1: warning: command-line option ‘-fno-rtti’ is valid for C++/D/ObjC++ but not for C
+[3/905] Building C object third_party/zstd/tnt/CMakeFiles/zstd.dir/__/lib/common/error_private.c.o
+cc1: warning: command-line option ‘-fno-rtti’ is valid for C++/D/ObjC++ but not for C
+[4/905] Building C object third_party/zstd/tnt/CMakeFiles/zstd.dir/__/lib/compress/hist.c.o
+cc1: warning: command-line option ‘-fno-rtti’ is valid for C++/D/ObjC++ but not for C
+[5/905] Building C object third_party/zstd/tnt/CMakeFiles/zstd.dir/__/lib/common/xxhash.c.o
+cc1: warning: command-line option ‘-fno-rtti’ is valid for C++/D/ObjC++ but not for C
+[6/905] Building C object third_party/zstd/tnt/CMakeFiles/zstd.dir/__/lib/common/zstd_common.c.o
+cc1: warning: command-line option ‘-fno-rtti’ is valid for C++/D/ObjC++ but not for C
+[7/905] Building C object third_party/zstd/tnt/CMakeFiles/zstd.dir/__/lib/common/entropy_common.c.o
+cc1: warning: command-line option ‘-fno-rtti’ is valid for C++/D/ObjC++ but not for C
+[8/905] Building C object third_party/zstd/tnt/CMakeFiles/zstd.dir/__/lib/compress/fse_compress.c.o
+cc1: warning: command-line option ‘-fno-rtti’ is valid for C++/D/ObjC++ but not for C
+[9/905] Building C object third_party/zstd/tnt/CMakeFiles/zstd.dir/__/lib/common/pool.c.o
+cc1: warning: command-line option ‘-fno-rtti’ is valid for C++/D/ObjC++ but not for C
+[10/905] Building C object third_party/zstd/tnt/CMakeFiles/zstd.dir/__/lib/compress/zstd_compress_literals.c.o
+cc1: warning: command-line option ‘-fno-rtti’ is valid for C++/D/ObjC++ but not for C
+[11/905] Building C object third_party/zstd/tnt/CMakeFiles/zstd.dir/__/lib/common/fse_decompress.c.o
+cc1: warning: command-line option ‘-fno-rtti’ is valid for C++/D/ObjC++ but not for C
+[12/905] Building C object third_party/zstd/tnt/CMakeFiles/zstd.dir/__/lib/compress/zstd_compress_superblock.c.o
+cc1: warning: command-line option ‘-fno-rtti’ is valid for C++/D/ObjC++ but not for C
+[13/905] Building C object third_party/zstd/tnt/CMakeFiles/zstd.dir/__/lib/compress/zstd_compress_sequences.c.o
+cc1: warning: command-line option ‘-fno-rtti’ is valid for C++/D/ObjC++ but not for C
+[14/905] Building C object third_party/zstd/tnt/CMakeFiles/zstd.dir/__/lib/compress/zstd_preSplit.c.o
+cc1: warning: command-line option ‘-fno-rtti’ is valid for C++/D/ObjC++ but not for C
+[15/905] Building C object third_party/zstd/tnt/CMakeFiles/zstd.dir/__/lib/decompress/zstd_ddict.c.o
+cc1: warning: command-line option ‘-fno-rtti’ is valid for C++/D/ObjC++ but not for C
+[16/905] Building C object third_party/zstd/tnt/CMakeFiles/zstd.dir/__/lib/compress/zstd_ldm.c.o
+cc1: warning: command-line option ‘-fno-rtti’ is valid for C++/D/ObjC++ but not for C
+[17/905] Building C object third_party/zstd/tnt/CMakeFiles/zstd.dir/__/lib/dictBuilder/cover.c.o
+cc1: warning: command-line option ‘-fno-rtti’ is valid for C++/D/ObjC++ but not for C
+[18/905] Building C object third_party/zstd/tnt/CMakeFiles/zstd.dir/__/lib/dictBuilder/fastcover.c.o
+cc1: warning: command-line option ‘-fno-rtti’ is valid for C++/D/ObjC++ but not for C
+[19/905] Building C object third_party/zstd/tnt/CMakeFiles/zstd.dir/__/lib/compress/zstdmt_compress.c.o
+cc1: warning: command-line option ‘-fno-rtti’ is valid for C++/D/ObjC++ but not for C
+[20/905] Building C object third_party/zstd/tnt/CMakeFiles/zstd.dir/__/lib/decompress/zstd_decompress.c.o
+cc1: warning: command-line option ‘-fno-rtti’ is valid for C++/D/ObjC++ but not for C
+[21/905] Building C object third_party/zstd/tnt/CMakeFiles/zstd.dir/__/lib/compress/zstd_double_fast.c.o
+cc1: warning: command-line option ‘-fno-rtti’ is valid for C++/D/ObjC++ but not for C
+[22/905] Building C object third_party/zstd/tnt/CMakeFiles/zstd.dir/__/lib/dictBuilder/zdict.c.o
+cc1: warning: command-line option ‘-fno-rtti’ is valid for C++/D/ObjC++ but not for C
+[23/905] Building C object third_party/zstd/tnt/CMakeFiles/zstd.dir/__/lib/dictBuilder/divsufsort.c.o
+cc1: warning: command-line option ‘-fno-rtti’ is valid for C++/D/ObjC++ but not for C
+[24/905] Building C object third_party/zstd/tnt/CMakeFiles/zstd.dir/__/lib/compress/zstd_fast.c.o
+cc1: warning: command-line option ‘-fno-rtti’ is valid for C++/D/ObjC++ but not for C
+[25/905] Building CXX object third_party/glslang/tnt/glslang/OSDependent/Unix/CMakeFiles/OSDependent.dir/__/__/stub.cpp.o
+[26/905] Generate language specific header for DebugInfo.
+[27/905] Generate grammar tables
+[28/905] Building C object third_party/zstd/tnt/CMakeFiles/zstd.dir/__/lib/compress/huf_compress.c.o
+cc1: warning: command-line option ‘-fno-rtti’ is valid for C++/D/ObjC++ but not for C
+[29/905] Generate language specific header for OpenCLDebugInfo100.
+[30/905] Building C object third_party/zstd/tnt/CMakeFiles/zstd.dir/__/lib/compress/zstd_opt.c.o
+cc1: warning: command-line option ‘-fno-rtti’ is valid for C++/D/ObjC++ but not for C
+[31/905] Generate tables based on the SPIR-V XML registry.
+[32/905] Update build-version.inc in the SPIRV-Tools build directory (if necessary).
+[33/905] Building C object third_party/zstd/tnt/CMakeFiles/zstd.dir/__/lib/decompress/huf_decompress.c.o
+cc1: warning: command-line option ‘-fno-rtti’ is valid for C++/D/ObjC++ but not for C
+[34/905] Building C object third_party/zstd/tnt/CMakeFiles/zstd.dir/__/lib/compress/zstd_compress.c.o
+cc1: warning: command-line option ‘-fno-rtti’ is valid for C++/D/ObjC++ but not for C
+[35/905] Building C object third_party/zstd/tnt/CMakeFiles/zstd.dir/__/lib/decompress/zstd_decompress_block.c.o
+cc1: warning: command-line option ‘-fno-rtti’ is valid for C++/D/ObjC++ but not for C
+/home/dev/feedback/uid80372/third_party/zstd/lib/decompress/zstd_decompress_block.c:1407:1: warning: command-line option ‘-fno-rtti’ is valid for C++/D/ObjC++ but not for C
+ 1407 | {
+      | ^
+/home/dev/feedback/uid80372/third_party/zstd/lib/decompress/zstd_decompress_block.c:1619:1: warning: command-line option ‘-fno-rtti’ is valid for C++/D/ObjC++ but not for C
+ 1619 | {
+      | ^
+/home/dev/feedback/uid80372/third_party/zstd/lib/decompress/zstd_decompress_block.c:1911:1: warning: command-line option ‘-fno-rtti’ is valid for C++/D/ObjC++ but not for C
+ 1911 | {
+      | ^
+/home/dev/feedback/uid80372/third_party/zstd/lib/decompress/zstd_decompress_block.c:1920:1: warning: command-line option ‘-fno-rtti’ is valid for C++/D/ObjC++ but not for C
+ 1920 | {
+      | ^
+[36/905] Building CXX object tools/glslminifier/CMakeFiles/glslminifier.dir/src/main.cpp.o
+[37/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/util/bit_vector.cpp.o
+[38/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/util/string_utils.cpp.o
+[39/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/assembly_grammar.cpp.o
+[40/905] Building CXX object tools/resgen/CMakeFiles/resgen.dir/src/main.cpp.o
+[41/905] Building CXX object third_party/glslang/tnt/glslang/CMakeFiles/glslang.dir/__/MachineIndependent/InfoSink.cpp.o
+[42/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/diagnostic.cpp.o
+[43/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/ext_inst.cpp.o
+[44/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/util/parse_number.cpp.o
+[45/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/extensions.cpp.o
+[46/905] Building CXX object third_party/glslang/tnt/glslang/CMakeFiles/glslang.dir/__/MachineIndependent/IntermTraverse.cpp.o
+[47/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/libspirv.cpp.o
+[48/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/software_version.cpp.o
+[49/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/spirv_endian.cpp.o
+[50/905] Building C object third_party/zstd/tnt/CMakeFiles/zstd.dir/__/lib/compress/zstd_lazy.c.o
+cc1: warning: command-line option ‘-fno-rtti’ is valid for C++/D/ObjC++ but not for C
+[51/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/binary.cpp.o
+[52/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/print.cpp.o
+[53/905] Linking C static library third_party/zstd/tnt/libzstd.a
+[54/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/spirv_optimizer_options.cpp.o
+[55/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/spirv_fuzzer_options.cpp.o
+[56/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/opcode.cpp.o
+[57/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/spirv_validator_options.cpp.o
+[58/905] Linking CXX executable tools/resgen/resgen
+[59/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/name_mapper.cpp.o
+[60/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/spirv_reducer_options.cpp.o
+[61/905] Building CXX object third_party/glslang/tnt/glslang/CMakeFiles/glslang.dir/__/MachineIndependent/Constant.cpp.o
+[62/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/parsed_operand.cpp.o
+[63/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/operand.cpp.o
+[64/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/spirv_target_env.cpp.o
+[65/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/to_string.cpp.o
+[66/905] Building CXX object third_party/glslang/tnt/glslang/CMakeFiles/glslang.dir/__/MachineIndependent/attribute.cpp.o
+[67/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/disassemble.cpp.o
+[68/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/table.cpp.o
+[69/905] Building CXX object tools/glslminifier/CMakeFiles/glslminifier.dir/src/GlslMinify.cpp.o
+[70/905] Linking CXX executable tools/glslminifier/glslminifier
+[71/905] Minifying shader common_defines.glsl
+[72/905] Minifying shader common_getters.glsl
+[73/905] Minifying shader common_graphics.fs
+[74/905] Minifying shader common_math.glsl
+[75/905] Minifying shader common_shading.fs
+[76/905] Minifying shader inline_vignette.fs
+[77/905] Minifying shader post_process_getters.vs
+[78/905] Minifying shader post_process_inputs.fs
+[79/905] Minifying shader post_process_inputs.vs
+[80/905] Minifying shader post_process_main.fs
+[81/905] Minifying shader post_process_main.vs
+[82/905] Minifying shader surface_ambient_occlusion.fs
+[83/905] Minifying shader surface_brdf.fs
+[84/905] Minifying shader surface_depth_main.fs
+[85/905] Minifying shader surface_fog.fs
+[86/905] Minifying shader surface_getters.cs
+[87/905] Minifying shader surface_getters.fs
+[88/905] Minifying shader surface_getters.vs
+[89/905] Minifying shader surface_instancing.glsl
+[90/905] Minifying shader surface_light_directional.fs
+[91/905] Minifying shader surface_light_indirect.fs
+[92/905] Minifying shader surface_light_punctual.fs
+[93/905] Minifying shader surface_light_reflections.fs
+[94/905] Minifying shader surface_lighting.fs
+[95/905] Minifying shader surface_main.cs
+[96/905] Minifying shader surface_main.fs
+[97/905] Minifying shader surface_main.vs
+[98/905] Minifying shader surface_material.fs
+[99/905] Minifying shader surface_material_inputs.fs
+[100/905] Minifying shader surface_material_inputs.vs
+[101/905] Minifying shader surface_shading_lit.fs
+[102/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/table2.cpp.o
+[103/905] Minifying shader surface_shading_lit_custom.fs
+[104/905] Minifying shader surface_shading_model_cloth.fs
+[105/905] Minifying shader surface_shading_model_subsurface.fs
+[106/905] Minifying shader surface_shading_parameters.fs
+[107/905] Minifying shader surface_shading_model_standard.fs
+[108/905] Minifying shader surface_shading_reflections.fs
+[109/905] Minifying shader surface_shadowing.fs
+[110/905] Minifying shader surface_shading_unlit.fs
+[111/905] Minifying shader surface_shadowing.glsl
+[112/905] Minifying shader surface_types.glsl
+[113/905] Generating generated/dummy.c
+[114/905] Minifying shader surface_varyings.glsl
+[115/905] Aggregating shaders
+[116/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/text.cpp.o
+[117/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/text_handler.cpp.o
+[118/905] Building CXX object third_party/glslang/tnt/glslang/CMakeFiles/glslang.dir/__/MachineIndependent/Intermediate.cpp.o
+[119/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/val/validate_adjacency.cpp.o
+[120/905] Building CXX object third_party/glslang/tnt/glslang/CMakeFiles/glslang.dir/__/MachineIndependent/Initialize.cpp.o
+[121/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/val/validate_barriers.cpp.o
+[122/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/val/validate_atomics.cpp.o
+[123/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/val/validate_bitwise.cpp.o
+[124/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/val/validate_arithmetics.cpp.o
+[125/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/val/validate_annotation.cpp.o
+[126/905] Building CXX object third_party/glslang/tnt/glslang/CMakeFiles/glslang.dir/__/MachineIndependent/iomapper.cpp.o
+[127/905] Building CXX object third_party/glslang/tnt/glslang/CMakeFiles/glslang.dir/__/MachineIndependent/glslang_tab.cpp.o
+[128/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/val/validate.cpp.o
+[129/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/val/validate_capability.cpp.o
+[130/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/val/validate_constants.cpp.o
+[131/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/val/validate_composites.cpp.o
+[132/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/val/validate_conversion.cpp.o
+[133/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/val/validate_dot_product.cpp.o
+[134/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/val/validate_debug.cpp.o
+[135/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/val/validate_execution_limitations.cpp.o
+[136/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/val/validate_derivatives.cpp.o
+[137/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/val/validate_function.cpp.o
+[138/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/val/validate_graph.cpp.o
+[139/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/val/validate_group.cpp.o
+[140/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/val/validate_decorations.cpp.o
+[141/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/val/validate_extensions.cpp.o
+[142/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/val/validate_cfg.cpp.o
+[143/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/val/validate_explicit_layout.cpp.o
+[144/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/val/validate_layout.cpp.o
+[145/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/val/validate_literals.cpp.o
+[146/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/val/validate_id.cpp.o
+[147/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/val/validate_builtins.cpp.o
+[148/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/val/validate_logicals.cpp.o
+[149/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/val/validate_image.cpp.o
+[150/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/val/validate_memory_semantics.cpp.o
+[151/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/val/validate_logical_pointers.cpp.o
+[152/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/val/validate_instruction.cpp.o
+[153/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/val/validate_interfaces.cpp.o
+[154/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/val/validate_mesh_shading.cpp.o
+[155/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/val/validate_pipe.cpp.o
+[156/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/val/validate_non_uniform.cpp.o
+[157/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/val/validate_primitives.cpp.o
+[158/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/val/validate_ray_query.cpp.o
+[159/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/val/basic_block.cpp.o
+[160/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/val/validate_small_type_uses.cpp.o
+[161/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/val/validate_misc.cpp.o
+[162/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/val/validate_mode_setting.cpp.o
+[163/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/val/validate_scopes.cpp.o
+[164/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/util/timer.cpp.o
+[165/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/val/validate_ray_tracing_reorder.cpp.o
+[166/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/val/instruction.cpp.o
+[167/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/val/validate_ray_tracing.cpp.o
+[168/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/val/validate_memory.cpp.o
+[169/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/val/validate_tensor.cpp.o
+[170/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/val/validate_tensor_layout.cpp.o
+[171/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/val/validate_invalid_type.cpp.o
+[172/905] Building CXX object third_party/glslang/tnt/glslang/CMakeFiles/glslang.dir/__/MachineIndependent/PoolAlloc.cpp.o
+[173/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/val/construct.cpp.o
+[174/905] Building CXX object third_party/glslang/tnt/glslang/CMakeFiles/glslang.dir/__/MachineIndependent/RemoveTree.cpp.o
+[175/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/val/validate_type.cpp.o
+[176/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/val/function.cpp.o
+[177/905] Building CXX object third_party/glslang/tnt/glslang/CMakeFiles/glslang.dir/__/MachineIndependent/intermOut.cpp.o
+[178/905] Building CXX object third_party/glslang/tnt/glslang/CMakeFiles/glslang.dir/__/MachineIndependent/limits.cpp.o
+[179/905] Building CXX object third_party/glslang/tnt/glslang/CMakeFiles/glslang.dir/__/MachineIndependent/Scan.cpp.o
+[180/905] Building CXX object third_party/glslang/tnt/glslang/CMakeFiles/glslang.dir/__/MachineIndependent/parseConst.cpp.o
+[181/905] Building CXX object third_party/glslang/tnt/glslang/CMakeFiles/glslang.dir/__/MachineIndependent/Versions.cpp.o
+[182/905] Building CXX object third_party/glslang/tnt/glslang/CMakeFiles/glslang.dir/__/MachineIndependent/ParseContextBase.cpp.o
+[183/905] Linking CXX static library third_party/glslang/tnt/glslang/OSDependent/Unix/libOSDependent.a
+[184/905] Building CXX object third_party/glslang/tnt/glslang/CMakeFiles/glslang.dir/__/MachineIndependent/SpirvIntrinsics.cpp.o
+[185/905] Building CXX object third_party/glslang/tnt/glslang/CMakeFiles/glslang.dir/__/MachineIndependent/SymbolTable.cpp.o
+[186/905] Building CXX object third_party/glslang/tnt/glslang/CMakeFiles/glslang.dir/__/MachineIndependent/reflection.cpp.o
+[187/905] Building CXX object third_party/glslang/tnt/glslang/CMakeFiles/glslang.dir/__/GenericCodeGen/CodeGen.cpp.o
+[188/905] Building CXX object third_party/glslang/tnt/glslang/CMakeFiles/glslang.dir/__/GenericCodeGen/Link.cpp.o
+[189/905] Building CXX object third_party/glslang/tnt/glslang/CMakeFiles/glslang.dir/__/MachineIndependent/ShaderLang.cpp.o
+[190/905] Building CXX object third_party/spirv-tools/source/CMakeFiles/SPIRV-Tools-static.dir/val/validation_state.cpp.o
+[191/905] Building CXX object third_party/glslang/tnt/glslang/CMakeFiles/glslang.dir/__/MachineIndependent/preprocessor/PpContext.cpp.o
+[192/905] Building CXX object third_party/glslang/tnt/glslang/CMakeFiles/glslang.dir/__/MachineIndependent/preprocessor/PpAtom.cpp.o
+[193/905] Building C object shaders/CMakeFiles/shaders.dir/generated/dummy.c.o
+cc1: warning: command-line option ‘-fno-rtti’ is valid for C++/D/ObjC++ but not for C
+[194/905] Building ASM object shaders/CMakeFiles/shaders.dir/generated/shaders.S.o
+[195/905] Building CXX object third_party/glslang/tnt/glslang/CMakeFiles/glslang.dir/__/MachineIndependent/preprocessor/Pp.cpp.o
+[196/905] Building CXX object third_party/spirv-cross/tnt/CMakeFiles/spirv-cross-core.dir/__/spirv_cfg.cpp.o
+[197/905] Building CXX object third_party/smol-v/tnt/CMakeFiles/smol-v.dir/__/source/smolv.cpp.o
+[198/905] Building CXX object third_party/glslang/tnt/glslang/CMakeFiles/glslang.dir/__/MachineIndependent/propagateNoContraction.cpp.o
+[199/905] Building CXX object third_party/glslang/tnt/glslang/CMakeFiles/glslang.dir/__/MachineIndependent/preprocessor/PpScanner.cpp.o
+[200/905] Building CXX object third_party/glslang/tnt/glslang/CMakeFiles/glslang.dir/__/MachineIndependent/linkValidate.cpp.o
+[201/905] Building CXX object third_party/glslang/tnt/glslang/CMakeFiles/glslang.dir/__/MachineIndependent/preprocessor/PpTokens.cpp.o
+[202/905] Building CXX object libs/filabridge/CMakeFiles/filabridge.dir/src/Variant.cpp.o
+[203/905] Building CXX object third_party/spirv-cross/tnt/CMakeFiles/spirv-cross-core.dir/__/spirv_cross_parsed_ir.cpp.o
+[204/905] Building CXX object libs/filabridge/CMakeFiles/filabridge.dir/src/BufferInterfaceBlock.cpp.o
+[205/905] Building CXX object third_party/spirv-cross/tnt/CMakeFiles/spirv-cross-core.dir/__/spirv_parser.cpp.o
+[206/905] Building CXX object libs/filabridge/CMakeFiles/filabridge.dir/src/DescriptorSets.cpp.o
+[207/905] Building CXX object libs/filabridge/CMakeFiles/filabridge.dir/src/SamplerInterfaceBlock.cpp.o
+[208/905] Linking CXX static library third_party/spirv-tools/source/libSPIRV-Tools.a
+[209/905] Building CXX object third_party/glslang/tnt/glslang/CMakeFiles/glslang.dir/__/MachineIndependent/ParseHelper.cpp.o
+[210/905] Building CXX object third_party/spirv-cross/tnt/CMakeFiles/spirv-cross-core.dir/__/spirv_cross.cpp.o
+[211/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/fix_func_call_arguments.cpp.o
+[212/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/block_merge_pass.cpp.o
+[213/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/analyze_live_input_pass.cpp.o
+[214/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/cfg_cleanup_pass.cpp.o
+[215/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/basic_block.cpp.o
+[216/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/aggressive_dead_code_elim_pass.cpp.o
+[217/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/build_module.cpp.o
+[218/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/amd_ext_to_khr.cpp.o
+[219/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/control_dependence.cpp.o
+[220/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/block_merge_util.cpp.o
+[221/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/code_sink.cpp.o
+[222/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/ccp_pass.cpp.o
+[223/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/cfg.cpp.o
+[224/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/combine_access_chains.cpp.o
+[225/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/composite.cpp.o
+[226/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/compact_ids_pass.cpp.o
+[227/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/def_use_manager.cpp.o
+[228/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/dataflow.cpp.o
+[229/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/convert_to_half_pass.cpp.o
+[230/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/convert_to_sampled_image_pass.cpp.o
+[231/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/const_folding_rules.cpp.o
+[232/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/dead_insert_elim_pass.cpp.o
+[233/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/dead_variable_elimination.cpp.o
+[234/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/decoration_manager.cpp.o
+[235/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/constants.cpp.o
+[236/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/copy_prop_arrays.cpp.o
+[237/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/convert_to_untyped.cpp.o
+[238/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/dead_branch_elim_pass.cpp.o
+[239/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/desc_sroa_util.cpp.o
+[240/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/desc_sroa.cpp.o
+[241/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/debug_info_manager.cpp.o
+[242/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/feature_manager.cpp.o
+[243/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/dominator_analysis.cpp.o
+[244/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/eliminate_dead_functions_pass.cpp.o
+[245/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/graph.cpp.o
+[246/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/eliminate_dead_constant_pass.cpp.o
+[247/905] Building CXX object third_party/spirv-cross/tnt/CMakeFiles/spirv-cross-msl.dir/__/spirv_msl.cpp.o
+[248/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/eliminate_dead_functions_util.cpp.o
+[249/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/eliminate_dead_io_components_pass.cpp.o
+[250/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/eliminate_dead_members_pass.cpp.o
+[251/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/eliminate_dead_output_stores_pass.cpp.o
+[252/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/fix_storage_class.cpp.o
+[253/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/flatten_decoration_pass.cpp.o
+[254/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/dominator_tree.cpp.o
+[255/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/instruction_list.cpp.o
+[256/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/freeze_spec_constant_value_pass.cpp.o
+[257/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/fold.cpp.o
+[258/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/fold_spec_constant_op_and_composite_pass.cpp.o
+[259/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/function.cpp.o
+[260/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/inline_exhaustive_pass.cpp.o
+[261/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/if_conversion.cpp.o
+[262/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/folding_rules.cpp.o
+[263/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/inline_opaque_pass.cpp.o
+[264/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/graphics_robust_access_pass.cpp.o
+[265/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/opextinst_forward_ref_fixup_pass.cpp.o
+[266/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/interp_fixup_pass.cpp.o
+[267/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/inline_pass.cpp.o
+[268/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/instruction.cpp.o
+[269/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/interface_var_sroa.cpp.o
+[270/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/licm_pass.cpp.o
+[271/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/ir_loader.cpp.o
+[272/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/invocation_interlock_placement_pass.cpp.o
+[273/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/legalize_multidim_array_pass.cpp.o
+[274/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/liveness.cpp.o
+[275/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/local_redundancy_elimination.cpp.o
+[276/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/ir_context.cpp.o
+[277/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/local_access_chain_convert_pass.cpp.o
+[278/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/local_single_block_elim_pass.cpp.o
+[279/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/local_single_store_elim_pass.cpp.o
+[280/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/loop_dependence_helpers.cpp.o
+[281/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/loop_fusion_pass.cpp.o
+[282/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/loop_dependence.cpp.o
+[283/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/loop_descriptor.cpp.o
+[284/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/loop_fusion.cpp.o
+[285/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/loop_unroller.cpp.o
+[286/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/loop_fission.cpp.o
+[287/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/loop_utils.cpp.o
+[288/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/loop_peeling.cpp.o
+[289/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/mem_pass.cpp.o
+[290/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/modify_maximal_reconvergence.cpp.o
+[291/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/loop_unswitch_pass.cpp.o
+[292/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/pass_manager.cpp.o
+[293/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/module.cpp.o
+[294/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/pass.cpp.o
+[295/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/merge_return_pass.cpp.o
+[296/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/private_to_local_pass.cpp.o
+[297/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/redundancy_elimination.cpp.o
+[298/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/relax_float_ops_pass.cpp.o
+[299/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/propagator.cpp.o
+[300/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/scalar_analysis_simplification.cpp.o
+[301/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/register_pressure.cpp.o
+[302/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/reduce_load_size.cpp.o
+[303/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/remove_dontinline_pass.cpp.o
+[304/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/canonicalize_ids_pass.cpp.o
+[305/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/remove_unused_interface_variables_pass.cpp.o
+[306/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/replace_desc_array_access_using_var_index.cpp.o
+[307/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/remove_duplicates_pass.cpp.o
+[308/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/replace_invalid_opc.cpp.o
+[309/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/resolve_binding_conflicts_pass.cpp.o
+[310/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/scalar_analysis.cpp.o
+[311/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/set_spec_constant_default_value_pass.cpp.o
+[312/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/simplification_pass.cpp.o
+[313/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/scalar_replacement_pass.cpp.o
+[314/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/optimizer.cpp.o
+[315/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/spread_volatile_semantics.cpp.o
+[316/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/strip_debug_info_pass.cpp.o
+[317/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/strip_nonsemantic_info_pass.cpp.o
+[318/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/strength_reduction_pass.cpp.o
+[319/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/split_combined_image_sampler_pass.cpp.o
+[320/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/ssa_rewrite_pass.cpp.o
+[321/905] Linking CXX static library third_party/glslang/tnt/glslang/libglslang.a
+[322/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/types.cpp.o
+[323/905] Building CXX object third_party/glslang/tnt/SPIRV/CMakeFiles/SPIRV.dir/__/Logger.cpp.o
+[324/905] Building CXX object third_party/glslang/tnt/SPIRV/CMakeFiles/SPIRV.dir/__/InReadableOrder.cpp.o
+[325/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/struct_cfg_analysis.cpp.o
+[326/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/switch_descriptorset_pass.cpp.o
+[327/905] Linking CXX static library third_party/spirv-cross/tnt/libspirv-cross-core.a
+[328/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/struct_packing_pass.cpp.o
+[329/905] Linking CXX static library third_party/spirv-cross/tnt/libspirv-cross-msl.a
+[330/905] Linking C static library shaders/libshaders.a
+[331/905] Linking CXX static library libs/filabridge/libfilabridge.a
+[332/905] Linking CXX static library third_party/smol-v/tnt/libsmol-v.a
+[333/905] Building CXX object third_party/glslang/tnt/SPIRV/CMakeFiles/SPIRV.dir/__/disassemble.cpp.o
+[334/905] Building CXX object third_party/glslang/tnt/SPIRV/CMakeFiles/SPIRV.dir/__/doc.cpp.o
+[335/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/unify_const_pass.cpp.o
+[336/905] Building CXX object libs/filamat/CMakeFiles/filamat.dir/src/eiff/CompressedStringChunk.cpp.o
+[337/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/trim_capabilities_pass.cpp.o
+[338/905] Building CXX object libs/filamat/CMakeFiles/filamat.dir/src/eiff/Chunk.cpp.o
+[339/905] Building CXX object libs/filamat/CMakeFiles/filamat.dir/src/eiff/ChunkContainer.cpp.o
+[340/905] Building CXX object third_party/glslang/tnt/SPIRV/CMakeFiles/SPIRV.dir/__/SpvPostProcess.cpp.o
+[341/905] Building CXX object libs/filamat/CMakeFiles/filamat.dir/src/eiff/SimpleFieldChunk.cpp.o
+[342/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/vector_dce.cpp.o
+[343/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/value_number_table.cpp.o
+[344/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/workaround1209.cpp.o
+[345/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/upgrade_memory_model.cpp.o
+[346/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/type_manager.cpp.o
+[347/905] Building CXX object third_party/spirv-tools/source/opt/CMakeFiles/SPIRV-Tools-opt.dir/wrap_opkill.cpp.o
+[348/905] Building CXX object third_party/glslang/tnt/SPIRV/CMakeFiles/SPIRV.dir/__/SpvBuilder.cpp.o
+[349/905] Building CXX object libs/filamat/CMakeFiles/filamat.dir/src/eiff/DictionaryTextChunk.cpp.o
+[350/905] Building CXX object libs/filamat/CMakeFiles/filamat.dir/src/eiff/MaterialTextChunk.cpp.o
+[351/905] Building CXX object libs/filamat/CMakeFiles/filamat.dir/src/eiff/LineDictionary.cpp.o
+[352/905] Building CXX object libs/filamat/CMakeFiles/filamat.dir/src/eiff/MaterialInterfaceBlockChunk.cpp.o
+[353/905] Building CXX object libs/filamat/CMakeFiles/filamat.dir/src/shaders/SibGenerator.cpp.o
+[354/905] Building CXX object libs/filamat/CMakeFiles/filamat.dir/src/eiff/BlobDictionary.cpp.o
+[355/905] Building CXX object libs/filamat/CMakeFiles/filamat.dir/src/eiff/DictionaryMetalLibraryChunk.cpp.o
+[356/905] Building CXX object libs/filamat/CMakeFiles/filamat.dir/src/eiff/DictionarySpirvChunk.cpp.o
+[357/905] Building CXX object libs/filamat/CMakeFiles/filamat.dir/src/shaders/CodeGenerator.cpp.o
+[358/905] Building CXX object libs/filamat/CMakeFiles/filamat.dir/src/shaders/ShaderGenerator.cpp.o
+[359/905] Building CXX object libs/filamat/CMakeFiles/filamat.dir/src/MaterialVariants.cpp.o
+[360/905] Building C object third_party/libz/tnt/CMakeFiles/z.dir/__/compress.c.o
+cc1: warning: command-line option ‘-fno-rtti’ is valid for C++/D/ObjC++ but not for C
+[361/905] Building C object third_party/libz/tnt/CMakeFiles/z.dir/__/adler32.c.o
+cc1: warning: command-line option ‘-fno-rtti’ is valid for C++/D/ObjC++ but not for C
+[362/905] Building C object third_party/libz/tnt/CMakeFiles/z.dir/__/crc32.c.o
+cc1: warning: command-line option ‘-fno-rtti’ is valid for C++/D/ObjC++ but not for C
+[363/905] Building C object third_party/libz/tnt/CMakeFiles/z.dir/__/gzclose.c.o
+cc1: warning: command-line option ‘-fno-rtti’ is valid for C++/D/ObjC++ but not for C
+[364/905] Building C object third_party/libz/tnt/CMakeFiles/z.dir/__/gzlib.c.o
+cc1: warning: command-line option ‘-fno-rtti’ is valid for C++/D/ObjC++ but not for C
+[365/905] Building C object third_party/libz/tnt/CMakeFiles/z.dir/__/deflate.c.o
+cc1: warning: command-line option ‘-fno-rtti’ is valid for C++/D/ObjC++ but not for C
+[366/905] Building C object third_party/libz/tnt/CMakeFiles/z.dir/__/gzread.c.o
+cc1: warning: command-line option ‘-fno-rtti’ is valid for C++/D/ObjC++ but not for C
+[367/905] Building C object third_party/libz/tnt/CMakeFiles/z.dir/__/gzwrite.c.o
+cc1: warning: command-line option ‘-fno-rtti’ is valid for C++/D/ObjC++ but not for C
+[368/905] Building CXX object libs/filamat/CMakeFiles/filamat.dir/src/shaders/UibGenerator.cpp.o
+[369/905] Building C object third_party/libz/tnt/CMakeFiles/z.dir/__/infback.c.o
+cc1: warning: command-line option ‘-fno-rtti’ is valid for C++/D/ObjC++ but not for C
+[370/905] Building C object third_party/libz/tnt/CMakeFiles/z.dir/__/inftrees.c.o
+cc1: warning: command-line option ‘-fno-rtti’ is valid for C++/D/ObjC++ but not for C
+[371/905] Building C object third_party/libz/tnt/CMakeFiles/z.dir/__/inflate.c.o
+cc1: warning: command-line option ‘-fno-rtti’ is valid for C++/D/ObjC++ but not for C
+[372/905] Building C object third_party/libz/tnt/CMakeFiles/z.dir/__/inffast.c.o
+cc1: warning: command-line option ‘-fno-rtti’ is valid for C++/D/ObjC++ but not for C
+[373/905] Building C object third_party/libz/tnt/CMakeFiles/z.dir/__/uncompr.c.o
+cc1: warning: command-line option ‘-fno-rtti’ is valid for C++/D/ObjC++ but not for C
+[374/905] Building CXX object libs/filamat/CMakeFiles/filamat.dir/src/SpirvFixup.cpp.o
+[375/905] Building C object third_party/libz/tnt/CMakeFiles/z.dir/__/trees.c.o
+cc1: warning: command-line option ‘-fno-rtti’ is valid for C++/D/ObjC++ but not for C
+[376/905] Building C object third_party/libz/tnt/CMakeFiles/z.dir/__/zutil.c.o
+cc1: warning: command-line option ‘-fno-rtti’ is valid for C++/D/ObjC++ but not for C
+[377/905] Building CXX object libs/filamat/CMakeFiles/filamat.dir/src/ShaderMinifier.cpp.o
+[378/905] Building CXX object libs/filamat/CMakeFiles/filamat.dir/src/eiff/MaterialBinaryChunk.cpp.o
+[379/905] Building CXX object third_party/basisu/tnt/CMakeFiles/basis_transcoder.dir/__/transcoder/basisu_transcoder.cpp.o
+[380/905] Building CXX object third_party/basisu/tnt/CMakeFiles/basis_encoder.dir/__/encoder/3rdparty/android_astc_decomp.cpp.o
+[381/905] Building CXX object libs/image/CMakeFiles/image.dir/src/ImageOps.cpp.o
+[382/905] Building CXX object libs/image/CMakeFiles/image.dir/src/LinearImage.cpp.o
+[383/905] Building CXX object third_party/glslang/tnt/SPIRV/CMakeFiles/SPIRV.dir/__/GlslangToSpv.cpp.o
+[384/905] Building CXX object libs/image/CMakeFiles/image.dir/src/ImageSampler.cpp.o
+[385/905] Building CXX object libs/filamat/CMakeFiles/filamat.dir/src/Enums.cpp.o
+[386/905] Building CXX object libs/filamat/CMakeFiles/filamat.dir/src/MetalArgumentBuffer.cpp.o
+[387/905] Building CXX object libs/image/CMakeFiles/image.dir/src/Ktx1Bundle.cpp.o
+[388/905] Building CXX object libs/filamat/CMakeFiles/filamat.dir/src/sca/ASTHelpers.cpp.o
+[389/905] Building CXX object libs/filamat/CMakeFiles/filamat.dir/src/MaterialBuilder.cpp.o
+[390/905] Building CXX object third_party/basisu/tnt/CMakeFiles/basis_encoder.dir/__/encoder/basisu_astc_hdr_common.cpp.o
+[391/905] Linking CXX static library third_party/glslang/tnt/SPIRV/libSPIRV.a
+[392/905] Building CXX object third_party/basisu/tnt/CMakeFiles/basis_encoder.dir/__/encoder/basisu_backend.cpp.o
+[393/905] Building CXX object third_party/basisu/tnt/CMakeFiles/basis_encoder.dir/__/encoder/basisu_astc_ldr_common.cpp.o
+[394/905] Building CXX object libs/filamat/CMakeFiles/filamat.dir/src/sca/GLSLTools.cpp.o
+[395/905] Building CXX object third_party/basisu/tnt/CMakeFiles/basis_encoder.dir/__/encoder/3rdparty/tinyexr.cpp.o
+[396/905] Building CXX object third_party/basisu/tnt/CMakeFiles/basis_encoder.dir/__/encoder/basisu_astc_hdr_6x6_enc.cpp.o
+[397/905] Building CXX object third_party/basisu/tnt/CMakeFiles/basis_encoder.dir/__/encoder/basisu_basis_file.cpp.o
+[398/905] Building CXX object third_party/basisu/tnt/CMakeFiles/basis_encoder.dir/__/encoder/basisu_bc7enc.cpp.o
+[399/905] Building CXX object third_party/basisu/tnt/CMakeFiles/basis_encoder.dir/__/encoder/basisu_etc.cpp.o
+[400/905] Building CXX object third_party/basisu/tnt/CMakeFiles/basis_encoder.dir/__/encoder/basisu_kernels_sse.cpp.o
+[401/905] Building CXX object third_party/basisu/tnt/CMakeFiles/basis_encoder.dir/__/encoder/jpgd.cpp.o
+[402/905] Building CXX object third_party/basisu/tnt/CMakeFiles/basis_encoder.dir/__/encoder/basisu_resampler.cpp.o
+[403/905] Building CXX object third_party/basisu/tnt/CMakeFiles/basis_encoder.dir/__/encoder/basisu_enc.cpp.o
+[404/905] Generating dummy.c
+[405/905] Building CXX object third_party/basisu/tnt/CMakeFiles/basis_encoder.dir/__/encoder/basisu_gpu_texture.cpp.o
+[406/905] Generating matdbg_resources.bin, matdbg_resources.S, matdbg_resources.apple.S, matdbg_resources.h
+[407/905] Building CXX object third_party/basisu/tnt/CMakeFiles/basis_encoder.dir/__/encoder/basisu_resample_filters.cpp.o
+[408/905] Building CXX object third_party/basisu/tnt/CMakeFiles/basis_encoder.dir/__/encoder/basisu_ssim.cpp.o
+[409/905] Building CXX object libs/filament-matp/CMakeFiles/matp.dir/src/JsonishLexer.cpp.o
+[410/905] Building CXX object third_party/basisu/tnt/CMakeFiles/basis_encoder.dir/__/encoder/basisu_uastc_hdr_4x4_enc.cpp.o
+[411/905] Building CXX object third_party/basisu/tnt/CMakeFiles/basis_encoder.dir/__/encoder/basisu_opencl.cpp.o
+[412/905] Building CXX object third_party/basisu/tnt/CMakeFiles/basis_encoder.dir/__/encoder/pvpngreader.cpp.o
+[413/905] Building CXX object third_party/basisu/tnt/CMakeFiles/basis_encoder.dir/__/encoder/basisu_astc_ldr_encode.cpp.o
+[414/905] Building CXX object third_party/basisu/tnt/CMakeFiles/basis_encoder.dir/__/encoder/basisu_pvrtc1_4.cpp.o
+[415/905] Building C object third_party/libpng/tnt/CMakeFiles/png.dir/__/pngerror.c.o
+cc1: warning: command-line option ‘-fno-rtti’ is valid for C++/D/ObjC++ but not for C
+[416/905] Building C object third_party/libpng/tnt/CMakeFiles/png.dir/__/pngget.c.o
+cc1: warning: command-line option ‘-fno-rtti’ is valid for C++/D/ObjC++ but not for C
+[417/905] Building C object third_party/libpng/tnt/CMakeFiles/png.dir/__/png.c.o
+cc1: warning: command-line option ‘-fno-rtti’ is valid for C++/D/ObjC++ but not for C
+[418/905] Building C object third_party/libpng/tnt/CMakeFiles/png.dir/__/pngpread.c.o
+cc1: warning: command-line option ‘-fno-rtti’ is valid for C++/D/ObjC++ but not for C
+[419/905] Building CXX object libs/filament-matp/CMakeFiles/matp.dir/src/MaterialLexer.cpp.o
+[420/905] Building C object third_party/libpng/tnt/CMakeFiles/png.dir/__/pngmem.c.o
+cc1: warning: command-line option ‘-fno-rtti’ is valid for C++/D/ObjC++ but not for C
+[421/905] Building CXX object third_party/basisu/tnt/CMakeFiles/basis_encoder.dir/__/encoder/basisu_comp.cpp.o
+[422/905] Building C object third_party/libpng/tnt/CMakeFiles/png.dir/__/pngread.c.o
+cc1: warning: command-line option ‘-fno-rtti’ is valid for C++/D/ObjC++ but not for C
+[423/905] Building CXX object third_party/basisu/tnt/CMakeFiles/basis_encoder.dir/__/encoder/basisu_uastc_enc.cpp.o
+[424/905] Building CXX object libs/filament-matp/CMakeFiles/matp.dir/src/DirIncluder.cpp.o
+[425/905] Building CXX object libs/filament-matp/CMakeFiles/matp.dir/src/Includes.cpp.o
+[426/905] Building C object third_party/libpng/tnt/CMakeFiles/png.dir/__/pngrio.c.o
+cc1: warning: command-line option ‘-fno-rtti’ is valid for C++/D/ObjC++ but not for C
+[427/905] Building C object third_party/libpng/tnt/CMakeFiles/png.dir/__/pngwio.c.o
+cc1: warning: command-line option ‘-fno-rtti’ is valid for C++/D/ObjC++ but not for C
+[428/905] Building C object third_party/libpng/tnt/CMakeFiles/png.dir/__/pngwtran.c.o
+cc1: warning: command-line option ‘-fno-rtti’ is valid for C++/D/ObjC++ but not for C
+[429/905] Building CXX object libs/filamat/CMakeFiles/filamat.dir/src/GLSLPostProcessor.cpp.o
+[430/905] Building C object third_party/libpng/tnt/CMakeFiles/png.dir/__/pngtrans.c.o
+cc1: warning: command-line option ‘-fno-rtti’ is valid for C++/D/ObjC++ but not for C
+[431/905] Building C object third_party/libpng/tnt/CMakeFiles/png.dir/__/pngwrite.c.o
+cc1: warning: command-line option ‘-fno-rtti’ is valid for C++/D/ObjC++ but not for C
+[432/905] Building C object third_party/libpng/tnt/CMakeFiles/png.dir/__/pngset.c.o
+cc1: warning: command-line option ‘-fno-rtti’ is valid for C++/D/ObjC++ but not for C
+[433/905] Building C object third_party/libpng/tnt/CMakeFiles/png.dir/__/pngrutil.c.o
+cc1: warning: command-line option ‘-fno-rtti’ is valid for C++/D/ObjC++ but not for C
+[434/905] Building C object third_party/libpng/tnt/CMakeFiles/png.dir/__/pngrtran.c.o
+cc1: warning: command-line option ‘-fno-rtti’ is valid for C++/D/ObjC++ but not for C
+[435/905] Building C object third_party/libpng/tnt/CMakeFiles/png.dir/__/pngwutil.c.o
+cc1: warning: command-line option ‘-fno-rtti’ is valid for C++/D/ObjC++ but not for C
+[436/905] Building CXX object libs/filament-matp/CMakeFiles/matp.dir/src/JsonishParser.cpp.o
+[437/905] Linking C static library third_party/libz/tnt/libz.a
+[438/905] Building CXX object third_party/spirv-cross/tnt/CMakeFiles/spirv-cross-glsl.dir/__/spirv_glsl.cpp.o
+[439/905] Building CXX object third_party/basisu/tnt/CMakeFiles/basis_encoder.dir/__/encoder/basisu_frontend.cpp.o
+[440/905] Building CXX object libs/filaflat/CMakeFiles/filaflat.dir/src/Unflattener.cpp.o
+[441/905] Linking CXX static library third_party/spirv-cross/tnt/libspirv-cross-glsl.a
+[442/905] Building CXX object libs/ibl/CMakeFiles/ibl.dir/src/Image.cpp.o
+[443/905] Building CXX object libs/filaflat/CMakeFiles/filaflat.dir/src/ChunkContainer.cpp.o
+[444/905] Building CXX object libs/ibl/CMakeFiles/ibl.dir/src/Cubemap.cpp.o
+[445/905] Building C object libs/matdbg/CMakeFiles/matdbg_resources.dir/dummy.c.o
+cc1: warning: command-line option ‘-fno-rtti’ is valid for C++/D/ObjC++ but not for C
+[446/905] Building ASM object libs/matdbg/CMakeFiles/matdbg_resources.dir/matdbg_resources.S.o
+[447/905] Building CXX object libs/filaflat/CMakeFiles/filaflat.dir/src/DictionaryReader.cpp.o
+[448/905] Building CXX object libs/bluegl/CMakeFiles/bluegl.dir/src/BlueGLLinux.cpp.o
+[449/905] Building ASM object libs/bluegl/CMakeFiles/bluegl.dir/src/BlueGLCoreLinuxUniversalImpl.S.o
+[450/905] Building CXX object libs/ibl/CMakeFiles/ibl.dir/src/CubemapUtils.cpp.o
+[451/905] Building CXX object libs/bluevk/CMakeFiles/bluevk.dir/src/BlueVKLinuxAndroid.cpp.o
+[452/905] Building CXX object libs/bluegl/CMakeFiles/bluegl.dir/src/BlueGL.cpp.o
+[453/905] Building CXX object third_party/civetweb/tnt/CMakeFiles/civetweb.dir/__/src/CivetServer.cpp.o
+[454/905] Building CXX object libs/ibl/CMakeFiles/ibl.dir/src/CubemapSH.cpp.o
+[455/905] Building C object third_party/civetweb/tnt/CMakeFiles/civetweb.dir/__/src/civetweb.c.o
+cc1: warning: command-line option ‘-fno-rtti’ is valid for C++/D/ObjC++ but not for C
+[456/905] Building CXX object libs/filament-matp/CMakeFiles/matp.dir/src/MaterialParser.cpp.o
+[457/905] Building CXX object libs/filaflat/CMakeFiles/filaflat.dir/src/MaterialChunk.cpp.o
+[458/905] Building CXX object libs/ibl/CMakeFiles/ibl.dir/src/CubemapIBL.cpp.o
+[459/905] Building CXX object libs/bluevk/CMakeFiles/bluevk.dir/src/BlueVK.cpp.o
+[460/905] Building CXX object libs/imageio/CMakeFiles/imageio.dir/src/BasisEncoder.cpp.o
+[461/905] Building CXX object third_party/tinyexr/tnt/CMakeFiles/tinyexr.dir/tinyexr.cc.o
+[462/905] Building CXX object libs/imageio/CMakeFiles/imageio.dir/src/HDRDecoder.cpp.o
+[463/905] Linking C static library libs/matdbg/libmatdbg_resources.a
+[464/905] Building CXX object libs/imageio/CMakeFiles/imageio.dir/src/ImageDiffer.cpp.o
+[465/905] Linking CXX static library third_party/basisu/tnt/libbasis_transcoder.a
+[466/905] Building CXX object libs/imageio/CMakeFiles/imageio.dir/src/ImageDecoder.cpp.o
+[467/905] Building CXX object libs/imageio/CMakeFiles/imageio.dir/src/ImageEncoder.cpp.o
+[468/905] Linking CXX static library libs/image/libimage.a
+[469/905] Building CXX object tools/matc/CMakeFiles/matlang.dir/src/matc/Compiler.cpp.o
+[470/905] Building CXX object libs/filament-matp/CMakeFiles/matp.dir/src/ParametersProcessor.cpp.o
+[471/905] Building CXX object tools/matc/CMakeFiles/matlang.dir/src/matc/CommandlineConfig.cpp.o
+[472/905] Building CXX object libs/matdbg/CMakeFiles/matdbg.dir/src/CommonWriter.cpp.o
+[473/905] Building CXX object libs/matdbg/CMakeFiles/matdbg.dir/src/SourceFormatter.cpp.o
+[474/905] Building CXX object libs/matdbg/CMakeFiles/matdbg.dir/src/ApiHandler.cpp.o
+[475/905] Linking C static library third_party/libpng/tnt/libpng.a
+[476/905] Linking CXX static library libs/filaflat/libfilaflat.a
+[477/905] Building CXX object libs/matdbg/CMakeFiles/matdbg.dir/src/JsonWriter.cpp.o
+[478/905] Linking CXX static library libs/ibl/libibl.a
+[479/905] Linking CXX static library third_party/civetweb/tnt/libcivetweb.a
+[480/905] Linking CXX static library third_party/tinyexr/tnt/libtinyexr.a
+[481/905] Linking CXX static library third_party/basisu/tnt/libbasis_encoder.a
+[482/905] Building CXX object tools/matc/CMakeFiles/matlang.dir/src/matc/MaterialCompiler.cpp.o
+[483/905] Building CXX object filament/backend/CMakeFiles/backend.dir/src/Callable.cpp.o
+[484/905] Building CXX object filament/backend/CMakeFiles/backend.dir/src/CircularBuffer.cpp.o
+[485/905] Linking CXX static library libs/bluevk/libbluevk.a
+[486/905] Building CXX object libs/matdbg/CMakeFiles/matdbg.dir/src/ShaderInfo.cpp.o
+[487/905] Building CXX object libs/matdbg/CMakeFiles/matdbg.dir/src/TextWriter.cpp.o
+[488/905] Building CXX object filament/backend/CMakeFiles/backend.dir/src/BackendUtils.cpp.o
+[489/905] Building CXX object libs/matdbg/CMakeFiles/matdbg.dir/src/DebugServer.cpp.o
+[490/905] Building CXX object filament/backend/CMakeFiles/backend.dir/src/BlobCacheKey.cpp.o
+[491/905] Building CXX object filament/backend/CMakeFiles/backend.dir/src/Handle.cpp.o
+[492/905] Building CXX object filament/backend/CMakeFiles/backend.dir/src/CallbackManager.cpp.o
+[493/905] Building CXX object filament/backend/CMakeFiles/backend.dir/src/CompilerThreadPool.cpp.o
+[494/905] Building CXX object libs/matdbg/CMakeFiles/matdbg.dir/src/ShaderReplacer.cpp.o
+[495/905] Building CXX object libs/matdbg/CMakeFiles/matdbg.dir/src/ShaderExtractor.cpp.o
+[496/905] Building CXX object filament/backend/CMakeFiles/backend.dir/src/CommandBufferQueue.cpp.o
+[497/905] Building CXX object filament/backend/CMakeFiles/backend.dir/src/CommandStream.cpp.o
+[498/905] Building CXX object filament/backend/CMakeFiles/backend.dir/src/Driver.cpp.o
+[499/905] Building CXX object filament/backend/CMakeFiles/backend.dir/src/ThreadPriorityOverride.cpp.o
+[500/905] Linking CXX static library third_party/spirv-tools/source/opt/libSPIRV-Tools-opt.a
+[501/905] Building CXX object filament/backend/CMakeFiles/backend.dir/src/opengl/gl_headers.cpp.o
+[502/905] Building CXX object filament/backend/CMakeFiles/backend.dir/src/HandleAllocator.cpp.o
+[503/905] Building CXX object filament/backend/CMakeFiles/backend.dir/src/Platform.cpp.o
+[504/905] Building CXX object filament/backend/CMakeFiles/backend.dir/src/ostream.cpp.o
+[505/905] Building CXX object filament/backend/CMakeFiles/backend.dir/src/Program.cpp.o
+[506/905] Building CXX object filament/backend/CMakeFiles/backend.dir/src/noop/PlatformNoop.cpp.o
+[507/905] Building CXX object filament/backend/CMakeFiles/backend.dir/src/JobQueue.cpp.o
+[508/905] Building CXX object filament/backend/CMakeFiles/backend.dir/src/opengl/OpenGLBlobCache.cpp.o
+[509/905] Building CXX object filament/backend/CMakeFiles/backend.dir/src/opengl/GLWorkerSync.cpp.o
+[510/905] Building CXX object filament/backend/CMakeFiles/backend.dir/src/opengl/GLUtils.cpp.o
+[511/905] Building CXX object filament/backend/CMakeFiles/backend.dir/src/opengl/OpenGLContext.cpp.o
+[512/905] Building CXX object filament/backend/CMakeFiles/backend.dir/src/opengl/GLMemoryMappedBuffer.cpp.o
+[513/905] Building CXX object filament/backend/CMakeFiles/backend.dir/src/opengl/OpenGLState.cpp.o
+[514/905] Building CXX object filament/backend/CMakeFiles/backend.dir/src/PlatformFactory.cpp.o
+[515/905] Building CXX object filament/backend/CMakeFiles/backend.dir/src/opengl/GLDescriptorSet.cpp.o
+[516/905] Building CXX object filament/backend/CMakeFiles/backend.dir/src/opengl/platforms/PlatformGLX.cpp.o
+[517/905] Building CXX object filament/backend/CMakeFiles/backend.dir/src/opengl/OpenGLPlatform.cpp.o
+[518/905] Building CXX object filament/backend/CMakeFiles/backend.dir/src/opengl/OpenGLTimerQuery.cpp.o
+[519/905] Building CXX object filament/backend/CMakeFiles/backend.dir/src/opengl/OpenGLProgram.cpp.o
+[520/905] Building CXX object filament/backend/CMakeFiles/backend.dir/src/opengl/ShaderCompilerService.cpp.o
+[521/905] Building CXX object filament/backend/CMakeFiles/backend.dir/src/noop/NoopDriver.cpp.o
+[522/905] Building CXX object filament/backend/CMakeFiles/backend.dir/src/vulkan/VulkanAsyncHandles.cpp.o
+[523/905] Building CXX object filament/backend/CMakeFiles/backend.dir/src/vulkan/VulkanFencePool.cpp.o
+[524/905] Building CXX object filament/backend/CMakeFiles/backend.dir/src/vulkan/VulkanBufferCache.cpp.o
+[525/905] Building CXX object filament/backend/CMakeFiles/backend.dir/src/vulkan/VulkanFboCache.cpp.o
+[526/905] Building CXX object filament/backend/CMakeFiles/backend.dir/src/vulkan/VulkanContext.cpp.o
+[527/905] Building CXX object filament/backend/CMakeFiles/backend.dir/src/vulkan/VulkanDescriptorSetLayoutCache.cpp.o
+[528/905] Building CXX object filament/backend/CMakeFiles/backend.dir/src/vulkan/VulkanBlitter.cpp.o
+[529/905] Building CXX object filament/backend/CMakeFiles/backend.dir/src/vulkan/VulkanBufferProxy.cpp.o
+[530/905] Building CXX object filament/backend/CMakeFiles/backend.dir/src/vulkan/VulkanStreamedImageManager.cpp.o
+[531/905] Building CXX object filament/backend/CMakeFiles/backend.dir/src/vulkan/VulkanExternalImageManager.cpp.o
+[532/905] Building CXX object filament/backend/CMakeFiles/backend.dir/src/vulkan/VulkanCommands.cpp.o
+[533/905] Building CXX object filament/backend/CMakeFiles/backend.dir/src/vulkan/VulkanDescriptorSetCache.cpp.o
+[534/905] Building CXX object filament/backend/CMakeFiles/backend.dir/src/opengl/OpenGLDriver.cpp.o
+[535/905] Building CXX object filament/backend/CMakeFiles/backend.dir/src/vulkan/VulkanHandles.cpp.o
+In file included from /home/dev/feedback/uid80372/filament/backend/src/vulkan/VulkanDriver.h:27,
+                 from /home/dev/feedback/uid80372/filament/backend/src/vulkan/VulkanHandles.cpp:19:
+/home/dev/feedback/uid80372/filament/backend/src/vulkan/VulkanPipelineCache.h:76:31: warning: ‘filament::backend::VulkanPipelineCache::RasterState::frontFace’ is too small to hold all values of ‘VkFrontFace’ {aka ‘enum VkFrontFace’}
+   76 |         VkFrontFace           frontFace : 2;
+      |                               ^~~~~~~~~
+/home/dev/feedback/uid80372/filament/backend/src/vulkan/VulkanPipelineCache.h:81:31: warning: ‘filament::backend::VulkanPipelineCache::RasterState::srcColorBlendFactor’ is too small to hold all values of ‘VkBlendFactor’ {aka ‘enum VkBlendFactor’}
+   81 |         VkBlendFactor         srcColorBlendFactor : 5; // offset = 1 byte
+      |                               ^~~~~~~~~~~~~~~~~~~
+/home/dev/feedback/uid80372/filament/backend/src/vulkan/VulkanPipelineCache.h:82:31: warning: ‘filament::backend::VulkanPipelineCache::RasterState::dstColorBlendFactor’ is too small to hold all values of ‘VkBlendFactor’ {aka ‘enum VkBlendFactor’}
+   82 |         VkBlendFactor         dstColorBlendFactor : 5;
+      |                               ^~~~~~~~~~~~~~~~~~~
+/home/dev/feedback/uid80372/filament/backend/src/vulkan/VulkanPipelineCache.h:83:31: warning: ‘filament::backend::VulkanPipelineCache::RasterState::srcAlphaBlendFactor’ is too small to hold all values of ‘VkBlendFactor’ {aka ‘enum VkBlendFactor’}
+   83 |         VkBlendFactor         srcAlphaBlendFactor : 5;
+      |                               ^~~~~~~~~~~~~~~~~~~
+/home/dev/feedback/uid80372/filament/backend/src/vulkan/VulkanPipelineCache.h:84:31: warning: ‘filament::backend::VulkanPipelineCache::RasterState::dstAlphaBlendFactor’ is too small to hold all values of ‘VkBlendFactor’ {aka ‘enum VkBlendFactor’}
+   84 |         VkBlendFactor         dstAlphaBlendFactor : 5;
+      |                               ^~~~~~~~~~~~~~~~~~~
+[536/905] Building CXX object filament/backend/CMakeFiles/backend.dir/src/vulkan/VulkanMemory.cpp.o
+[537/905] Building CXX object filament/backend/CMakeFiles/backend.dir/src/vulkan/VulkanSamplerCache.cpp.o
+[538/905] Building CXX object filament/backend/CMakeFiles/backend.dir/src/vulkan/VulkanYcbcrConversionCache.cpp.o
+[539/905] Building CXX object filament/backend/CMakeFiles/backend.dir/src/vulkan/VulkanSemaphore.cpp.o
+[540/905] Building CXX object filament/backend/CMakeFiles/backend.dir/src/vulkan/VulkanSmallImagePool.cpp.o
+[541/905] Building CXX object filament/backend/CMakeFiles/backend.dir/src/vulkan/VulkanPipelineLayoutCache.cpp.o
+[542/905] Building CXX object filament/backend/CMakeFiles/backend.dir/src/vulkan/VulkanSemaphoreManager.cpp.o
+[543/905] Building CXX object filament/backend/CMakeFiles/backend.dir/src/vulkan/VulkanQueryManager.cpp.o
+[544/905] Building CXX object filament/backend/CMakeFiles/backend.dir/src/vulkan/VulkanPipelineCache.cpp.o
+In file included from /home/dev/feedback/uid80372/filament/backend/src/vulkan/VulkanPipelineCache.cpp:17:
+/home/dev/feedback/uid80372/filament/backend/src/vulkan/VulkanPipelineCache.h:76:31: warning: ‘filament::backend::VulkanPipelineCache::RasterState::frontFace’ is too small to hold all values of ‘VkFrontFace’ {aka ‘enum VkFrontFace’}
+   76 |         VkFrontFace           frontFace : 2;
+      |                               ^~~~~~~~~
+/home/dev/feedback/uid80372/filament/backend/src/vulkan/VulkanPipelineCache.h:81:31: warning: ‘filament::backend::VulkanPipelineCache::RasterState::srcColorBlendFactor’ is too small to hold all values of ‘VkBlendFactor’ {aka ‘enum VkBlendFactor’}
+   81 |         VkBlendFactor         srcColorBlendFactor : 5; // offset = 1 byte
+      |                               ^~~~~~~~~~~~~~~~~~~
+/home/dev/feedback/uid80372/filament/backend/src/vulkan/VulkanPipelineCache.h:82:31: warning: ‘filament::backend::VulkanPipelineCache::RasterState::dstColorBlendFactor’ is too small to hold all values of ‘VkBlendFactor’ {aka ‘enum VkBlendFactor’}
+   82 |         VkBlendFactor         dstColorBlendFactor : 5;
+      |                               ^~~~~~~~~~~~~~~~~~~
+/home/dev/feedback/uid80372/filament/backend/src/vulkan/VulkanPipelineCache.h:83:31: warning: ‘filament::backend::VulkanPipelineCache::RasterState::srcAlphaBlendFactor’ is too small to hold all values of ‘VkBlendFactor’ {aka ‘enum VkBlendFactor’}
+   83 |         VkBlendFactor         srcAlphaBlendFactor : 5;
+      |                               ^~~~~~~~~~~~~~~~~~~
+/home/dev/feedback/uid80372/filament/backend/src/vulkan/VulkanPipelineCache.h:84:31: warning: ‘filament::backend::VulkanPipelineCache::RasterState::dstAlphaBlendFactor’ is too small to hold all values of ‘VkBlendFactor’ {aka ‘enum VkBlendFactor’}
+   84 |         VkBlendFactor         dstAlphaBlendFactor : 5;
+      |                               ^~~~~~~~~~~~~~~~~~~
+[545/905] Building CXX object filament/backend/CMakeFiles/backend.dir/src/vulkan/VulkanStagePool.cpp.o
+[546/905] Building CXX object filament/backend/CMakeFiles/backend.dir/src/vulkan/VulkanSwapChain.cpp.o
+[547/905] Building CXX object filament/backend/CMakeFiles/backend.dir/src/vulkan/VulkanReadPixels.cpp.o
+[548/905] Building CXX object filament/backend/CMakeFiles/backend.dir/src/vulkan/memory/Resource.cpp.o
+[549/905] Building CXX object filament/backend/CMakeFiles/backend.dir/src/vulkan/utils/TaskHandler.cpp.o
+[550/905] Building CXX object third_party/meshoptimizer/tnt/CMakeFiles/meshoptimizer.dir/__/src/allocator.cpp.o
+[551/905] Building CXX object filament/backend/CMakeFiles/backend.dir/src/vulkan/VulkanTexture.cpp.o
+[552/905] Building CXX object third_party/meshoptimizer/tnt/CMakeFiles/meshoptimizer.dir/__/src/indexcodec.cpp.o
+[553/905] Building CXX object filament/backend/CMakeFiles/backend.dir/src/vulkan/utils/Conversion.cpp.o
+[554/905] Building CXX object third_party/meshoptimizer/tnt/CMakeFiles/meshoptimizer.dir/__/src/indexgenerator.cpp.o
+[555/905] Building CXX object third_party/meshoptimizer/tnt/CMakeFiles/meshoptimizer.dir/__/src/clusterizer.cpp.o
+[556/905] Building CXX object third_party/meshoptimizer/tnt/CMakeFiles/meshoptimizer.dir/__/src/overdrawanalyzer.cpp.o
+[557/905] Building CXX object third_party/meshoptimizer/tnt/CMakeFiles/meshoptimizer.dir/__/src/spatialorder.cpp.o
+[558/905] Building CXX object third_party/meshoptimizer/tnt/CMakeFiles/meshoptimizer.dir/__/src/stripifier.cpp.o
+[559/905] Building CXX object third_party/meshoptimizer/tnt/CMakeFiles/meshoptimizer.dir/__/src/vcacheanalyzer.cpp.o
+[560/905] Building CXX object third_party/meshoptimizer/tnt/CMakeFiles/meshoptimizer.dir/__/src/overdrawoptimizer.cpp.o
+[561/905] Building CXX object third_party/meshoptimizer/tnt/CMakeFiles/meshoptimizer.dir/__/src/vcacheoptimizer.cpp.o
+[562/905] Building CXX object tools/cmgen/CMakeFiles/cmgen.dir/src/ProgressUpdater.cpp.o
+[563/905] Building CXX object third_party/meshoptimizer/tnt/CMakeFiles/meshoptimizer.dir/__/src/vfetchanalyzer.cpp.o
+[564/905] Building CXX object third_party/meshoptimizer/tnt/CMakeFiles/meshoptimizer.dir/__/src/vfetchoptimizer.cpp.o
+[565/905] Building CXX object third_party/meshoptimizer/tnt/CMakeFiles/meshoptimizer.dir/__/src/simplifier.cpp.o
+[566/905] Building CXX object third_party/meshoptimizer/tnt/CMakeFiles/meshoptimizer.dir/__/src/vertexcodec.cpp.o
+[567/905] Building CXX object filament/backend/CMakeFiles/backend.dir/src/vulkan/utils/Spirv.cpp.o
+[568/905] Building CXX object filament/backend/CMakeFiles/backend.dir/src/vulkan/platform/VulkanPlatformLinux.cpp.o
+[569/905] Building CXX object third_party/meshoptimizer/tnt/CMakeFiles/meshoptimizer.dir/__/src/vertexfilter.cpp.o
+[570/905] Building CXX object filament/backend/CMakeFiles/backend.dir/src/vulkan/memory/ResourceManager.cpp.o
+[571/905] Building C object third_party/mikktspace/CMakeFiles/mikktspace.dir/src/mikktspace.c.o
+cc1: warning: command-line option ‘-fno-rtti’ is valid for C++/D/ObjC++ but not for C
+[572/905] Linking C static library third_party/mikktspace/libmikktspace.a
+[573/905] Building CXX object libs/uberz/CMakeFiles/uberzlib.dir/src/ReadableArchive.cpp.o
+[574/905] Building CXX object filament/backend/CMakeFiles/backend.dir/src/vulkan/platform/VulkanPlatformSwapChainImpl.cpp.o
+[575/905] Building CXX object filament/backend/CMakeFiles/backend.dir/src/vulkan/utils/Image.cpp.o
+[576/905] Building CXX object tools/cmgen/CMakeFiles/cmgen.dir/src/cmgen.cpp.o
+[577/905] Building CXX object tools/matc/CMakeFiles/matc.dir/src/main.cpp.o
+[578/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_attributes.dir/__/src/draco/attributes/geometry_attribute.cc.o
+[579/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_attributes.dir/__/src/draco/attributes/attribute_octahedron_transform.cc.o
+[580/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_attributes.dir/__/src/draco/attributes/attribute_transform.cc.o
+[581/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_attributes.dir/__/src/draco/attributes/attribute_quantization_transform.cc.o
+[582/905] Building CXX object libs/uberz/CMakeFiles/uberzlib.dir/src/WritableArchive.cpp.o
+[583/905] Building CXX object filament/backend/CMakeFiles/backend.dir/src/vulkan/VulkanDriver.cpp.o
+In file included from /home/dev/feedback/uid80372/filament/backend/src/vulkan/VulkanDriver.h:27,
+                 from /home/dev/feedback/uid80372/filament/backend/src/vulkan/VulkanDriver.cpp:17:
+/home/dev/feedback/uid80372/filament/backend/src/vulkan/VulkanPipelineCache.h:76:31: warning: ‘filament::backend::VulkanPipelineCache::RasterState::frontFace’ is too small to hold all values of ‘VkFrontFace’ {aka ‘enum VkFrontFace’}
+   76 |         VkFrontFace           frontFace : 2;
+      |                               ^~~~~~~~~
+/home/dev/feedback/uid80372/filament/backend/src/vulkan/VulkanPipelineCache.h:81:31: warning: ‘filament::backend::VulkanPipelineCache::RasterState::srcColorBlendFactor’ is too small to hold all values of ‘VkBlendFactor’ {aka ‘enum VkBlendFactor’}
+   81 |         VkBlendFactor         srcColorBlendFactor : 5; // offset = 1 byte
+      |                               ^~~~~~~~~~~~~~~~~~~
+/home/dev/feedback/uid80372/filament/backend/src/vulkan/VulkanPipelineCache.h:82:31: warning: ‘filament::backend::VulkanPipelineCache::RasterState::dstColorBlendFactor’ is too small to hold all values of ‘VkBlendFactor’ {aka ‘enum VkBlendFactor’}
+   82 |         VkBlendFactor         dstColorBlendFactor : 5;
+      |                               ^~~~~~~~~~~~~~~~~~~
+/home/dev/feedback/uid80372/filament/backend/src/vulkan/VulkanPipelineCache.h:83:31: warning: ‘filament::backend::VulkanPipelineCache::RasterState::srcAlphaBlendFactor’ is too small to hold all values of ‘VkBlendFactor’ {aka ‘enum VkBlendFactor’}
+   83 |         VkBlendFactor         srcAlphaBlendFactor : 5;
+      |                               ^~~~~~~~~~~~~~~~~~~
+/home/dev/feedback/uid80372/filament/backend/src/vulkan/VulkanPipelineCache.h:84:31: warning: ‘filament::backend::VulkanPipelineCache::RasterState::dstAlphaBlendFactor’ is too small to hold all values of ‘VkBlendFactor’ {aka ‘enum VkBlendFactor’}
+   84 |         VkBlendFactor         dstAlphaBlendFactor : 5;
+      |                               ^~~~~~~~~~~~~~~~~~~
+[584/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_compression_bit_coders.dir/__/src/draco/compression/bit_coders/adaptive_rans_bit_decoder.cc.o
+[585/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_compression_attributes_dec.dir/__/src/draco/compression/attributes/attributes_decoder.cc.o
+[586/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_compression_attributes_dec.dir/__/src/draco/compression/attributes/sequential_attribute_decoder.cc.o
+[587/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_compression_bit_coders.dir/__/src/draco/compression/bit_coders/adaptive_rans_bit_encoder.cc.o
+[588/905] Building CXX object filament/backend/CMakeFiles/backend.dir/src/vulkan/platform/VulkanPlatform.cpp.o
+In file included from /home/dev/feedback/uid80372/filament/backend/src/vulkan/VulkanDriver.h:27,
+                 from /home/dev/feedback/uid80372/filament/backend/src/vulkan/platform/VulkanPlatform.cpp:21:
+/home/dev/feedback/uid80372/filament/backend/src/vulkan/VulkanPipelineCache.h:76:31: warning: ‘filament::backend::VulkanPipelineCache::RasterState::frontFace’ is too small to hold all values of ‘VkFrontFace’ {aka ‘enum VkFrontFace’}
+   76 |         VkFrontFace           frontFace : 2;
+      |                               ^~~~~~~~~
+/home/dev/feedback/uid80372/filament/backend/src/vulkan/VulkanPipelineCache.h:81:31: warning: ‘filament::backend::VulkanPipelineCache::RasterState::srcColorBlendFactor’ is too small to hold all values of ‘VkBlendFactor’ {aka ‘enum VkBlendFactor’}
+   81 |         VkBlendFactor         srcColorBlendFactor : 5; // offset = 1 byte
+      |                               ^~~~~~~~~~~~~~~~~~~
+/home/dev/feedback/uid80372/filament/backend/src/vulkan/VulkanPipelineCache.h:82:31: warning: ‘filament::backend::VulkanPipelineCache::RasterState::dstColorBlendFactor’ is too small to hold all values of ‘VkBlendFactor’ {aka ‘enum VkBlendFactor’}
+   82 |         VkBlendFactor         dstColorBlendFactor : 5;
+      |                               ^~~~~~~~~~~~~~~~~~~
+/home/dev/feedback/uid80372/filament/backend/src/vulkan/VulkanPipelineCache.h:83:31: warning: ‘filament::backend::VulkanPipelineCache::RasterState::srcAlphaBlendFactor’ is too small to hold all values of ‘VkBlendFactor’ {aka ‘enum VkBlendFactor’}
+   83 |         VkBlendFactor         srcAlphaBlendFactor : 5;
+      |                               ^~~~~~~~~~~~~~~~~~~
+/home/dev/feedback/uid80372/filament/backend/src/vulkan/VulkanPipelineCache.h:84:31: warning: ‘filament::backend::VulkanPipelineCache::RasterState::dstAlphaBlendFactor’ is too small to hold all values of ‘VkBlendFactor’ {aka ‘enum VkBlendFactor’}
+   84 |         VkBlendFactor         dstAlphaBlendFactor : 5;
+      |                               ^~~~~~~~~~~~~~~~~~~
+[589/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_compression_bit_coders.dir/__/src/draco/compression/bit_coders/direct_bit_decoder.cc.o
+[590/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_dec_config.dir/draco_dummy.cc.o
+[591/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_compression_options.dir/__/src/draco/compression/draco_compression_options.cc.o
+[592/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_compression_attributes_dec.dir/__/src/draco/compression/attributes/sequential_quantization_attribute_decoder.cc.o
+[593/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_compression_bit_coders.dir/__/src/draco/compression/bit_coders/rans_bit_decoder.cc.o
+[594/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_compression_bit_coders.dir/__/src/draco/compression/bit_coders/direct_bit_encoder.cc.o
+[595/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_compression_attributes_dec.dir/__/src/draco/compression/attributes/sequential_attribute_decoders_controller.cc.o
+[596/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_compression_bit_coders.dir/__/src/draco/compression/bit_coders/rans_bit_encoder.cc.o
+[597/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_compression_bit_coders.dir/__/src/draco/compression/bit_coders/symbol_bit_decoder.cc.o
+[598/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_compression_attributes_dec.dir/__/src/draco/compression/attributes/sequential_normal_attribute_decoder.cc.o
+[599/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_compression_bit_coders.dir/__/src/draco/compression/bit_coders/symbol_bit_encoder.cc.o
+[600/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_compression_entropy.dir/__/src/draco/compression/entropy/shannon_entropy.cc.o
+[601/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_compression_attributes_dec.dir/__/src/draco/compression/attributes/sequential_integer_attribute_decoder.cc.o
+[602/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_attributes.dir/__/src/draco/attributes/point_attribute.cc.o
+[603/905] Linking CXX static library libs/bluegl/libbluegl.a
+[604/905] Linking CXX static library third_party/meshoptimizer/tnt/libmeshoptimizer.a
+[605/905] Linking CXX static library libs/imageio/libimageio.a
+[606/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_core.dir/__/src/draco/core/bit_utils.cc.o
+[607/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_core.dir/__/src/draco/core/cycle_timer.cc.o
+[608/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_compression_entropy.dir/__/src/draco/compression/entropy/symbol_decoding.cc.o
+[609/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_compression_attributes_dec.dir/__/src/draco/compression/attributes/kd_tree_attributes_decoder.cc.o
+[610/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_core.dir/__/src/draco/core/divide.cc.o
+[611/905] Linking CXX executable tools/cmgen/cmgen
+[612/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_compression_decode.dir/__/src/draco/compression/decode.cc.o
+[613/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_compression_mesh_dec.dir/__/src/draco/compression/mesh/mesh_decoder.cc.o
+[614/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_core.dir/__/src/draco/core/bounding_box.cc.o
+[615/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_core.dir/__/src/draco/core/data_buffer.cc.o
+[616/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_core.dir/__/src/draco/core/draco_types.cc.o
+[617/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_core.dir/__/src/draco/core/decoder_buffer.cc.o
+[618/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_compression_mesh_dec.dir/__/src/draco/compression/mesh/mesh_edgebreaker_decoder.cc.o
+[619/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_core.dir/__/src/draco/core/hash_utils.cc.o
+[620/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_compression_point_cloud_dec.dir/__/src/draco/compression/point_cloud/point_cloud_kd_tree_decoder.cc.o
+[621/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_compression_mesh_dec.dir/__/src/draco/compression/mesh/mesh_sequential_decoder.cc.o
+[622/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_compression_point_cloud_dec.dir/__/src/draco/compression/point_cloud/point_cloud_decoder.cc.o
+[623/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_core.dir/__/src/draco/core/quantization_utils.cc.o
+[624/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_io.dir/__/src/draco/io/file_writer_utils.cc.o
+[625/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_io.dir/__/src/draco/io/file_reader_factory.cc.o
+[626/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_core.dir/__/src/draco/core/options.cc.o
+[627/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_core.dir/__/src/draco/core/encoder_buffer.cc.o
+[628/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_io.dir/__/src/draco/io/file_writer_factory.cc.o
+[629/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_compression_point_cloud_dec.dir/__/src/draco/compression/point_cloud/point_cloud_sequential_decoder.cc.o
+[630/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_io.dir/__/src/draco/io/file_utils.cc.o
+[631/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_io.dir/__/src/draco/io/parser_utils.cc.o
+[632/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_compression_entropy.dir/__/src/draco/compression/entropy/symbol_encoding.cc.o
+[633/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_io.dir/__/src/draco/io/stdio_file_writer.cc.o
+[634/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_io.dir/__/src/draco/io/stdio_file_reader.cc.o
+[635/905] Linking CXX static library filament/backend/libbackend.a
+[636/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_io.dir/__/src/draco/io/mesh_io.cc.o
+[637/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_io.dir/__/src/draco/io/stl_decoder.cc.o
+[638/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_io.dir/__/src/draco/io/ply_encoder.cc.o
+[639/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_compression_mesh_dec.dir/__/src/draco/compression/mesh/mesh_edgebreaker_decoder_impl.cc.o
+[640/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_io.dir/__/src/draco/io/obj_decoder.cc.o
+[641/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_io.dir/__/src/draco/io/point_cloud_io.cc.o
+[642/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_io.dir/__/src/draco/io/stl_encoder.cc.o
+[643/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_mesh.dir/__/src/draco/mesh/mesh_features.cc.o
+[644/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_io.dir/__/src/draco/io/ply_reader.cc.o
+In file included from /home/dev/feedback/uid80372/third_party/draco/src/draco/io/ply_reader.cc:22:
+/home/dev/feedback/uid80372/third_party/draco/tnt/../src/draco/io/ply_property_writer.h: In lambda function:
+/home/dev/feedback/uid80372/third_party/draco/tnt/../src/draco/io/ply_property_writer.h:33:31: warning: implicit capture of ‘this’ via ‘[=]’ is deprecated in C++20 [-Wdeprecated]
+   33 |         convert_value_func_ = [=](WriteTypeT val) {
+      |                               ^
+/home/dev/feedback/uid80372/third_party/draco/tnt/../src/draco/io/ply_property_writer.h:33:31: note: add explicit ‘this’ or ‘*this’ capture
+/home/dev/feedback/uid80372/third_party/draco/tnt/../src/draco/io/ply_property_writer.h: In lambda function:
+/home/dev/feedback/uid80372/third_party/draco/tnt/../src/draco/io/ply_property_writer.h:38:31: warning: implicit capture of ‘this’ via ‘[=]’ is deprecated in C++20 [-Wdeprecated]
+   38 |         convert_value_func_ = [=](WriteTypeT val) {
+      |                               ^
+/home/dev/feedback/uid80372/third_party/draco/tnt/../src/draco/io/ply_property_writer.h:38:31: note: add explicit ‘this’ or ‘*this’ capture
+/home/dev/feedback/uid80372/third_party/draco/tnt/../src/draco/io/ply_property_writer.h: In lambda function:
+/home/dev/feedback/uid80372/third_party/draco/tnt/../src/draco/io/ply_property_writer.h:43:31: warning: implicit capture of ‘this’ via ‘[=]’ is deprecated in C++20 [-Wdeprecated]
+   43 |         convert_value_func_ = [=](WriteTypeT val) {
+      |                               ^
+/home/dev/feedback/uid80372/third_party/draco/tnt/../src/draco/io/ply_property_writer.h:43:31: note: add explicit ‘this’ or ‘*this’ capture
+/home/dev/feedback/uid80372/third_party/draco/tnt/../src/draco/io/ply_property_writer.h: In lambda function:
+/home/dev/feedback/uid80372/third_party/draco/tnt/../src/draco/io/ply_property_writer.h:48:31: warning: implicit capture of ‘this’ via ‘[=]’ is deprecated in C++20 [-Wdeprecated]
+   48 |         convert_value_func_ = [=](WriteTypeT val) {
+      |                               ^
+/home/dev/feedback/uid80372/third_party/draco/tnt/../src/draco/io/ply_property_writer.h:48:31: note: add explicit ‘this’ or ‘*this’ capture
+/home/dev/feedback/uid80372/third_party/draco/tnt/../src/draco/io/ply_property_writer.h: In lambda function:
+/home/dev/feedback/uid80372/third_party/draco/tnt/../src/draco/io/ply_property_writer.h:53:31: warning: implicit capture of ‘this’ via ‘[=]’ is deprecated in C++20 [-Wdeprecated]
+   53 |         convert_value_func_ = [=](WriteTypeT val) {
+      |                               ^
+/home/dev/feedback/uid80372/third_party/draco/tnt/../src/draco/io/ply_property_writer.h:53:31: note: add explicit ‘this’ or ‘*this’ capture
+/home/dev/feedback/uid80372/third_party/draco/tnt/../src/draco/io/ply_property_writer.h: In lambda function:
+/home/dev/feedback/uid80372/third_party/draco/tnt/../src/draco/io/ply_property_writer.h:58:31: warning: implicit capture of ‘this’ via ‘[=]’ is deprecated in C++20 [-Wdeprecated]
+   58 |         convert_value_func_ = [=](WriteTypeT val) {
+      |                               ^
+/home/dev/feedback/uid80372/third_party/draco/tnt/../src/draco/io/ply_property_writer.h:58:31: note: add explicit ‘this’ or ‘*this’ capture
+/home/dev/feedback/uid80372/third_party/draco/tnt/../src/draco/io/ply_property_writer.h: In lambda function:
+/home/dev/feedback/uid80372/third_party/draco/tnt/../src/draco/io/ply_property_writer.h:63:31: warning: implicit capture of ‘this’ via ‘[=]’ is deprecated in C++20 [-Wdeprecated]
+   63 |         convert_value_func_ = [=](WriteTypeT val) {
+      |                               ^
+/home/dev/feedback/uid80372/third_party/draco/tnt/../src/draco/io/ply_property_writer.h:63:31: note: add explicit ‘this’ or ‘*this’ capture
+/home/dev/feedback/uid80372/third_party/draco/tnt/../src/draco/io/ply_property_writer.h: In lambda function:
+/home/dev/feedback/uid80372/third_party/draco/tnt/../src/draco/io/ply_property_writer.h:68:31: warning: implicit capture of ‘this’ via ‘[=]’ is deprecated in C++20 [-Wdeprecated]
+   68 |         convert_value_func_ = [=](WriteTypeT val) {
+      |                               ^
+/home/dev/feedback/uid80372/third_party/draco/tnt/../src/draco/io/ply_property_writer.h:68:31: note: add explicit ‘this’ or ‘*this’ capture
+At global scope:
+cc1plus: note: unrecognized command-line option ‘-Wno-deprecated-this-capture’ may have been intended to silence earlier diagnostics
+[645/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_io.dir/__/src/draco/io/obj_encoder.cc.o
+[646/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_mesh.dir/__/src/draco/mesh/corner_table.cc.o
+[647/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_mesh.dir/__/src/draco/mesh/mesh.cc.o
+[648/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_metadata.dir/__/src/draco/metadata/property_table.cc.o
+[649/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_mesh.dir/__/src/draco/mesh/mesh_are_equivalent.cc.o
+[650/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_metadata.dir/__/src/draco/metadata/property_attribute.cc.o
+[651/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_metadata.dir/__/src/draco/metadata/geometry_metadata.cc.o
+[652/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_metadata_dec.dir/__/src/draco/metadata/metadata_decoder.cc.o
+[653/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_metadata.dir/__/src/draco/metadata/structural_metadata.cc.o
+[654/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_metadata.dir/__/src/draco/metadata/structural_metadata_schema.cc.o
+[655/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_mesh.dir/__/src/draco/mesh/mesh_attribute_corner_table.cc.o
+[656/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_io.dir/__/src/draco/io/ply_decoder.cc.o
+[657/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_mesh.dir/__/src/draco/mesh/mesh_cleanup.cc.o
+[658/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_mesh.dir/__/src/draco/mesh/mesh_misc_functions.cc.o
+[659/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_mesh.dir/__/src/draco/mesh/mesh_stripifier.cc.o
+[660/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_mesh.dir/__/src/draco/mesh/triangle_soup_mesh_builder.cc.o
+[661/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_metadata.dir/__/src/draco/metadata/metadata.cc.o
+[662/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_animation_dec.dir/__/src/draco/animation/keyframe_animation_decoder.cc.o
+[663/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_animation.dir/__/src/draco/animation/keyframe_animation.cc.o
+[664/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_point_cloud.dir/__/src/draco/point_cloud/point_cloud.cc.o
+[665/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_point_cloud.dir/__/src/draco/point_cloud/point_cloud_builder.cc.o
+[666/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_points_dec.dir/__/src/draco/compression/point_cloud/algorithms/dynamic_integer_points_kd_tree_decoder.cc.o
+[667/905] Building CXX object third_party/draco/tnt/CMakeFiles/draco_points_dec.dir/__/src/draco/compression/point_cloud/algorithms/float_points_tree_decoder.cc.o
+[668/905] Building C object third_party/draco/tnt/CMakeFiles/dracodec.dir/dummy.c.o
+cc1: warning: command-line option ‘-fno-rtti’ is valid for C++/D/ObjC++ but not for C
+[669/905] Building CXX object third_party/stb/tnt/CMakeFiles/stb.dir/__/stb_image.cpp.o
+[670/905] Building CXX object libs/geometry/CMakeFiles/geometry.dir/src/Transcoder.cpp.o
+[671/905] Building CXX object libs/geometry/CMakeFiles/geometry.dir/src/SurfaceOrientation.cpp.o
+[672/905] Linking CXX static library third_party/stb/tnt/libstb.a
+[673/905] Building CXX object libs/geometry/CMakeFiles/geometry.dir/src/MikktspaceImpl.cpp.o
+[674/905] Building CXX object libs/geometry/CMakeFiles/geometry.dir/src/TangentSpaceMesh.cpp.o
+[675/905] Linking CXX static library libs/filamat/libfilamat.a; Combining  dependencies into single shared library
+[676/905] Linking CXX static library libs/uberz/libuberzlib.a
+[677/905] Linking CXX static library third_party/draco/tnt/libdracodec.a
+[678/905] Linking CXX static library libs/filament-matp/libmatp.a
+[679/905] Linking CXX static library libs/geometry/libgeometry.a; Combining  dependencies into single shared library
+[680/905] Linking CXX static library tools/matc/libmatlang.a
+[681/905] Linking CXX static library libs/matdbg/libmatdbg.a; Combining  dependencies into single shared library
+[682/905] Linking CXX executable tools/matc/matc
+[683/905] Compiling material /home/dev/feedback/uid80372/filament/src/materials/blitDepth.mat
+[684/905] Compiling material /home/dev/feedback/uid80372/filament/src/materials/debugShadowCascades.mat
+[685/905] Compiling material /home/dev/feedback/uid80372/filament/src/materials/blitArray.mat
+[686/905] Compiling material /home/dev/feedback/uid80372/filament/src/materials/resolveDepth.mat (Vulkan/Metal)
+[687/905] Compiling material /home/dev/feedback/uid80372/filament/src/materials/shadowmap.mat
+[688/905] Compiling material /home/dev/feedback/uid80372/filament/src/materials/bloom/bloomDownsample.mat
+[689/905] Compiling material /home/dev/feedback/uid80372/filament/src/materials/antiAliasing/fxaa/fxaa.mat
+[690/905] Compiling material /home/dev/feedback/uid80372/filament/src/materials/bloom/bloomDownsample2x.mat
+[691/905] Compiling material /home/dev/feedback/uid80372/filament/src/materials/separableGaussianBlur.mat
+[692/905] Compiling material /home/dev/feedback/uid80372/filament/src/materials/antiAliasing/taa/taa.mat
+[693/905] Compiling material /home/dev/feedback/uid80372/filament/src/materials/clearDepth.mat
+[694/905] Compiling material /home/dev/feedback/uid80372/filament/src/materials/blitLow.mat
+[695/905] Compiling material /home/dev/feedback/uid80372/filament/src/materials/bloom/bloomUpsample.mat
+[696/905] Compiling material /home/dev/feedback/uid80372/filament/src/materials/bloom/bloomDownsample9.mat
+[697/905] Compiling material /home/dev/feedback/uid80372/filament/src/materials/colorGrading/colorGrading.mat
+[698/905] Compiling material /home/dev/feedback/uid80372/filament/src/materials/dof/dofCombine.mat
+[699/905] Compiling material /home/dev/feedback/uid80372/filament/src/materials/dof/dofDilate.mat
+[700/905] Compiling material /home/dev/feedback/uid80372/filament/src/materials/dof/dof.mat
+[701/905] Compiling material /home/dev/feedback/uid80372/filament/src/materials/dof/dofMipmap.mat
+[702/905] Compiling material /home/dev/feedback/uid80372/filament/src/materials/dof/dofDownsample.mat
+[703/905] Compiling material /home/dev/feedback/uid80372/filament/src/materials/defaultMaterial.mat
+[704/905] Compiling material /home/dev/feedback/uid80372/filament/src/materials/dof/dofCoc.mat
+[705/905] Compiling material /home/dev/feedback/uid80372/filament/src/materials/dof/dofTilesSwizzle.mat
+[706/905] Compiling material /home/dev/feedback/uid80372/filament/src/materials/dof/dofTiles.mat
+[707/905] Compiling material /home/dev/feedback/uid80372/filament/src/materials/dof/dofMedian.mat
+[708/905] Compiling material /home/dev/feedback/uid80372/filament/src/materials/colorGrading/customResolveAsSubpass.mat
+[709/905] Compiling material /home/dev/feedback/uid80372/filament/src/materials/skybox.mat
+[710/905] Compiling material /home/dev/feedback/uid80372/filament/src/materials/evsm/gaussian.mat
+[711/905] Compiling material /home/dev/feedback/uid80372/filament/src/materials/evsm/gaussianMipmap.mat
+[712/905] Compiling material /home/dev/feedback/uid80372/filament/src/materials/colorGrading/colorGradingAsSubpass.mat
+[713/905] Compiling material /home/dev/feedback/uid80372/filament/src/materials/evsm/vsmMipmap.mat
+[714/905] Compiling material /home/dev/feedback/uid80372/filament/src/materials/flare/flare.mat
+[715/905] Generating resource package for fxaa
+[716/905] Generating resource package for taa
+[717/905] Compiling material /home/dev/feedback/uid80372/filament/src/materials/fog/fog.mat
+[718/905] Generating resource package for materials
+[719/905] Generating resource package for colorGrading
+[720/905] Generating resource package for bloom
+[721/905] Generating resource package for evsm
+[722/905] Generating resource package for flare
+[723/905] Generating resource package for fog
+[724/905] Compiling material /home/dev/feedback/uid80372/filament/src/materials/sgsr/sgsr1.mat
+[725/905] Generating resource package for dof
+[726/905] Generating resource package for sgsr
+[727/905] Compiling material /home/dev/feedback/uid80372/filament/src/materials/ssao/bilateralBlurBentNormals.mat
+[728/905] Compiling material /home/dev/feedback/uid80372/filament/src/materials/fsr/fsr_easu.mat
+[729/905] Compiling material /home/dev/feedback/uid80372/filament/src/materials/ssao/bilateralBlur.mat
+[730/905] Compiling material /home/dev/feedback/uid80372/filament/src/materials/fsr/fsr_rcas.mat
+[731/905] Compiling material /home/dev/feedback/uid80372/filament/src/materials/ssao/gtaoBentNormals.mat
+[732/905] Compiling material /home/dev/feedback/uid80372/filament/src/materials/ssao/sao.mat
+[733/905] Compiling material /home/dev/feedback/uid80372/filament/src/materials/ssao/mipmapDepth.mat
+[734/905] Compiling material /home/dev/feedback/uid80372/filament/src/materials/fsr/fsr_easu_mobile.mat
+[735/905] Compiling material /home/dev/feedback/uid80372/filament/src/materials/ssao/gtao.mat
+[736/905] Compiling material /home/dev/feedback/uid80372/filament/src/materials/fsr/fsr_easu_mobileF.mat
+[737/905] Generating resource package for fsr
+[738/905] Compiling material /home/dev/feedback/uid80372/filament/src/materials/ssao/saoBentNormals.mat
+[739/905] Generating resource package for ssao
+[740/905] Compiling material /home/dev/feedback/uid80372/filament/src/materials/motionVectors/debugMotionVectors.mat
+[741/905] Generating resource package for motionVectors
+[742/905] Generating DFG LUT to /home/dev/feedback/uid80372/out/cmake-debug/filament/generated/data/dfg.bin
+[743/905] Generating DFG resource package for dfg
+[744/905] Building CXX object filament/CMakeFiles/filament.dir/src/materials/colorGrading/colorGrading.cpp.o
+[745/905] Building CXX object filament/CMakeFiles/filament.dir/src/materials/evsm/evsm.cpp.o
+[746/905] Building CXX object filament/CMakeFiles/filament.dir/src/materials/antiAliasing/taa/taa.cpp.o
+[747/905] Building CXX object filament/CMakeFiles/filament.dir/src/materials/fsr/fsr.cpp.o
+[748/905] Building CXX object filament/CMakeFiles/filament.dir/src/materials/antiAliasing/fxaa/fxaa.cpp.o
+[749/905] Building CXX object filament/CMakeFiles/filament.dir/src/materials/dof/dof.cpp.o
+[750/905] Building CXX object filament/CMakeFiles/filament.dir/src/materials/fog/fog.cpp.o
+[751/905] Building CXX object filament/CMakeFiles/filament.dir/src/materials/flare/flare.cpp.o
+[752/905] Building CXX object filament/CMakeFiles/filament.dir/src/materials/motionVectors/motionVectors.cpp.o
+[753/905] Building CXX object filament/CMakeFiles/filament.dir/src/materials/ssao/ssao.cpp.o
+[754/905] Building CXX object filament/CMakeFiles/filament.dir/src/materials/bloom/bloom.cpp.o
+[755/905] Building CXX object filament/CMakeFiles/filament.dir/src/ColorSpaceUtils.cpp.o
+[756/905] Building CXX object filament/CMakeFiles/filament.dir/src/Color.cpp.o
+[757/905] Building CXX object filament/CMakeFiles/filament.dir/src/FilamentBuilder.cpp.o
+[758/905] Building CXX object filament/CMakeFiles/filament.dir/src/Culler.cpp.o
+[759/905] Building CXX object filament/CMakeFiles/filament.dir/src/DebugRegistry.cpp.o
+[760/905] Building CXX object filament/CMakeFiles/filament.dir/src/AtlasAllocator.cpp.o
+[761/905] Building CXX object filament/CMakeFiles/filament.dir/src/materials/sgsr/sgsr.cpp.o
+[762/905] Building CXX object filament/CMakeFiles/filament.dir/src/fg/Resource.cpp.o
+[763/905] Building CXX object filament/CMakeFiles/filament.dir/src/Camera.cpp.o
+[764/905] Building CXX object filament/CMakeFiles/filament.dir/src/Frustum.cpp.o
+[765/905] Building CXX object filament/CMakeFiles/filament.dir/src/Exposure.cpp.o
+[766/905] Building CXX object filament/CMakeFiles/filament.dir/src/FramePipelineEstimator.cpp.o
+[767/905] Building CXX object filament/CMakeFiles/filament.dir/src/Fence.cpp.o
+[768/905] Building CXX object filament/CMakeFiles/filament.dir/src/LightManager.cpp.o
+[769/905] Building CXX object filament/CMakeFiles/filament.dir/src/InstanceBuffer.cpp.o
+[770/905] Building CXX object filament/CMakeFiles/filament.dir/src/FrameSkipper.cpp.o
+[771/905] Building CXX object filament/CMakeFiles/filament.dir/src/IndirectLight.cpp.o
+[772/905] Building CXX object filament/CMakeFiles/filament.dir/src/HwDescriptorSetLayoutFactory.cpp.o
+[773/905] Building CXX object filament/CMakeFiles/filament.dir/src/HwVertexBufferInfoFactory.cpp.o
+[774/905] Building CXX object filament/CMakeFiles/filament.dir/src/BufferObject.cpp.o
+[775/905] Building CXX object filament/CMakeFiles/filament.dir/src/DFG.cpp.o
+[776/905] Building CXX object filament/CMakeFiles/filament.dir/src/HwRenderPrimitiveFactory.cpp.o
+[777/905] Building CXX object filament/CMakeFiles/filament.dir/src/FrameInfo.cpp.o
+[778/905] Building CXX object filament/CMakeFiles/filament.dir/src/FramePacer.cpp.o
+[779/905] Building CXX object filament/CMakeFiles/filament.dir/src/Froxelizer.cpp.o
+[780/905] Building CXX object filament/CMakeFiles/filament.dir/src/IndexBuffer.cpp.o
+[781/905] Building CXX object filament/CMakeFiles/filament.dir/src/MaterialParser.cpp.o
+[782/905] Building CXX object filament/CMakeFiles/filament.dir/src/ProgramSpecialization.cpp.o
+[783/905] Building CXX object filament/CMakeFiles/filament.dir/src/ProgramSlotMap.cpp.o
+[784/905] Building CXX object filament/CMakeFiles/filament.dir/src/Engine.cpp.o
+[785/905] Building CXX object filament/CMakeFiles/filament.dir/src/Material.cpp.o
+[786/905] Building CXX object filament/CMakeFiles/filament.dir/src/RenderTarget.cpp.o
+[787/905] Building CXX object filament/CMakeFiles/filament.dir/src/ResourceList.cpp.o
+[788/905] Building CXX object filament/CMakeFiles/filament.dir/src/MaterialInstance.cpp.o
+[789/905] Building CXX object filament/CMakeFiles/filament.dir/src/MaterialInstanceManager.cpp.o
+[790/905] Building CXX object filament/CMakeFiles/filament.dir/src/MaterialCache.cpp.o
+[791/905] Building CXX object filament/CMakeFiles/filament.dir/src/MorphTargetBuffer.cpp.o
+[792/905] Building CXX object filament/CMakeFiles/filament.dir/src/MaterialDefinition.cpp.o
+[793/905] Building CXX object filament/CMakeFiles/filament.dir/src/Stream.cpp.o
+[794/905] Building CXX object filament/CMakeFiles/filament.dir/src/Scene.cpp.o
+[795/905] Building CXX object filament/CMakeFiles/filament.dir/src/LocalProgramCache.cpp.o
+[796/905] Building CXX object filament/CMakeFiles/filament.dir/src/RenderPrimitive.cpp.o
+[797/905] Building CXX object filament/CMakeFiles/filament.dir/src/ToneMapper.cpp.o
+[798/905] Building CXX object filament/CMakeFiles/filament.dir/src/Sync.cpp.o
+[799/905] Building CXX object filament/CMakeFiles/filament.dir/src/Skybox.cpp.o
+[800/905] Building CXX object filament/CMakeFiles/filament.dir/src/RenderableManager.cpp.o
+[801/905] Building CXX object filament/CMakeFiles/filament.dir/src/RenderPass.cpp.o
+[802/905] Building CXX object filament/CMakeFiles/filament.dir/src/RendererUtils.cpp.o
+[803/905] Building CXX object filament/CMakeFiles/filament.dir/src/PostProcessManager.cpp.o
+[804/905] Building CXX object filament/CMakeFiles/filament.dir/src/Renderer.cpp.o
+[805/905] Building CXX object filament/CMakeFiles/filament.dir/src/TransformManager.cpp.o
+[806/905] Building CXX object filament/CMakeFiles/filament.dir/src/SkinningBuffer.cpp.o
+[807/905] Building CXX object filament/CMakeFiles/filament.dir/src/details/BufferAllocator.cpp.o
+[808/905] Building CXX object filament/CMakeFiles/filament.dir/src/ShadowMap.cpp.o
+[809/905] Building CXX object filament/CMakeFiles/filament.dir/src/components/TransformManager.cpp.o
+[810/905] Building CXX object filament/CMakeFiles/filament.dir/src/UniformBuffer.cpp.o
+[811/905] Building CXX object filament/CMakeFiles/filament.dir/src/TextureCache.cpp.o
+[812/905] Building CXX object filament/CMakeFiles/filament.dir/src/ShadowMapManager.cpp.o
+[813/905] Building CXX object filament/CMakeFiles/filament.dir/src/SwapChain.cpp.o
+[814/905] Building CXX object filament/CMakeFiles/filament.dir/src/Texture.cpp.o
+[815/905] Building CXX object filament/CMakeFiles/filament.dir/src/VertexBuffer.cpp.o
+[816/905] Building CXX object filament/CMakeFiles/filament.dir/src/View.cpp.o
+[817/905] Building CXX object filament/CMakeFiles/filament.dir/src/components/CameraManager.cpp.o
+[818/905] Building CXX object filament/CMakeFiles/filament.dir/src/components/LightManager.cpp.o
+[819/905] Building CXX object filament/CMakeFiles/filament.dir/src/details/BufferObject.cpp.o
+[820/905] Building CXX object filament/CMakeFiles/filament.dir/src/details/Camera.cpp.o
+[821/905] Building CXX object filament/CMakeFiles/filament.dir/src/components/RenderableManager.cpp.o
+[822/905] Building CXX object filament/CMakeFiles/filament.dir/src/details/Fence.cpp.o
+[823/905] Building CXX object filament/CMakeFiles/filament.dir/src/details/ColorGrading.cpp.o
+[824/905] Building CXX object filament/CMakeFiles/filament.dir/src/details/IndexBuffer.cpp.o
+[825/905] Building CXX object filament/CMakeFiles/filament.dir/src/details/IndirectLight.cpp.o
+[826/905] Building CXX object filament/CMakeFiles/filament.dir/src/details/FramePacer.cpp.o
+[827/905] Building CXX object filament/CMakeFiles/filament.dir/src/details/InstanceBuffer.cpp.o
+[828/905] Building CXX object filament/CMakeFiles/filament.dir/src/details/Engine.cpp.o
+[829/905] Building CXX object filament/CMakeFiles/filament.dir/src/details/Material.cpp.o
+[830/905] Building CXX object filament/CMakeFiles/filament.dir/src/details/MaterialInstance.cpp.o
+[831/905] Building CXX object filament/CMakeFiles/filament.dir/src/details/MorphTargetBuffer.cpp.o
+[832/905] Building CXX object filament/CMakeFiles/filament.dir/src/details/RenderTarget.cpp.o
+[833/905] Building CXX object filament/CMakeFiles/filament.dir/src/details/SkinningBuffer.cpp.o
+[834/905] Building CXX object filament/CMakeFiles/filament.dir/src/details/Skybox.cpp.o
+[835/905] Building CXX object filament/CMakeFiles/filament.dir/src/details/Stream.cpp.o
+[836/905] Building CXX object filament/CMakeFiles/filament.dir/src/details/Renderer.cpp.o
+[837/905] Building CXX object filament/CMakeFiles/filament.dir/src/details/SwapChain.cpp.o
+[838/905] Building CXX object filament/CMakeFiles/filament.dir/src/details/Sync.cpp.o
+[839/905] Building CXX object filament/CMakeFiles/filament.dir/src/fg/Blackboard.cpp.o
+[840/905] Building CXX object filament/CMakeFiles/filament.dir/src/fg/FgviewerManager.cpp.o
+[841/905] Building CXX object filament/CMakeFiles/filament.dir/src/details/Scene.cpp.o
+[842/905] Building CXX object filament/CMakeFiles/filament.dir/src/details/UboManager.cpp.o
+[843/905] Building CXX object filament/CMakeFiles/filament.dir/src/details/Texture.cpp.o
+[844/905] Building CXX object filament/CMakeFiles/filament.dir/src/fg/DependencyGraph.cpp.o
+[845/905] Building CXX object filament/CMakeFiles/filament.dir/src/details/VertexBuffer.cpp.o
+[846/905] Building CXX object filament/CMakeFiles/filament.dir/src/fg/FrameGraphPass.cpp.o
+[847/905] Building CXX object filament/CMakeFiles/filament.dir/src/ds/PerViewDescriptorSetUtils.cpp.o
+[848/905] Building CXX object filament/CMakeFiles/filament.dir/src/fg/FrameGraphResources.cpp.o
+[849/905] Building CXX object filament/CMakeFiles/filament.dir/src/ZstdHelper.cpp.o
+[850/905] Building ASM object filament/CMakeFiles/filament.dir/generated/resources/fxaa.S.o
+[851/905] Building ASM object filament/CMakeFiles/filament.dir/generated/resources/taa.S.o
+[852/905] Building CXX object filament/CMakeFiles/filament.dir/src/ds/DescriptorSet.cpp.o
+[853/905] Building ASM object filament/CMakeFiles/filament.dir/generated/resources/materials.S.o
+[854/905] Building ASM object filament/CMakeFiles/filament.dir/generated/resources/colorGrading.S.o
+[855/905] Building ASM object filament/CMakeFiles/filament.dir/generated/resources/bloom.S.o
+[856/905] Building ASM object filament/CMakeFiles/filament.dir/generated/resources/dof.S.o
+[857/905] Building ASM object filament/CMakeFiles/filament.dir/generated/resources/evsm.S.o
+[858/905] Building ASM object filament/CMakeFiles/filament.dir/generated/resources/flare.S.o
+[859/905] Building ASM object filament/CMakeFiles/filament.dir/generated/resources/fog.S.o
+[860/905] Building ASM object filament/CMakeFiles/filament.dir/generated/resources/sgsr.S.o
+[861/905] Building ASM object filament/CMakeFiles/filament.dir/generated/resources/fsr.S.o
+[862/905] Building ASM object filament/CMakeFiles/filament.dir/generated/resources/ssao.S.o
+[863/905] Building ASM object filament/CMakeFiles/filament.dir/generated/resources/motionVectors.S.o
+[864/905] Building CXX object filament/CMakeFiles/filament.dir/src/fg/FrameGraphTexture.cpp.o
+[865/905] Building ASM object filament/CMakeFiles/filament.dir/generated/resources/dfg.S.o
+[866/905] Building CXX object filament/CMakeFiles/filament.dir/src/details/View.cpp.o
+[867/905] Building CXX object filament/CMakeFiles/filament.dir/src/ds/DescriptorSetLayout.cpp.o
+[868/905] Building CXX object filament/CMakeFiles/filament.dir/src/ds/ColorPassDescriptorSet.cpp.o
+[869/905] Building CXX object filament/CMakeFiles/filament.dir/src/ds/MotionVectorsDescriptorSet.cpp.o
+[870/905] Building CXX object filament/CMakeFiles/filament.dir/src/fg/PassNode.cpp.o
+[871/905] Building CXX object filament/CMakeFiles/filament.dir/src/fg/ResourceCreationContext.cpp.o
+[872/905] Building CXX object filament/CMakeFiles/filament.dir/src/fg/ResourceNode.cpp.o
+[873/905] Building CXX object filament/CMakeFiles/filament.dir/src/ds/SsrPassDescriptorSet.cpp.o
+[874/905] Building CXX object filament/CMakeFiles/filament.dir/src/fsr.cpp.o
+[875/905] Building CXX object filament/CMakeFiles/filament.dir/src/ds/PostProcessDescriptorSet.cpp.o
+[876/905] Building CXX object libs/gltfio/CMakeFiles/gltfio_core.dir/src/ArchiveCache.cpp.o
+[877/905] Building CXX object libs/ktxreader/CMakeFiles/ktxreader.dir/src/Ktx1Reader.cpp.o
+[878/905] Building CXX object filament/CMakeFiles/filament.dir/src/ds/StructureDescriptorSet.cpp.o
+[879/905] Building CXX object filament/CMakeFiles/filament.dir/src/ds/ShadowMapDescriptorSet.cpp.o
+[880/905] Building CXX object libs/ktxreader/CMakeFiles/ktxreader.dir/src/Ktx2Reader.cpp.o
+[881/905] Building CXX object libs/gltfio/CMakeFiles/gltfio_core.dir/src/NodeManager.cpp.o
+[882/905] Building CXX object libs/gltfio/CMakeFiles/gltfio_core.dir/src/WebpProvider.cpp.o
+[883/905] Building CXX object libs/gltfio/CMakeFiles/gltfio_core.dir/src/TrsTransformManager.cpp.o
+[884/905] Building CXX object libs/gltfio/CMakeFiles/gltfio_core.dir/src/TangentsJob.cpp.o
+[885/905] Building CXX object libs/gltfio/CMakeFiles/gltfio_core.dir/src/DracoCache.cpp.o
+[886/905] Building CXX object libs/gltfio/CMakeFiles/gltfio_core.dir/src/DependencyGraph.cpp.o
+[887/905] Building CXX object libs/gltfio/CMakeFiles/gltfio_core.dir/src/MaterialProvider.cpp.o
+[888/905] Building CXX object libs/gltfio/CMakeFiles/gltfio_core.dir/src/Ktx2Provider.cpp.o
+[889/905] Building CXX object libs/gltfio/CMakeFiles/gltfio_core.dir/src/extended/TangentSpaceMeshWrapper.cpp.o
+[890/905] Building CXX object libs/gltfio/CMakeFiles/gltfio_core.dir/src/UbershaderProvider.cpp.o
+[891/905] Building CXX object libs/gltfio/CMakeFiles/gltfio_core.dir/src/StbProvider.cpp.o
+[892/905] Building CXX object filament/CMakeFiles/filament.dir/src/fg/FrameGraph.cpp.o
+[893/905] Building CXX object libs/gltfio/CMakeFiles/gltfio_core.dir/src/FilamentInstance.cpp.o
+[894/905] Building CXX object libs/gltfio/CMakeFiles/gltfio_core.dir/src/Wireframe.cpp.o
+[895/905] Building CXX object libs/gltfio/CMakeFiles/gltfio_core.dir/src/Animator.cpp.o
+[896/905] Building CXX object libs/gltfio/CMakeFiles/gltfio_core.dir/src/FilamentAsset.cpp.o
+[897/905] Building CXX object libs/gltfio/CMakeFiles/gltfio_core.dir/src/Utility.cpp.o
+[898/905] Building CXX object libs/gltfio/CMakeFiles/gltfio_core.dir/src/extended/ResourceLoaderExtended.cpp.o
+[899/905] Building CXX object libs/gltfio/CMakeFiles/gltfio_core.dir/src/extended/TangentsJobExtended.cpp.o
+[900/905] Building CXX object libs/gltfio/CMakeFiles/gltfio_core.dir/src/extended/AssetLoaderExtended.cpp.o
+[901/905] Building CXX object libs/gltfio/CMakeFiles/gltfio_core.dir/src/ResourceLoader.cpp.o
+[902/905] Building CXX object libs/gltfio/CMakeFiles/gltfio_core.dir/src/AssetLoader.cpp.o
+[903/905] Linking CXX static library filament/libfilament.a
+[904/905] Linking CXX static library libs/ktxreader/libktxreader.a
+[905/905] Linking CXX static library libs/gltfio/libgltfio_core.a

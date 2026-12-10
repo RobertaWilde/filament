@@ -1,0 +1,21 @@
+Note: Google Test filter = ResourceLoadRecoveryTest.*
+[==========] Running 6 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 6 tests from ResourceLoadRecoveryTest
+[ RUN      ] ResourceLoadRecoveryTest.ResumesInterruptedOutOfOrderLoadAndVerifiesPackage
+[       OK ] ResourceLoadRecoveryTest.ResumesInterruptedOutOfOrderLoadAndVerifiesPackage (1 ms)
+[ RUN      ] ResourceLoadRecoveryTest.BudgetRejectsOversizedPackageBeforeAllocation
+[       OK ] ResourceLoadRecoveryTest.BudgetRejectsOversizedPackageBeforeAllocation (0 ms)
+[ RUN      ] ResourceLoadRecoveryTest.ValidatesManifestAndChunkBoundaries
+[       OK ] ResourceLoadRecoveryTest.ValidatesManifestAndChunkBoundaries (0 ms)
+[ RUN      ] ResourceLoadRecoveryTest.FinalChecksumRejectsTamperedPackage
+[       OK ] ResourceLoadRecoveryTest.FinalChecksumRejectsTamperedPackage (0 ms)
+[ RUN      ] ResourceLoadRecoveryTest.FileBackedRecoveryFallsBackAndRepairsHalfWrittenState
+[       OK ] ResourceLoadRecoveryTest.FileBackedRecoveryFallsBackAndRepairsHalfWrittenState (3 ms)
+[ RUN      ] ResourceLoadRecoveryTest.CorruptAllJournalsIsRejected
+[       OK ] ResourceLoadRecoveryTest.CorruptAllJournalsIsRejected (0 ms)
+[----------] 6 tests from ResourceLoadRecoveryTest (6 ms total)
+
+[----------] Global test environment tear-down
+[==========] 6 tests from 1 test suite ran. (6 ms total)
+[  PASSED  ] 6 tests.

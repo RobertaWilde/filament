@@ -1,0 +1,5 @@
+ninja: Entering directory `out/cmake-debug'
+[1/4] Building CXX object libs/utils/CMakeFiles/utils.dir/src/ResourceLoadRecovery.cpp.o
+[2/4] Linking CXX static library libs/utils/libutils.a
+[3/4] Building CXX object libs/utils/CMakeFiles/test_utils.dir/test/test_ResourceLoadRecovery.cpp.o
+[4/4] Linking CXX executable libs/utils/test_utils

@@ -1,0 +1,167 @@
+ninja: Entering directory `out/cmake-asan'
+[1/77] Building CXX object libs/math/CMakeFiles/math.dir/src/dummy.cpp.o
+[2/77] Building CXX object libs/utils/CMakeFiles/utils.dir/src/api_level.cpp.o
+[3/77] Building CXX object libs/utils/CMakeFiles/utils.dir/src/architecture.cpp.o
+[4/77] Building CXX object libs/utils/CMakeFiles/utils.dir/src/ashmem.cpp.o
+[5/77] Building CXX object libs/utils/CMakeFiles/utils.dir/src/Invocable.cpp.o
+[6/77] Building CXX object libs/utils/CMakeFiles/utils.dir/src/debug.cpp.o
+[7/77] Building CXX object libs/utils/CMakeFiles/utils.dir/src/ImmutableCString.cpp.o
+[8/77] Building CXX object libs/utils/CMakeFiles/utils.dir/src/CountDownLatch.cpp.o
+[9/77] Building CXX object libs/utils/CMakeFiles/utils.dir/src/CallStack.cpp.o
+[10/77] Building CXX object libs/utils/CMakeFiles/utils.dir/src/CString.cpp.o
+In file included from /usr/include/stdio.h:974,
+                 from /usr/include/c++/15/cstdio:47,
+                 from /usr/include/c++/15/ext/string_conversions.h:47,
+                 from /usr/include/c++/15/bits/basic_string.h:4442,
+                 from /usr/include/c++/15/string:56,
+                 from /usr/include/c++/15/bits/locale_classes.h:42,
+                 from /usr/include/c++/15/bits/ios_base.h:43,
+                 from /usr/include/c++/15/streambuf:45,
+                 from /usr/include/c++/15/bits/streambuf_iterator.h:37,
+                 from /usr/include/c++/15/iterator:68,
+                 from /home/dev/feedback/uid80372/libs/utils/include/utils/bitset.h:24,
+                 from /home/dev/feedback/uid80372/libs/utils/include/utils/ostream.h:20,
+                 from /home/dev/feedback/uid80372/libs/utils/include/utils/StaticString.h:21,
+                 from /home/dev/feedback/uid80372/libs/utils/include/utils/CString.h:23,
+                 from /home/dev/feedback/uid80372/libs/utils/src/CString.cpp:18:
+In function ‘int vsnprintf(char*, size_t, const char*, __va_list_tag*)’,
+    inlined from ‘utils::CString utils::{anonymous}::to_string_impl(const char*, ...)’ at /home/dev/feedback/uid80372/libs/utils/src/CString.cpp:173:30:
+/usr/include/x86_64-linux-gnu/bits/stdio2.h:100:36: warning: null format string [-Wformat-truncation=]
+  100 |   return __builtin___vsnprintf_chk (__s, __n, __USE_FORTIFY_LEVEL - 1,
+      |          ~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  101 |                                     __glibc_objsize (__s), __fmt, __ap);
+      |                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+At global scope:
+cc1plus: note: unrecognized command-line option ‘-Wno-pass-failed’ may have been intended to silence earlier diagnostics
+[11/77] Building CXX object libs/utils/CMakeFiles/utils.dir/src/CyclicBarrier.cpp.o
+[12/77] Building CXX object libs/utils/CMakeFiles/utils.dir/src/FixedCapacityVectorBase.cpp.o
+[13/77] Building CXX object libs/utils/CMakeFiles/utils.dir/src/FeatureFlagManager.cpp.o
+[14/77] Building CXX object libs/utils/CMakeFiles/utils.dir/src/Log.cpp.o
+[15/77] Building CXX object libs/utils/CMakeFiles/utils.dir/src/sstream.cpp.o
+[16/77] Building CXX object libs/utils/CMakeFiles/utils.dir/src/string.cpp.o
+[17/77] Building CXX object libs/utils/CMakeFiles/utils.dir/src/ostream.cpp.o
+[18/77] Building CXX object libs/utils/CMakeFiles/utils.dir/src/AsyncJobQueue.cpp.o
+[19/77] Building CXX object libs/utils/CMakeFiles/utils.dir/src/Allocator.cpp.o
+In file included from /home/dev/feedback/uid80372/libs/utils/include/utils/Allocator.h:22,
+                 from /home/dev/feedback/uid80372/libs/utils/src/Allocator.cpp:17:
+/home/dev/feedback/uid80372/libs/utils/include/utils/memalign.h: In function ‘void* utils::aligned_alloc(size_t, size_t)’:
+/home/dev/feedback/uid80372/libs/utils/include/utils/memalign.h:43:28: warning: ignoring return value of ‘int posix_memalign(void**, size_t, size_t)’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+   43 |     (void) ::posix_memalign(&p, align, size);
+      |            ~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~
+At global scope:
+cc1plus: note: unrecognized command-line option ‘-Wno-pass-failed’ may have been intended to silence earlier diagnostics
+[20/77] Building CXX object libs/utils/CMakeFiles/utils.dir/src/Panic.cpp.o
+[21/77] Building CXX object libs/utils/CMakeFiles/utils.dir/src/Status.cpp.o
+[22/77] Building CXX object libs/utils/CMakeFiles/utils.dir/src/NameComponentManager.cpp.o
+In file included from /home/dev/feedback/uid80372/libs/utils/include/utils/Allocator.h:22,
+                 from /home/dev/feedback/uid80372/libs/utils/include/utils/StructureOfArrays.h:20,
+                 from /home/dev/feedback/uid80372/libs/utils/include/utils/SingleInstanceComponentManager.h:29,
+                 from /home/dev/feedback/uid80372/libs/utils/include/utils/NameComponentManager.h:25,
+                 from /home/dev/feedback/uid80372/libs/utils/src/NameComponentManager.cpp:18:
+/home/dev/feedback/uid80372/libs/utils/include/utils/memalign.h: In function ‘void* utils::aligned_alloc(size_t, size_t)’:
+/home/dev/feedback/uid80372/libs/utils/include/utils/memalign.h:43:28: warning: ignoring return value of ‘int posix_memalign(void**, size_t, size_t)’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+   43 |     (void) ::posix_memalign(&p, align, size);
+      |            ~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~
+At global scope:
+cc1plus: note: unrecognized command-line option ‘-Wno-pass-failed’ may have been intended to silence earlier diagnostics
+[23/77] Building CXX object libs/utils/CMakeFiles/utils.dir/src/ThreadUtils.cpp.o
+[24/77] Linking CXX static library libs/math/libmath.a
+[25/77] Building CXX object libs/utils/CMakeFiles/utils.dir/src/linux/Mutex.cpp.o
+[26/77] Building CXX object libs/utils/CMakeFiles/utils.dir/src/InternalDebugRegistry.cpp.o
+[27/77] Building CXX object libs/utils/CMakeFiles/utils.dir/src/Profiler.cpp.o
+[28/77] Building CXX object libs/utils/CMakeFiles/utils.dir/src/PagedArenaBitsetPool.cpp.o
+[29/77] Building CXX object libs/utils/CMakeFiles/utils.dir/src/linux/Condition.cpp.o
+[30/77] Building CXX object libs/utils/CMakeFiles/utils.dir/src/linux/Path.cpp.o
+[31/77] Building CXX object libs/utils/CMakeFiles/utils.dir/src/Path.cpp.o
+[32/77] Building CXX object libs/utils/CMakeFiles/utils.dir/src/SingleInstanceComponentManager.cpp.o
+[33/77] Building CXX object libs/utils/CMakeFiles/utils.dir/src/JobSystem.cpp.o
+In file included from /home/dev/feedback/uid80372/libs/utils/include/utils/Allocator.h:22,
+                 from /home/dev/feedback/uid80372/libs/utils/include/utils/JobSystem.h:20,
+                 from /home/dev/feedback/uid80372/libs/utils/src/JobSystem.cpp:29:
+/home/dev/feedback/uid80372/libs/utils/include/utils/memalign.h: In function ‘void* utils::aligned_alloc(size_t, size_t)’:
+/home/dev/feedback/uid80372/libs/utils/include/utils/memalign.h:43:28: warning: ignoring return value of ‘int posix_memalign(void**, size_t, size_t)’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+   43 |     (void) ::posix_memalign(&p, align, size);
+      |            ~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~
+At global scope:
+cc1plus: note: unrecognized command-line option ‘-Wno-pass-failed’ may have been intended to silence earlier diagnostics
+[34/77] Building CXX object libs/utils/CMakeFiles/utils.dir/src/EntityManager.cpp.o
+[35/77] Building CXX object libs/utils/CMakeFiles/test_utils.dir/test/test_CountDownLatch.cpp.o
+[36/77] Building CXX object libs/utils/CMakeFiles/test_utils.dir/test/test_algorithm.cpp.o
+[37/77] Building CXX object libs/utils/CMakeFiles/utils.dir/src/PagedArenaBitset.cpp.o
+[38/77] Building CXX object libs/utils/CMakeFiles/test_utils.dir/test/test_tribool.cpp.o
+[39/77] Building CXX object libs/utils/CMakeFiles/utils.dir/src/ResourceLoadRecovery.cpp.o
+[40/77] Linking CXX static library libs/utils/libutils.a
+[41/77] Building CXX object libs/utils/CMakeFiles/test_utils.dir/test/test_PagedArenaBitsetPool.cpp.o
+[42/77] Building CXX object third_party/libgtest/tnt/CMakeFiles/gtest.dir/__/googlemock/src/gmock-all.cc.o
+[43/77] Building CXX object libs/utils/CMakeFiles/test_utils.dir/test/test_CyclicBarrier.cpp.o
+[44/77] Building CXX object libs/utils/CMakeFiles/test_utils.dir/test/test_ImmutableCString.cpp.o
+[45/77] Building CXX object libs/utils/CMakeFiles/test_utils.dir/test/test_Hash.cpp.o
+[46/77] Building CXX object libs/utils/CMakeFiles/test_utils.dir/test/test_bitset.cpp.o
+[47/77] Building CXX object libs/utils/CMakeFiles/test_utils.dir/test/test_FixedCircularBuffer.cpp.o
+[48/77] Building CXX object libs/utils/CMakeFiles/test_utils.dir/test/test_FixedCapacityVector.cpp.o
+[49/77] Building CXX object libs/utils/CMakeFiles/test_utils.dir/test/test_QuadTreeArray.cpp.o
+[50/77] Building CXX object libs/utils/CMakeFiles/test_utils.dir/test/test_InternPool.cpp.o
+[51/77] Building CXX object libs/utils/CMakeFiles/test_utils.dir/test/test_InternalDebugRegistry.cpp.o
+[52/77] Building CXX object libs/utils/CMakeFiles/test_utils.dir/test/test_MonotonicRingMap.cpp.o
+[53/77] Building CXX object libs/utils/CMakeFiles/test_utils.dir/test/test_CString.cpp.o
+[54/77] Building CXX object libs/utils/CMakeFiles/test_utils.dir/test/test_Allocators.cpp.o
+[55/77] Building CXX object libs/utils/CMakeFiles/test_utils.dir/test/test_utils_main.cpp.o
+[56/77] Building CXX object libs/utils/CMakeFiles/test_utils.dir/test/test_EntitySet.cpp.o
+[57/77] Building CXX object libs/utils/CMakeFiles/test_utils.dir/test/test_string.cpp.o
+[58/77] Building CXX object libs/utils/CMakeFiles/test_utils.dir/test/test_RangeMap.cpp.o
+[59/77] Building CXX object libs/utils/CMakeFiles/test_utils.dir/test/test_sstream.cpp.o
+[60/77] Building CXX object libs/utils/CMakeFiles/test_utils.dir/test/test_Slice.cpp.o
+[61/77] Building CXX object libs/utils/CMakeFiles/test_utils.dir/test/test_LruCache.cpp.o
+[62/77] Building CXX object libs/utils/CMakeFiles/test_utils.dir/test/test_Mutex.cpp.o
+[63/77] Building CXX object libs/utils/CMakeFiles/test_utils.dir/src/debug/Mutex.cpp.o
+[64/77] Building CXX object libs/utils/CMakeFiles/test_utils.dir/test/test_Zip2Iterator.cpp.o
+In file included from /home/dev/feedback/uid80372/libs/utils/include/utils/Allocator.h:22,
+                 from /home/dev/feedback/uid80372/libs/utils/include/utils/StructureOfArrays.h:20,
+                 from /home/dev/feedback/uid80372/libs/utils/test/test_Zip2Iterator.cpp:20:
+/home/dev/feedback/uid80372/libs/utils/include/utils/memalign.h: In function ‘void* utils::aligned_alloc(size_t, size_t)’:
+/home/dev/feedback/uid80372/libs/utils/include/utils/memalign.h:43:28: warning: ignoring return value of ‘int posix_memalign(void**, size_t, size_t)’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+   43 |     (void) ::posix_memalign(&p, align, size);
+      |            ~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~
+At global scope:
+cc1plus: note: unrecognized command-line option ‘-Wno-pass-failed’ may have been intended to silence earlier diagnostics
+[65/77] Building CXX object libs/utils/CMakeFiles/test_utils.dir/test/test_Status.cpp.o
+[66/77] Building CXX object libs/utils/CMakeFiles/test_utils.dir/test/test_StructureOfArrays.cpp.o
+In file included from /home/dev/feedback/uid80372/libs/utils/include/utils/Allocator.h:22,
+                 from /home/dev/feedback/uid80372/libs/utils/include/utils/StructureOfArrays.h:20,
+                 from /home/dev/feedback/uid80372/libs/utils/test/test_StructureOfArrays.cpp:17:
+/home/dev/feedback/uid80372/libs/utils/include/utils/memalign.h: In function ‘void* utils::aligned_alloc(size_t, size_t)’:
+/home/dev/feedback/uid80372/libs/utils/include/utils/memalign.h:43:28: warning: ignoring return value of ‘int posix_memalign(void**, size_t, size_t)’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+   43 |     (void) ::posix_memalign(&p, align, size);
+      |            ~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~
+At global scope:
+cc1plus: note: unrecognized command-line option ‘-Wno-pass-failed’ may have been intended to silence earlier diagnostics
+[67/77] Building CXX object libs/utils/CMakeFiles/test_utils.dir/test/test_ResourceLoadRecovery.cpp.o
+[68/77] Building CXX object libs/utils/CMakeFiles/test_utils.dir/test/test_BinaryTreeArray.cpp.o
+[69/77] Building CXX object libs/utils/CMakeFiles/test_utils.dir/test/test_SingleInstanceComponentManager.cpp.o
+In file included from /home/dev/feedback/uid80372/libs/utils/include/utils/Allocator.h:22,
+                 from /home/dev/feedback/uid80372/libs/utils/test/test_SingleInstanceComponentManager.cpp:3:
+/home/dev/feedback/uid80372/libs/utils/include/utils/memalign.h: In function ‘void* utils::aligned_alloc(size_t, size_t)’:
+/home/dev/feedback/uid80372/libs/utils/include/utils/memalign.h:43:28: warning: ignoring return value of ‘int posix_memalign(void**, size_t, size_t)’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+   43 |     (void) ::posix_memalign(&p, align, size);
+      |            ~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~
+At global scope:
+cc1plus: note: unrecognized command-line option ‘-Wno-pass-failed’ may have been intended to silence earlier diagnostics
+[70/77] Building CXX object libs/utils/CMakeFiles/test_utils.dir/test/test_ThreadMap.cpp.o
+[71/77] Building CXX object libs/utils/CMakeFiles/test_utils.dir/test/test_JobSystem.cpp.o
+[72/77] Building CXX object libs/utils/CMakeFiles/test_utils.dir/test/test_Path.cpp.o
+[73/77] Building CXX object libs/utils/CMakeFiles/test_utils.dir/test/test_Entity.cpp.o
+In file included from /home/dev/feedback/uid80372/libs/utils/include/utils/Allocator.h:22,
+                 from /home/dev/feedback/uid80372/libs/utils/include/utils/StructureOfArrays.h:20,
+                 from /home/dev/feedback/uid80372/libs/utils/include/utils/SingleInstanceComponentManager.h:29,
+                 from /home/dev/feedback/uid80372/libs/utils/include/utils/NameComponentManager.h:25,
+                 from /home/dev/feedback/uid80372/libs/utils/test/test_Entity.cpp:19:
+/home/dev/feedback/uid80372/libs/utils/include/utils/memalign.h: In function ‘void* utils::aligned_alloc(size_t, size_t)’:
+/home/dev/feedback/uid80372/libs/utils/include/utils/memalign.h:43:28: warning: ignoring return value of ‘int posix_memalign(void**, size_t, size_t)’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+   43 |     (void) ::posix_memalign(&p, align, size);
+      |            ~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~
+At global scope:
+cc1plus: note: unrecognized command-line option ‘-Wno-pass-failed’ may have been intended to silence earlier diagnostics
+[74/77] Building CXX object libs/utils/CMakeFiles/test_utils.dir/test/test_RefCountedMap.cpp.o
+[75/77] Building CXX object third_party/libgtest/tnt/CMakeFiles/gtest.dir/__/googletest/src/gtest-all.cc.o
+[76/77] Linking CXX static library third_party/libgtest/tnt/libgtest.a
+[77/77] Linking CXX executable libs/utils/test_utils

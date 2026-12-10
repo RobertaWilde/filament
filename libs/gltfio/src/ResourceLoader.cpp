@@ -41,6 +41,7 @@
 #include <utils/JobSystem.h>
 #include <utils/Logger.h>
 #include <utils/Path.h>
+#include <utils/ResourceLoadRecovery.h>
 
 #include <math/quat.h>
 #include <math/vec3.h>
@@ -79,6 +80,58 @@ enum class CacheResult {
     FOUND,
     MISS,
 };
+
+constexpr uint64_t kMaxAutoLoadedTextureBytes = 256ull * 1024ull * 1024ull;
+constexpr uint32_t kAutoLoadedTextureChunkSize = 64u * 1024u;
+
+std::unique_ptr<ResourceLoadRecovery> loadBoundedTextureFile(const Path& path) {
+    std::ifstream input(path.c_str(), std::ios::binary | std::ios::ate);
+    if (!input.is_open()) {
+        return nullptr;
+    }
+    const std::streampos endPosition = input.tellg();
+    if (endPosition < 0) {
+        return nullptr;
+    }
+    const uint64_t fileSize = static_cast<uint64_t>(endPosition);
+    if (fileSize == 0 || fileSize > kMaxAutoLoadedTextureBytes) {
+        return nullptr;
+    }
+
+    ResourceRecoveryConfig config;
+    config.resourceId = path.getName();
+    config.totalSize = fileSize;
+    config.chunkSize = kAutoLoadedTextureChunkSize;
+    config.memoryLimitBytes = kMaxAutoLoadedTextureBytes + 1024ull * 1024ull;
+
+    std::unique_ptr<ResourceLoadRecovery> recovery =
+            ResourceLoadRecovery::createInMemory(config);
+    if (!recovery || recovery->start() != ResourceRecoveryStatus::OK) {
+        return nullptr;
+    }
+
+    std::vector<uint8_t> chunk(kAutoLoadedTextureChunkSize);
+    input.seekg(0, std::ios::beg);
+    for (uint32_t index = 0; index < recovery->chunkCount(); ++index) {
+        const uint64_t offset = static_cast<uint64_t>(index) * kAutoLoadedTextureChunkSize;
+        const size_t wanted = static_cast<size_t>(
+                std::min<uint64_t>(kAutoLoadedTextureChunkSize, fileSize - offset));
+        input.read(reinterpret_cast<char*>(chunk.data()),
+                static_cast<std::streamsize>(wanted));
+        if (static_cast<size_t>(input.gcount()) != wanted) {
+            return nullptr;
+        }
+        const Slice<const uint8_t> chunkSlice(chunk.data(), wanted);
+        if (recovery->acceptChunk(index, chunkSlice) != ResourceRecoveryStatus::OK) {
+            return nullptr;
+        }
+    }
+
+    if (recovery->finalize() != ResourceRecoveryStatus::OK) {
+        return nullptr;
+    }
+    return recovery;
+}
 } // anonymous namespace
 
 struct ResourceLoader::Impl {
@@ -1021,22 +1074,13 @@ std::pair<Texture*, CacheResult> ResourceLoader::Impl::getOrCreateTexture(FFilam
             LOG(ERROR) << "Unable to open " << fullpath;
             return {};
         }
-        using namespace std;
-        ifstream filest(fullpath, std::ifstream::in | std::ifstream::binary | std::ifstream::ate);
-        const std::streampos endPos = filest.tellg();
-        if (endPos < 0) {
-            LOG(ERROR) << "Unable to read " << fullpath;
+        std::unique_ptr<ResourceLoadRecovery> recovery = loadBoundedTextureFile(fullpath);
+        if (!recovery) {
+            LOG(ERROR) << "Unable to load a complete bounded texture resource from " << fullpath;
             return {};
         }
-        const size_t fileSize = static_cast<size_t>(endPos);
-        vector<uint8_t> buffer(fileSize);
-        filest.seekg(0, ios::beg);
-        if (fileSize > 0 && !filest.read(reinterpret_cast<char*>(buffer.data()),
-                static_cast<std::streamsize>(fileSize))) {
-            LOG(ERROR) << "Unable to read " << fullpath;
-            return {};
-        }
-        if (Texture* texture = provider->pushTexture(buffer.data(), buffer.size(), mime.c_str(), flags); texture) {
+        if (Texture* texture = provider->pushTexture(recovery->package().data(),
+                recovery->package().size(), mime.c_str(), flags); texture) {
             mFilepathTextureCache[cacheIdx][uri] = texture;
             return {texture, CacheResult::MISS};
         }

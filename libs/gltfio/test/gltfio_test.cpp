@@ -1410,6 +1410,55 @@ TEST_F(glTFIOTest, EmptyImageDoesNotCrash) {
     AssetLoader::destroy(&assetLoader);
 }
 
+TEST_F(glTFIOTest, FileSystemTextureUsesBoundedResourceRecovery) {
+    namespace fs = std::filesystem;
+    const fs::path root = fs::temp_directory_path() /
+            ("gltfio_resource_recovery_" + std::to_string(getpid()));
+    fs::create_directories(root);
+
+    const fs::path pngPath = root / "recovery.png";
+    {
+        std::ofstream png(pngPath, std::ios::binary | std::ios::trunc);
+        ASSERT_TRUE(png.is_open());
+        png.write(reinterpret_cast<const char*>(VALID_1X1_PNG), sizeof(VALID_1X1_PNG));
+        ASSERT_TRUE(png.good());
+    }
+
+    const fs::path gltfPath = root / "scene.gltf";
+    {
+        std::ofstream gltf(gltfPath, std::ios::binary | std::ios::trunc);
+        ASSERT_TRUE(gltf.is_open());
+        gltf << R"({"asset":{"version":"2.0"},"scene":0,"scenes":[{"nodes":[]}],)"
+                R"("materials":[{"pbrMetallicRoughness":{"baseColorTexture":{"index":0}}}],)"
+                R"("textures":[{"source":0}],)"
+                R"("images":[{"uri":"recovery.png","mimeType":"image/png"}]})";
+        ASSERT_TRUE(gltf.good());
+    }
+
+    const std::vector<uint8_t> gltfBytes = loadFileToBytes(gltfPath.string());
+    AssetLoader* assetLoader = AssetLoader::create({mEngine, mMaterialProvider, mNameManager});
+    ASSERT_NE(assetLoader, nullptr);
+    TextureProvider* stbProvider = createStbProvider(mEngine);
+    ASSERT_NE(stbProvider, nullptr);
+    FilamentAsset* asset = assetLoader->createAsset(gltfBytes.data(),
+            static_cast<uint32_t>(gltfBytes.size()));
+    ASSERT_NE(asset, nullptr);
+
+    {
+        ResourceLoader resourceLoader({mEngine, gltfPath.string().c_str(), false});
+        resourceLoader.addTextureProvider("image/png", stbProvider);
+        const size_t texturesBefore = mEngine->getTextureCount();
+        EXPECT_TRUE(resourceLoader.loadResources(asset));
+        EXPECT_GT(mEngine->getTextureCount(), texturesBefore);
+        assetLoader->destroyAsset(asset);
+    }
+
+    delete stbProvider;
+    AssetLoader::destroy(&assetLoader);
+    std::error_code error;
+    fs::remove_all(root, error);
+}
+
 // Issue #10636: when a primitive with KHR_draco_mesh_compression fails to decode, its accessors
 // remain without a bufferView. Per the glTF 2.0 spec, accessors without a bufferView must be
 // initialized with zeros. Verify that TangentsJobExtended zero-fills the unpacked attributes and

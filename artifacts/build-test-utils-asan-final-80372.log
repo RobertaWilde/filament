@@ -1,0 +1,4 @@
+ninja: Entering directory `out/cmake-asan'
+[1/3] Building CXX object libs/utils/CMakeFiles/utils.dir/src/ResourceLoadRecovery.cpp.o
+[2/3] Linking CXX static library libs/utils/libutils.a
+[3/3] Linking CXX executable libs/utils/test_utils

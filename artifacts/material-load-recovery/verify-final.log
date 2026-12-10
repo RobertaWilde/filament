@@ -1,0 +1,208 @@
+[1/182] Building CXX object libs/utils/CMakeFiles/utils.dir/src/ResourceLoadRecovery.cpp.o
+[2/182] Linking CXX static library libs/utils/libutils.a
+[3/182] Linking CXX executable tools/resgen/resgen
+[4/182] Linking CXX executable tools/uberz/uberz
+[5/182] Linking CXX executable tools/glslminifier/glslminifier
+[6/182] Generating matdbg_resources.bin, matdbg_resources.S, matdbg_resources.apple.S, matdbg_resources.h
+[7/180] Minifying shader common_defines.glsl
+[8/180] Minifying shader common_getters.glsl
+[9/180] Minifying shader common_graphics.fs
+[10/180] Minifying shader common_shading.fs
+[11/180] Minifying shader inline_vignette.fs
+[12/180] Minifying shader common_math.glsl
+[13/180] Minifying shader post_process_getters.vs
+[14/180] Minifying shader post_process_inputs.fs
+[15/180] Minifying shader post_process_inputs.vs
+[16/180] Minifying shader post_process_main.fs
+[17/180] Minifying shader post_process_main.vs
+[18/180] Minifying shader surface_ambient_occlusion.fs
+[19/180] Minifying shader surface_brdf.fs
+[20/180] Minifying shader surface_depth_main.fs
+[21/180] Minifying shader surface_fog.fs
+[22/180] Minifying shader surface_getters.cs
+[23/180] Minifying shader surface_getters.fs
+[24/180] Minifying shader surface_getters.vs
+[25/180] Minifying shader surface_instancing.glsl
+[26/180] Minifying shader surface_light_directional.fs
+[27/180] Minifying shader surface_light_indirect.fs
+[28/180] Minifying shader surface_light_punctual.fs
+[29/180] Minifying shader surface_light_reflections.fs
+[30/180] Minifying shader surface_lighting.fs
+[31/180] Minifying shader surface_main.cs
+[32/180] Minifying shader surface_main.fs
+[33/180] Minifying shader surface_main.vs
+[34/180] Minifying shader surface_material.fs
+[35/180] Minifying shader surface_material_inputs.fs
+[36/180] Minifying shader surface_material_inputs.vs
+[37/180] Minifying shader surface_shading_lit.fs
+[38/180] Minifying shader surface_shading_lit_custom.fs
+[39/180] Minifying shader surface_shading_model_cloth.fs
+[40/180] Minifying shader surface_shading_model_standard.fs
+[41/180] Minifying shader surface_shading_model_subsurface.fs
+[42/180] Minifying shader surface_shading_parameters.fs
+[43/180] Minifying shader surface_shading_reflections.fs
+[44/180] Minifying shader surface_shading_unlit.fs
+[45/180] Minifying shader surface_shadowing.glsl
+[46/180] Minifying shader surface_types.glsl
+[47/180] Minifying shader surface_shadowing.fs
+[48/180] Minifying shader surface_varyings.glsl
+[49/180] Aggregating shaders
+[50/178] Building ASM object libs/matdbg/CMakeFiles/matdbg_resources.dir/matdbg_resources.S.o
+[51/178] Building ASM object shaders/CMakeFiles/shaders.dir/generated/shaders.S.o
+[52/178] Linking C static library libs/matdbg/libmatdbg_resources.a
+[53/178] Linking C static library shaders/libshaders.a
+[54/178] Linking CXX executable tools/cmgen/cmgen
+[55/178] Linking CXX executable libs/utils/test_utils
+[56/178] Linking CXX executable tools/matc/matc
+[57/178] Compiling material /home/dev/feedback/uid80372/filament/src/materials/resolveDepth.mat (Vulkan/Metal)
+[58/178] Compiling material /home/dev/feedback/uid80372/filament/src/materials/blitArray.mat
+[59/178] Compiling material /home/dev/feedback/uid80372/filament/src/materials/debugShadowCascades.mat
+[60/178] Compiling material /home/dev/feedback/uid80372/filament/src/materials/bloom/bloomUpsample.mat
+[61/178] Compiling material /home/dev/feedback/uid80372/filament/src/materials/blitDepth.mat
+[62/178] Compiling material /home/dev/feedback/uid80372/filament/src/materials/bloom/bloomDownsample9.mat
+[63/178] Compiling material /home/dev/feedback/uid80372/filament/src/materials/antiAliasing/fxaa/fxaa.mat
+[64/178] Compiling material /home/dev/feedback/uid80372/filament/src/materials/shadowmap.mat
+[65/178] Compiling material /home/dev/feedback/uid80372/filament/src/materials/separableGaussianBlur.mat
+[66/178] Compiling material /home/dev/feedback/uid80372/filament/src/materials/antiAliasing/taa/taa.mat
+[67/178] Compiling material /home/dev/feedback/uid80372/filament/src/materials/clearDepth.mat
+[68/178] Compiling material /home/dev/feedback/uid80372/filament/src/materials/bloom/bloomDownsample.mat
+[69/178] Compiling material /home/dev/feedback/uid80372/filament/src/materials/bloom/bloomDownsample2x.mat
+[70/178] Compiling material /home/dev/feedback/uid80372/filament/src/materials/blitLow.mat
+[71/178] Compiling material /home/dev/feedback/uid80372/filament/src/materials/dof/dof.mat
+[72/178] Compiling material /home/dev/feedback/uid80372/filament/src/materials/dof/dofMipmap.mat
+[73/178] Compiling material /home/dev/feedback/uid80372/filament/src/materials/skybox.mat
+[74/178] Compiling material /home/dev/feedback/uid80372/filament/src/materials/dof/dofMedian.mat
+[75/178] Compiling material /home/dev/feedback/uid80372/filament/src/materials/colorGrading/colorGrading.mat
+[76/178] Compiling material /home/dev/feedback/uid80372/filament/src/materials/dof/dofDilate.mat
+[77/178] Compiling material /home/dev/feedback/uid80372/filament/src/materials/dof/dofDownsample.mat
+[78/178] Compiling material /home/dev/feedback/uid80372/filament/src/materials/dof/dofCoc.mat
+[79/178] Compiling material /home/dev/feedback/uid80372/filament/src/materials/dof/dofTilesSwizzle.mat
+[80/178] Compiling material /home/dev/feedback/uid80372/filament/src/materials/defaultMaterial.mat
+[81/178] Compiling material /home/dev/feedback/uid80372/filament/src/materials/evsm/gaussian.mat
+[82/178] Compiling material /home/dev/feedback/uid80372/filament/src/materials/dof/dofCombine.mat
+[83/178] Compiling material /home/dev/feedback/uid80372/filament/src/materials/dof/dofTiles.mat
+[84/178] Compiling material /home/dev/feedback/uid80372/filament/src/materials/colorGrading/colorGradingAsSubpass.mat
+[85/178] Compiling material /home/dev/feedback/uid80372/filament/src/materials/flare/flare.mat
+[86/178] Compiling material /home/dev/feedback/uid80372/filament/src/materials/evsm/vsmMipmap.mat
+[87/178] Compiling material /home/dev/feedback/uid80372/filament/src/materials/evsm/gaussianMipmap.mat
+[88/178] Compiling material /home/dev/feedback/uid80372/filament/src/materials/colorGrading/customResolveAsSubpass.mat
+[89/178] Generating resource package for fxaa
+[90/177] Generating resource package for taa
+[91/176] Compiling material /home/dev/feedback/uid80372/filament/src/materials/fsr/fsr_rcas.mat
+[92/176] Generating resource package for bloom
+[93/175] Generating resource package for colorGrading
+[94/174] Generating resource package for materials
+[95/171] Compiling material /home/dev/feedback/uid80372/filament/src/materials/ssao/bilateralBlur.mat
+[96/171] Generating resource package for flare
+[97/170] Generating resource package for evsm
+[98/169] Generating resource package for dof
+[99/168] Compiling material /home/dev/feedback/uid80372/filament/src/materials/fog/fog.mat
+[100/168] Generating resource package for fog
+[101/167] Compiling material /home/dev/feedback/uid80372/filament/src/materials/ssao/bilateralBlurBentNormals.mat
+[102/167] Compiling material /home/dev/feedback/uid80372/filament/src/materials/fsr/fsr_easu_mobile.mat
+[103/167] Compiling material /home/dev/feedback/uid80372/filament/src/materials/sgsr/sgsr1.mat
+[104/167] Compiling material /home/dev/feedback/uid80372/filament/src/materials/fsr/fsr_easu_mobileF.mat
+[105/167] Generating resource package for sgsr
+[106/166] Compiling material /home/dev/feedback/uid80372/filament/src/materials/fsr/fsr_easu.mat
+[107/166] Compiling material /home/dev/feedback/uid80372/filament/src/materials/ssao/gtao.mat
+[108/166] Generating resource package for fsr
+[109/165] Compiling material /home/dev/feedback/uid80372/filament/src/materials/ssao/sao.mat
+[110/165] Compiling material /home/dev/feedback/uid80372/filament/src/materials/ssao/mipmapDepth.mat
+[111/165] Compiling material /home/dev/feedback/uid80372/filament/src/materials/ssao/gtaoBentNormals.mat
+[112/165] Compiling material /home/dev/feedback/uid80372/filament/src/materials/ssao/saoBentNormals.mat
+[113/165] Generating resource package for ssao
+[114/164] Compiling material /home/dev/feedback/uid80372/filament/src/materials/motionVectors/debugMotionVectors.mat
+[115/164] Generating resource package for motionVectors
+[116/163] Compiling material lit_fade_nocc
+[117/163] Compiling material lit_opaque
+[118/163] Compiling material lit_opaque_nocc
+[119/163] Compiling material lit_masked
+[120/163] Compiling material sheen_fade
+[121/163] Compiling material lit_masked_nocc
+[122/163] Compiling material sheen_masked
+[123/163] Compiling material specularGlossiness_fade
+[124/163] Generating DFG LUT to /home/dev/feedback/uid80372/out/cmake-debug/filament/generated/data/dfg.bin
+[125/163] Compiling material lit_fade
+[126/163] Compiling material specularGlossiness_opaque
+[127/163] Generating DFG resource package for dfg
+[128/162] Building ASM object filament/CMakeFiles/filament.dir/generated/resources/taa.S.o
+[129/162] Building ASM object filament/CMakeFiles/filament.dir/generated/resources/fxaa.S.o
+[130/162] Compiling material sheen_opaque
+[131/162] Building ASM object filament/CMakeFiles/filament.dir/generated/resources/bloom.S.o
+[132/162] Building ASM object filament/CMakeFiles/filament.dir/generated/resources/materials.S.o
+[133/162] Building ASM object filament/CMakeFiles/filament.dir/generated/resources/colorGrading.S.o
+[134/162] Building ASM object filament/CMakeFiles/filament.dir/generated/resources/evsm.S.o
+[135/162] Building ASM object filament/CMakeFiles/filament.dir/generated/resources/flare.S.o
+[136/162] Building ASM object filament/CMakeFiles/filament.dir/generated/resources/dof.S.o
+[137/162] Building ASM object filament/CMakeFiles/filament.dir/generated/resources/fog.S.o
+[138/162] Building ASM object filament/CMakeFiles/filament.dir/generated/resources/sgsr.S.o
+[139/162] Building ASM object filament/CMakeFiles/filament.dir/generated/resources/fsr.S.o
+[140/162] Building ASM object filament/CMakeFiles/filament.dir/generated/resources/ssao.S.o
+[141/162] Building ASM object filament/CMakeFiles/filament.dir/generated/resources/motionVectors.S.o
+[142/162] Building ASM object filament/CMakeFiles/filament.dir/generated/resources/dfg.S.o
+[143/162] Compiling material specularGlossiness_masked
+[144/162] Compiling material specular_masked
+[145/162] Compiling material specular_fade
+[146/162] Compiling material specular_opaque
+[147/162] Compiling material unlit_masked
+[148/162] Compiling material unlit_fade
+[149/162] Compiling material transmission_opaque
+[150/162] Compiling material transmission_fade
+[151/162] Compiling material unlit_opaque
+[152/162] Compiling material transmission_masked
+[153/162] Compiling material volume_masked
+[154/162] Compiling material volume_fade
+[155/162] Compiling material volume_opaque
+[156/162] Linking CXX static library filament/libfilament.a
+[157/162] Creating ubershader archive
+[158/162] Generating materials/uberarchive.bin, materials/uberarchive.S, materials/uberarchive.apple.S, materials/uberarchive.h
+[159/161] Building ASM object libs/gltfio/CMakeFiles/uberarchive.dir/materials/uberarchive.S.o
+[160/161] Linking C static library libs/gltfio/libuberarchive.a
+[161/161] Linking CXX executable libs/gltfio/test_gltfio
+Note: Google Test filter = ResourceLoadRecoveryTest.*
+[==========] Running 6 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 6 tests from ResourceLoadRecoveryTest
+[ RUN      ] ResourceLoadRecoveryTest.ResumesInterruptedOutOfOrderLoadAndVerifiesPackage
+[       OK ] ResourceLoadRecoveryTest.ResumesInterruptedOutOfOrderLoadAndVerifiesPackage (1 ms)
+[ RUN      ] ResourceLoadRecoveryTest.BudgetRejectsOversizedPackageBeforeAllocation
+[       OK ] ResourceLoadRecoveryTest.BudgetRejectsOversizedPackageBeforeAllocation (0 ms)
+[ RUN      ] ResourceLoadRecoveryTest.ValidatesManifestAndChunkBoundaries
+[       OK ] ResourceLoadRecoveryTest.ValidatesManifestAndChunkBoundaries (0 ms)
+[ RUN      ] ResourceLoadRecoveryTest.FinalChecksumRejectsTamperedPackage
+[       OK ] ResourceLoadRecoveryTest.FinalChecksumRejectsTamperedPackage (0 ms)
+[ RUN      ] ResourceLoadRecoveryTest.FileBackedRecoveryFallsBackAndRepairsHalfWrittenState
+[       OK ] ResourceLoadRecoveryTest.FileBackedRecoveryFallsBackAndRepairsHalfWrittenState (2 ms)
+[ RUN      ] ResourceLoadRecoveryTest.CorruptAllJournalsIsRejected
+[       OK ] ResourceLoadRecoveryTest.CorruptAllJournalsIsRejected (0 ms)
+[----------] 6 tests from ResourceLoadRecoveryTest (3 ms total)
+
+[----------] Global test environment tear-down
+[==========] 6 tests from 1 test suite ran. (3 ms total)
+[  PASSED  ] 6 tests.
+Note: Google Test filter = glTFIOTest.FileSystemTextureUsesBoundedResourceRecovery
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from glTFIOTest
+[ RUN      ] glTFIOTest.FileSystemTextureUsesBoundedResourceRecovery
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+Missing texture provider for image/webp
+FEngine (64 bits) created at 0x5dbf71190630 (threading is enabled)
+FEngine resolved backend: Noop
+Backend feature level: 1
+FEngine feature level: 1
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+Texture Decoder has 14 background threads.
+gltfio: Auto-loading resources from the filesystem is deprecated. Please manually load bytes and use ResourceLoader::addResourceData.
+CircularBuffer: High watermark 0 KiB (0%)
+FEngine::mHeapAllocator arena: High watermark 2708 bytes
+[       OK ] glTFIOTest.FileSystemTextureUsesBoundedResourceRecovery (187 ms)
+[----------] 1 test from glTFIOTest (187 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (187 ms total)
+[  PASSED  ] 1 test.

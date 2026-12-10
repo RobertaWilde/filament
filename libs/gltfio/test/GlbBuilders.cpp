@@ -20,6 +20,7 @@
 #include <math/vec3.h>
 #include <math/vec4.h>
 
+#include <charconv>
 #include <gtest/gtest.h>
 #include <meshoptimizer.h>
 

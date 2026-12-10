@@ -1,0 +1,8 @@
+ninja: Entering directory `out/cmake-debug'
+[1/3] Building CXX object libs/gltfio/CMakeFiles/test_gltfio.dir/test/GlbBuilders.cpp.o
+[2/3] Building CXX object libs/gltfio/CMakeFiles/test_gltfio.dir/test/gltfio_test.cpp.o
+/home/dev/feedback/uid80372/libs/gltfio/test/gltfio_test.cpp: In member function ‘virtual void glTFIOMaterialProvider_ProcessShaderStringHandlesOutOfBoundsUvIndices_Test::TestBody()’:
+/home/dev/feedback/uid80372/libs/gltfio/test/gltfio_test.cpp:1662:5: warning: conversion from ‘uint8_t’ {aka ‘unsigned char’} to ‘unsigned char:7’ changes value from ‘130’ to ‘2’ [-Woverflow]
+ 1662 |     };
+      |     ^
+[3/3] Linking CXX executable libs/gltfio/test_gltfio
