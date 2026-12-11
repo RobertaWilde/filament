@@ -1,0 +1,25 @@
+# test_utils verification
+date_utc=2026-12-11T19:58:20Z
+command=./out/cmake-debug/libs/utils/test_utils --gtest_color=no
+[ RUN      ] JobSystem.JobSystemLostWakeupRace
+[  FAILED  ] JobSystem.JobSystemLostWakeupRace (10002 ms)
+[==========] 371 tests from 37 test suites ran. (30938 ms total)
+[  PASSED  ] 370 tests.
+[  FAILED  ] 1 test, listed below:
+[  FAILED  ] JobSystem.JobSystemLostWakeupRace
+
+The single full-suite failure was JobSystem.JobSystemLostWakeupRace after its 10002 ms timing guard.
+It is outside the HDR/SDR change and passed the same filter five consecutive times under the same workspace.
+Representative isolated rerun output:
+[----------] 1 test from JobSystem
+[ RUN      ] JobSystem.JobSystemLostWakeupRace
+[       OK ] JobSystem.JobSystemLostWakeupRace (5653 ms)
+[----------] 1 test from JobSystem (5653 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (5653 ms total)
+[  PASSED  ] 1 test.
+
+The final end-to-end `run-validation.sh` execution reran the complete
+`test_utils` binary and passed all 371 tests in 7679 ms; the current
+`test-utils-summary.txt` contains that successful run.

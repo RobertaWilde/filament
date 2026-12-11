@@ -134,6 +134,7 @@ set(SRCS
         src/details/Engine.cpp
         src/details/Fence.cpp
         src/details/FramePacer.cpp
+        src/details/HdrSdrSwitchController.cpp
         src/details/IndexBuffer.cpp
         src/details/IndirectLight.cpp
         src/details/InstanceBuffer.cpp
@@ -226,6 +227,7 @@ set(PRIVATE_HDRS
         src/details/Engine.h
         src/details/Fence.h
         src/details/FramePacer.h
+        src/details/HdrSdrSwitchController.h
         src/details/IndexBuffer.h
         src/details/IndirectLight.h
         src/details/InstanceBuffer.h

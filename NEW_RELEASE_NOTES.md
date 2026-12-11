@@ -10,3 +10,6 @@ appropriate header in [RELEASE_NOTES.md](./RELEASE_NOTES.md).
 - engine: align `View`'s `BufferPoolAllocator` to `alignof(PerRenderableData)` (16 bytes), fixing
   misaligned `PerRenderableData` staging buffers on platforms where `alignof(std::max_align_t)` is
   8 (such as 32-bit Android x86 and Apple ARM64) (#10922)
+- engine: add `HdrSdrSwitchController`, a deterministic HDR/SDR display-mode transaction with
+  path-independent color tables, bounded switch memory accounting, failure rollback, and
+  repeat-switch drift tests

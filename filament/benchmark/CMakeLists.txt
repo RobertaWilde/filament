@@ -20,3 +20,13 @@ target_link_libraries(benchmark_filament PRIVATE benchmark_main utils filament)
 target_compile_options(benchmark_filament PRIVATE ${COMPILER_FLAGS})
 
 set_target_properties(benchmark_filament PROPERTIES FOLDER Benchmarks)
+
+add_executable(benchmark_HdrSdrSwitch
+        benchmark_HdrSdrSwitch.cpp
+        ../src/details/HdrSdrSwitchController.cpp)
+target_compile_options(benchmark_HdrSdrSwitch PRIVATE ${COMPILER_FLAGS})
+target_include_directories(benchmark_HdrSdrSwitch PRIVATE
+        ${FILAMENT}/filament/src
+        ${FILAMENT}/libs/math/include
+        ${FILAMENT}/libs/utils/include)
+set_target_properties(benchmark_HdrSdrSwitch PROPERTIES FOLDER Benchmarks)

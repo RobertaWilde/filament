@@ -1,0 +1,24 @@
+[==========] Running 8 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 8 tests from HdrSdrSwitchController
+[ RUN      ] HdrSdrSwitchController.LowDynamicRangeTransferMatchesFilamentReferenceMath
+[       OK ] HdrSdrSwitchController.LowDynamicRangeTransferMatchesFilamentReferenceMath (0 ms)
+[ RUN      ] HdrSdrSwitchController.DifferentSwitchPathsEndWithIdenticalModeState
+[       OK ] HdrSdrSwitchController.DifferentSwitchPathsEndWithIdenticalModeState (0 ms)
+[ RUN      ] HdrSdrSwitchController.FiftyAlternatingSwitchesDoNotAccumulateColorDrift
+[       OK ] HdrSdrSwitchController.FiftyAlternatingSwitchesDoNotAccumulateColorDrift (7 ms)
+[ RUN      ] HdrSdrSwitchController.HighlightGradientRemainsOrderedAndDetailed
+[       OK ] HdrSdrSwitchController.HighlightGradientRemainsOrderedAndDetailed (0 ms)
+[ RUN      ] HdrSdrSwitchController.MemoryBudgetBlocksSwitchAndPeakIsFixed
+[       OK ] HdrSdrSwitchController.MemoryBudgetBlocksSwitchAndPeakIsFixed (0 ms)
+[ RUN      ] HdrSdrSwitchController.FailedPreparationValidationOrCommitRollsBack
+[       OK ] HdrSdrSwitchController.FailedPreparationValidationOrCommitRollsBack (0 ms)
+[ RUN      ] HdrSdrSwitchController.RevertReturnsToPreviousCommittedMode
+[       OK ] HdrSdrSwitchController.RevertReturnsToPreviousCommittedMode (0 ms)
+[ RUN      ] HdrSdrSwitchController.InvalidConfigurationIsSanitizedAndStaysFinite
+[       OK ] HdrSdrSwitchController.InvalidConfigurationIsSanitizedAndStaysFinite (0 ms)
+[----------] 8 tests from HdrSdrSwitchController (10 ms total)
+
+[----------] Global test environment tear-down
+[==========] 8 tests from 1 test suite ran. (10 ms total)
+[  PASSED  ] 8 tests.

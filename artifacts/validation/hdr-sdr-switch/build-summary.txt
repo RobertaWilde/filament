@@ -1,0 +1,43 @@
+# HDR/SDR switch controller build summary
+
+Date (UTC): 2026-12-12
+Workspace: /home/dev/feedback/uid82161
+
+The image has GCC 15.2 but no Clang and no passwordless package installation.
+Filament's stock build.sh CMake check rejects GNU unless
+FILAMENT_ENABLE_EXPERIMENTAL_GCC_SUPPORT=ON; the direct CMake verification used
+the same supported-by-historical-tasks GCC configuration:
+
+cmake -G Ninja -S . -B out/cmake-debug \
+  -DCMAKE_BUILD_TYPE=Debug \
+  -DCMAKE_C_COMPILER=gcc \
+  -DCMAKE_CXX_COMPILER=g++ \
+  -DFILAMENT_ENABLE_EXPERIMENTAL_GCC_SUPPORT=ON \
+  -DFILAMENT_BUILD_TESTING=ON \
+  -DFILAMENT_ENABLE_LTO=OFF \
+  -DFILAMENT_ENABLE_MATDBG=OFF \
+  -DFILAMENT_ENABLE_FGVIEWER=OFF \
+  -DFILAMENT_SUPPORTS_VULKAN=ON \
+  -DFILAMENT_SUPPORTS_OPENGL=ON
+
+ninja -C out/cmake-debug -j 16 \
+  filament test_utils \
+  test_HdrSdrSwitchController \
+  benchmark_HdrSdrSwitch
+
+Result: BUILD_RC=0. The new controller object and both new targets compiled
+without warnings or errors from the added files; the full Filament static
+library linked. The official build.sh entry was also exercised with a temporary
+CMake wrapper that adds the GCC experimental option and with `-y none` to avoid
+an unrelated release tool split:
+
+PATH=/tmp/hdr-cmake-wrapper:$PATH ./build.sh -p desktop -y none debug \
+  filament test_utils test_HdrSdrSwitchController benchmark_HdrSdrSwitch
+Result: rc=0, `ninja: no work to do.`
+
+A stock `./build.sh -ip desktop debug` attempt stopped at the expected
+environment compiler gate (`Detected CXX compiler GNU is unsupported`). A
+later `build.sh -i` install run reached unrelated default sample/SDL targets
+and stopped because the image lacks `X11/extensions/xf86vmode.h`. The
+targeted engine/test/bench build and `run-validation.sh` do not require those
+sample/X11 development packages.

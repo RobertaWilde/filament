@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="8" failures="0" disabled="0" errors="0" time="0.01" timestamp="2026-12-12T03:59:10.055" name="AllTests">
+  <testsuite name="HdrSdrSwitchController" tests="8" failures="0" disabled="0" skipped="0" errors="0" time="0.01" timestamp="2026-12-12T03:59:10.055">
+    <testcase name="LowDynamicRangeTransferMatchesFilamentReferenceMath" file="/home/dev/feedback/uid82161/filament/test/test_HdrSdrSwitchController.cpp" line="96" status="run" result="completed" time="0." timestamp="2026-12-12T03:59:10.055" classname="HdrSdrSwitchController" />
+    <testcase name="DifferentSwitchPathsEndWithIdenticalModeState" file="/home/dev/feedback/uid82161/filament/test/test_HdrSdrSwitchController.cpp" line="116" status="run" result="completed" time="0." timestamp="2026-12-12T03:59:10.055" classname="HdrSdrSwitchController" />
+    <testcase name="FiftyAlternatingSwitchesDoNotAccumulateColorDrift" file="/home/dev/feedback/uid82161/filament/test/test_HdrSdrSwitchController.cpp" line="165" status="run" result="completed" time="0.007" timestamp="2026-12-12T03:59:10.056" classname="HdrSdrSwitchController" />
+    <testcase name="HighlightGradientRemainsOrderedAndDetailed" file="/home/dev/feedback/uid82161/filament/test/test_HdrSdrSwitchController.cpp" line="210" status="run" result="completed" time="0." timestamp="2026-12-12T03:59:10.063" classname="HdrSdrSwitchController" />
+    <testcase name="MemoryBudgetBlocksSwitchAndPeakIsFixed" file="/home/dev/feedback/uid82161/filament/test/test_HdrSdrSwitchController.cpp" line="252" status="run" result="completed" time="0." timestamp="2026-12-12T03:59:10.063" classname="HdrSdrSwitchController" />
+    <testcase name="FailedPreparationValidationOrCommitRollsBack" file="/home/dev/feedback/uid82161/filament/test/test_HdrSdrSwitchController.cpp" line="282" status="run" result="completed" time="0." timestamp="2026-12-12T03:59:10.064" classname="HdrSdrSwitchController" />
+    <testcase name="RevertReturnsToPreviousCommittedMode" file="/home/dev/feedback/uid82161/filament/test/test_HdrSdrSwitchController.cpp" line="324" status="run" result="completed" time="0." timestamp="2026-12-12T03:59:10.065" classname="HdrSdrSwitchController" />
+    <testcase name="InvalidConfigurationIsSanitizedAndStaysFinite" file="/home/dev/feedback/uid82161/filament/test/test_HdrSdrSwitchController.cpp" line="340" status="run" result="completed" time="0." timestamp="2026-12-12T03:59:10.065" classname="HdrSdrSwitchController" />
+  </testsuite>
+</testsuites>

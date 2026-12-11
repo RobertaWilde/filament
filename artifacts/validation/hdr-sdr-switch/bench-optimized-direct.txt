@@ -1,0 +1,2 @@
+HdrSdrSwitchBench: controller_ns_per_switch=2776.634 baseline_ns_per_switch=11828.687 median_ratio=0.231 limit=1.30 switches=3000 memory_peak_bytes=104960 deterministic=1 controller_checksum=0x1d0bef8e465b4d43 baseline_checksum=0x10aec55bb8453824
+HdrSdrSwitchBench: PASS

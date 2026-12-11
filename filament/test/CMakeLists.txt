@@ -113,6 +113,17 @@ if (FILAMENT_BUILD_TESTING)
     target_include_directories(test_material_parser PRIVATE ${RESOURCE_DIR})
     set_target_properties(test_material_parser PROPERTIES FOLDER Tests)
 
+    add_executable(test_HdrSdrSwitchController
+            test_HdrSdrSwitchController.cpp
+            ../src/details/HdrSdrSwitchController.cpp)
+    target_link_libraries(test_HdrSdrSwitchController PRIVATE gtest)
+    target_compile_options(test_HdrSdrSwitchController PRIVATE ${COMPILER_FLAGS})
+    target_include_directories(test_HdrSdrSwitchController PRIVATE
+            ${FILAMENT}/filament/src
+            ${FILAMENT}/libs/math/include
+            ${FILAMENT}/libs/utils/include)
+    set_target_properties(test_HdrSdrSwitchController PROPERTIES FOLDER Tests)
+
     if (ANDROID)
         add_executable(test_compiler compiler_test.cpp)
         target_link_libraries(test_compiler PRIVATE gtest utils EGL GLESv3)
